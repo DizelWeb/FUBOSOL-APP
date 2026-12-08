@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="de">
-<head><script type='text/javascript' nonce='PZumDXiOBtcHG6yXydJOoQ==' src='https://contribution.usercontent.google.com/KMthOOSx2jz976cyP3afCXIbH4eU1xfija4ZwYemd_Ulr5TTPW-W2pMLLKQMHhprC3Hliq2HGRaShrEdS-VU4lrUD-v-q_F2D72xwsrGgnnFt7UWMRIpafThvPF5rQ6-UL5aKaxHFpQEpjHMeHwfAhIcK1UWZblz5C7sl8gR7J6NOSn6DT84S-gwDa4l0imWu995NQpaZFAmnyYmFWNJzpvaIKJaXVIksc6q9R9k1xyGRUlWYBeEIYeFVk--I-gBp-SVnFis8l7JmltVNzOfmhiiZ5ROSEf38VImOvdEVE7rsQXBFi4l6OBzVcabsHJD5IY9qr3M_4rpRqQr3NQvy9wMdTQzl3YN3c-g5A2JciLAeFown21CjK_K805TjXFU96qsMBcCvr4sxNGBqkW3wkG-mnPPAQkcJp8UkuNeMpXb5hzVQF8IeKpMS-Y-QaBrqMIoO2d6nT7fpeDmMY13rjBBRN8sVtADPOPM7S7wO0deyw6Lr1zPYhgCh2J3C9-Vs1TqdwPcHT9rdFdB7IZYHB6If2R_AP0YJVDH8zPjvyVAapDmGNif6TO0eyCPz0izvpIP7iZ4j4Z8mqR_te0QXCnEwDGX2JuSMV-pFzsOjL4TGAGoerc9HKGPe-ne0iSwaw6UOZQHkGnI5LG0AJOgHgdl_Ff66Hxu7-UHlmq_R3V23l1fC2LN75_VzLGHnRfFNgDpkOUhnR0hyqFSrcNU3Y1vFKWmy7hOBDS6qzr3np2bf7Zd_7aCwTCJcBw'></script>
+<head><script type='text/javascript' nonce='Y0Eg8HTr1/fnyta+1rFHvw==' src='https://contribution.usercontent.google.com/mU1zCjgnJzFWFYKZWPveEVaIx6pZzUzH-xh2UR1tWo4itKv4vMhLnzU9deqGFh7c-QICYgSqlcV_gzG_0aBrpkpaAW0lTNyvQ86KoQh-PPkb99KvebKtaHBxyWFulYh4ydSU0YYWmHpMCU0V1aL5WVJAa3saQlQOoWaDsCF-x8PwNrfELTVALWZaefIK_f3g9Sdnbagj-MKnGCnnOKAsahcp6hP3yB4jX52RMCr1euftgWVo4tQr5Z2DZ71W2bbpeaCbuJ2d5sZF-gEhf2YaMdd3sAPTT7U9ey68ZixXx79VpTJeZn5AzhfClWTtVUigsRYDfH2xcR8YPF8-zRtex40Dmo3a7gkRH1XyXpS90L3suzFJca18tMdlvqdZ2lvuU17CiEZrv181NniZGfHPNWhjaGyyOfi1UeQx-hv5w-Y4MiLJVFpOJUcSanGE7zAFVE2l_q7TPXnAJd4cdoPZjMYVb1mtuPZVSpHSHZ8KvCoOTaeY02ZrI47lBngQldkpucmH0jlB7xQLAqZodZCLyW5vR44qrMBRLimBh6O74qHK9FK3LuNssZNO5ThkD7tMMQi33XpBtzb3vyCOrEhCApghpffbR15QeZGrm_LLJKwjVfZQuZiSDWvJWSYpKKwD9Z1lO8p3AREt4VTSCcd8entFHRvVXnaIFmmTUR_cSo2-6tn05HmwC0vTLs7qEA4rCNw0-GCJtxCww2ChZ8YOCCAbH6UA--6P8Lw8-jrtqlFeFkg14pqXbFxG124'></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="application-name" content="FUBOSOL">
@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#d91e79">
-<title>FUBOSOL</title>
+<title>FUBOSOL APP v36 Team</title>
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" sizes="192x192" href="icon-192.png">
 <link rel="manifest" href="manifest.json">
@@ -373,6 +373,82 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
 @media(max-width:560px){
   #formSelector { font-size: 13.5px; max-width: 100%; }
 }
+
+/* === NEW 6 PROTOCOLS (v36 — external PNGs, notes line-lock & dictation, per-form zoom, Aufmass fix) === */
+html,body{max-width:100%;overflow-x:clip}
+main{width:100%}
+header{width:100%;max-width:100%}
+.proto-wrap{width:100%;max-width:100%;padding:4px 0 18px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.proto-group{display:none}
+.proto-group.active{display:block}
+.proto-wrap .a4-scale-box{margin:0 auto 14px;width:min(100%,794px);height:1123px;position:relative;overflow:hidden;border-radius:10px;border:1px solid #e0e3e8;box-shadow:0 4px 20px #0002;background:#fff}
+.proto-wrap .a4-scale-box .a4-page{width:794px;height:1123px;background:#fff;margin:0;box-shadow:none;position:relative;display:flex;flex-direction:column;overflow:hidden;border-radius:0;font-family:Arial,Helvetica,sans-serif;font-size:13.33px;color:#111;transform-origin:top left}
+.proto-wrap .hdr-wrap{position:relative;width:100%;flex-shrink:0}
+.proto-wrap .hdr-wrap>img{display:block;width:100%;height:auto}
+.proto-wrap .proto-title{position:absolute;left:9.71%;font-size:21px;font-weight:700;color:#111;letter-spacing:-0.2px;white-space:nowrap}
+.proto-wrap .proto-title-notime{top:52.5%}
+.proto-wrap .proto-title-time{top:36.5%}
+.proto-wrap .page-num-tag{position:absolute;right:4.8%;top:12px;font-size:11.5px;font-weight:700;color:#4b5563;background:#fffc;padding:2px 6px;border-radius:4px}
+.proto-wrap .p2-subbar{display:flex;justify-content:space-between;align-items:center;margin:20px 4.8% 14px 9.71%;padding:0 0 5px 0;border-bottom:1.5px solid #111;font-size:13.33px;font-weight:700;color:#111}
+.proto-wrap .page-body{flex:1;padding:34px 4.8% 22px 9.71%;display:flex;flex-direction:column;gap:7px;overflow:hidden}
+.proto-wrap .p2-body{padding-top:6px;padding-bottom:6px;gap:8px}
+.proto-wrap .block{display:flex;flex-direction:column}
+.proto-wrap .flex-table-block{flex:0 0 auto;display:flex;flex-direction:column}
+.proto-wrap .flex-table-block .tbl-tall{flex:0 0 auto}
+.proto-wrap .flex-table-block .two-col{flex:0 0 auto;align-items:stretch}
+.proto-wrap .notes-block{flex:1;display:flex;flex-direction:column;min-height:95px}
+.proto-wrap .ftr-wrap{position:relative;width:100%;flex-shrink:0;margin-top:auto}
+.proto-wrap .ftr-wrap>img{display:block;width:100%;height:auto}
+.proto-wrap .sec-h{font-size:13.33px;font-weight:700;color:#111;background:#f3f4f6;border-left:4px solid #d91e79;padding:3px 7px;margin-bottom:3px;line-height:1.2}
+.proto-wrap .tbl{width:100%;border-collapse:collapse;font-size:13.33px;line-height:1.15}
+.proto-wrap .tbl th,.proto-wrap .tbl td{border:1px solid #8c95a1;padding:2.5px 5px;vertical-align:middle}
+.proto-wrap .tbl th{background:#f9fafb;font-weight:700;text-align:left;color:#1f2937}
+.proto-wrap .tbl-compact th,.proto-wrap .tbl-compact td{padding:2px 4px;font-size:13.33px;line-height:1.14}
+.proto-wrap .tbl-spacious th,.proto-wrap .tbl-spacious td{padding:3.5px 5px;font-size:13.33px;line-height:1.16}
+.proto-wrap .tbl-tall th,.proto-wrap .tbl-tall td{padding:4.8px 5px;font-size:13.33px;line-height:1.18}
+.proto-wrap .mt6{margin-top:4px}
+.proto-wrap .two-col{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.proto-wrap .two-col-klima2{grid-template-columns:0.91fr 1.09fr}
+.proto-wrap .c-lbl{font-weight:700;color:#1f2937}
+.proto-wrap .c-chk{text-align:center;padding:1px!important}
+.proto-wrap .c-qty{text-align:center}
+.proto-wrap .chk-inline{white-space:nowrap}
+.proto-wrap .chk-inline label,.proto-wrap .chk-yn label{margin-right:4px;white-space:nowrap;font-size:13.33px;font-weight:400;cursor:pointer}
+.proto-wrap .chk-yn{width:98px;white-space:nowrap}
+.proto-wrap .in{width:100%;border:0;background:transparent;font:400 13.33px/1.15 Arial,Helvetica,sans-serif;color:#111;padding:0 2px;outline:none}
+.proto-wrap .tbl-compact .in{font-size:13.33px;padding:0 2px}
+.proto-wrap .in:focus{background:#fdf2f8}
+.proto-wrap .in.w44{width:34px;display:inline-block;border-bottom:1px solid #9ca3af}
+.proto-wrap .tc{text-align:center!important}
+.proto-wrap .tr{text-align:right}
+.proto-wrap .notes-area{flex:1;width:100%;min-height:85px;border:1px solid #8c95a1;font:13.33px/22px Arial,Helvetica,sans-serif;padding:2px 7px;resize:none;overflow:hidden;color:#111;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 21px,#e5e7eb 21px,#e5e7eb 22px)}
+.proto-wrap input[type=checkbox]{width:13px;height:13px;accent-color:#d91e79;vertical-align:middle;margin:0 2px 1px 0}
+/* Header, Worktable & Footer Overlays (10pt = 13.33px, Arbeitsbericht-aligned) */
+.proto-wrap .p-ov{position:absolute;z-index:3;border:1px solid transparent;background:transparent;color:#111;font:13.33px/1.15 Arial,Helvetica,sans-serif;padding:0 3px;border-radius:2px;min-width:0;outline:none}
+.proto-wrap .p-ov:focus{outline:1px solid #d91e79;background:#ffffffdf;border-color:#d91e79}
+.proto-wrap .p-sel{appearance:auto;-webkit-appearance:auto;cursor:pointer;padding:0 2px;font-size:13.33px}
+.proto-wrap .p-worktable{position:absolute;left:9.37%;top:79.71%;width:85.67%;height:17.68%;display:grid;grid-template-columns:10.02% 27.17% 7.83% 7.76% 47.21%;grid-template-rows:repeat(3,1fr);z-index:3}
+.proto-wrap .p-worktable input{width:100%;height:100%;min-width:0;border:1px solid transparent;background:transparent;color:#111;font:13.33px/1.15 Arial,Helvetica,sans-serif;padding:0 4px;outline:none}
+.proto-wrap .p-worktable input[data-date-field="true"]{padding-left:2px!important;padding-right:0!important;letter-spacing:-0.2px}
+.proto-wrap .p-worktable input:focus{outline:1px solid #d91e79;background:#ffffffdf;border-color:#d91e79}
+.proto-wrap .proto-sign-target{position:absolute;left:52.8%;top:17.5%;width:42.5%;height:46.2%;border:1.5px dashed #d91e79;background:#d91e790a;border-radius:4px;display:flex;align-items:center;justify-content:center;color:#9c1557;font:13.33px Arial,Helvetica,sans-serif;cursor:pointer;text-align:center;z-index:4;padding:0}
+.proto-wrap .proto-sign-target.signed{border-color:transparent;background:transparent}
+.proto-wrap .proto-sign-target img{position:absolute;width:auto;height:auto;max-width:130%;max-height:130%;object-fit:contain;pointer-events:none;left:50%;top:50%;transform:translate(-50%,-50%) scale(var(--sig-scale,1));transform-origin:center}
+.proto-wrap .proto-sign-target img[hidden]{display:none!important}
+.proto-wrap .proto-sign-target .prompt{background:#fffD;padding:2px 6px;border-radius:4px}
+.proto-wrap .proto-sign-target.signed .prompt{display:none}
+@media print{
+  body.print-proto .sheet-wrap,body.print-proto .lohnwoche-wrap,body.print-proto .heizung-wrap,body.print-proto .aufmass-wrap,body.print-proto .print-photo-pages{display:none!important}
+  body.print-proto .proto-wrap{display:block!important;padding:0!important;overflow:visible!important}
+  .proto-wrap .a4-scale-box{width:210mm!important;height:297mm!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;page-break-after:always;break-after:page}
+  .proto-wrap .a4-scale-box:last-child{page-break-after:auto;break-after:auto}
+  .proto-wrap .a4-scale-box .a4-page{width:210mm!important;height:297mm!important;transform:none!important;font-size:10pt!important}
+  .proto-wrap .tbl,.proto-wrap .tbl th,.proto-wrap .tbl td,.proto-wrap .in,.proto-wrap .chk-inline label,.proto-wrap .chk-yn label,.proto-wrap .notes-area,.proto-wrap .sec-h,.proto-wrap .p2-subbar,.proto-wrap .p-ov,.proto-wrap .p-worktable input{font-size:10pt!important}
+  .proto-wrap .p-ov,.proto-wrap .p-worktable input{border:0!important;outline:0!important;background:transparent!important}
+  .proto-wrap .p-sel{appearance:none!important;-webkit-appearance:none!important}
+  .proto-wrap .proto-sign-target{border:0!important;background:transparent!important}
+  .proto-wrap .proto-sign-target .prompt{display:none!important}
+}
 </style>
 </head>
 <body>
@@ -384,9 +460,12 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
         <option value="lohnwoche">Lohnwoche / Stundennachweis</option>
         <option value="aufmass_material">Aufmaß / Material</option>
         <option value="heizung_wartung">Heizungsanlage Wartungsprotokoll</option>
-        <option value="klima_inbetriebnahme">Klimaanlage Inbetriebnahmeprotokoll</option>
-        <option value="klima_wartung">Klimaanlage Wartungsprotokoll</option>
-        <option value="lueftung_inbetriebnahme">Lüftungsanlage Inbetriebnahmeprotokoll</option>
+        <option value="klima_inbetriebnahme">Klimaanlage – Inbetriebnahmeprotokoll</option>
+        <option value="klima_wartung">Klimaanlage – Wartungsprotokoll</option>
+        <option value="waermepumpe_inbetriebnahme">Wärmepumpe – Inbetriebnahmeprotokoll</option>
+        <option value="waermepumpe_wartung">Wärmepumpe – Wartungsprotokoll</option>
+        <option value="lueftung_inbetriebnahme">Lüftungsanlage – Inbetriebnahmeprotokoll</option>
+        <option value="lueftung_wartung">Lüftungsanlage – Wartungsprotokoll</option>
       </select>
     </div>
     <button type="button" class="toggle-menu-btn" id="toggleMenuBtn">▲ Menü ausblenden</button>
@@ -466,6 +545,827 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
   <div id="placeholderWrap" style="display: none; width: min(100%, 794px); aspect-ratio: 2481 / 3508; margin: 0 auto; background: #fff; border-radius: 10px; border: 1px solid #e0e3e8; box-shadow: 0 4px 20px #0002; align-items: center; justify-content: center; flex-direction: column; text-align: center; padding: 24px;">
     <h3 style="margin: 0 0 8px; color: #d91e79; font-size: 18px;">Formular in Vorbereitung</h3>
     <p style="margin: 0; color: #454b54; font-size: 13.5px;">Dieses Formular wird in Kürze hinzugefügt.</p>
+  </div>
+  <div id="protocolsWrap" class="proto-wrap" style="display:none">
+
+  
+    <div class="proto-group" data-proto="klima_inbetriebnahme">
+      <div class="a4-scale-box"><section class="a4-page">
+        
+        <div class="hdr-wrap hdr-notime">
+          <img src="form-naglowek.png" alt="Fubosol Header">
+          <div class="proto-title proto-title-notime">Klimaanlage – Inbetriebnahmeprotokoll</div>
+          <div class="page-num-tag">Seite 1 / 2</div>
+          <input class="p-ov p-top" style="left:15.1%;top:70.5%;width:22.6%;height:6.9%" data-proto-field="klima_inbetriebnahme_baustelle_1" aria-label="Baustelle Zeile 1">
+          <input class="p-ov p-top" style="left:9.8%;top:78.9%;width:27.9%;height:6.9%" data-proto-field="klima_inbetriebnahme_baustelle_2" aria-label="Baustelle Zeile 2">
+          <input class="p-ov p-top" style="left:9.8%;top:87.2%;width:27.9%;height:6.9%" data-proto-field="klima_inbetriebnahme_baustelle_3" aria-label="Baustelle Zeile 3">
+          <input class="p-ov p-top" style="left:47.7%;top:70.5%;width:20.2%;height:6.9%" data-proto-field="klima_inbetriebnahme_auftraggeber_1" aria-label="Auftraggeber Zeile 1">
+          <input class="p-ov p-top" style="left:40.3%;top:78.9%;width:27.6%;height:6.9%" data-proto-field="klima_inbetriebnahme_auftraggeber_2" aria-label="Auftraggeber Zeile 2">
+          <input class="p-ov p-top" style="left:40.3%;top:87.2%;width:27.6%;height:6.9%" data-proto-field="klima_inbetriebnahme_auftraggeber_3" aria-label="Auftraggeber Zeile 3">
+        </div>
+        <div class="page-body">
+          <div class="block">
+            <div class="sec-h">1. Anlagendaten &amp; Geräteübersicht (bis 7 Inneneinheiten)</div>
+            <table class="tbl tbl-compact">
+              <tr>
+                <th style="width:21%">Hersteller</th><td style="width:29%"><input data-proto-field="pf_1" class="in"></td>
+                <th style="width:24%">Systemart</th><td style="width:26%" class="chk-inline"><label><input data-proto-field="pf_2" type="checkbox"> Split</label> <label><input data-proto-field="pf_3" type="checkbox"> Multi</label> <label><input data-proto-field="pf_4" type="checkbox"> VRF</label></td>
+              </tr>
+              <tr>
+                <th>Außeneinheit (Typ)</th><td><input data-proto-field="pf_5" class="in"></td>
+                <th>Seriennummer AE</th><td><input data-proto-field="pf_6" class="in"></td>
+              </tr>
+              <tr>
+                <th>Kühl-/Heizleistung</th><td><input data-proto-field="pf_7" class="in" placeholder="z. B. 5,0 / 5,8 kW"></td>
+                <th>Anzahl Inneneinheiten</th><td><input data-proto-field="pf_8" class="in" placeholder="Stck."></td>
+              </tr>
+            </table>
+            <table class="tbl tbl-compact mt6">
+              <thead>
+                <tr><th style="width:6%" class="tc">Nr.</th><th style="width:28%">Raum / Bereich</th><th style="width:36%">Inneneinheit Modell / Typ</th><th style="width:30%">Seriennummer IE</th></tr>
+              </thead>
+              <tbody><tr><td class="tc">1</td><td><input data-proto-field="pf_9" class="in"></td><td><input data-proto-field="pf_10" class="in"></td><td><input data-proto-field="pf_11" class="in"></td></tr><tr><td class="tc">2</td><td><input data-proto-field="pf_12" class="in"></td><td><input data-proto-field="pf_13" class="in"></td><td><input data-proto-field="pf_14" class="in"></td></tr><tr><td class="tc">3</td><td><input data-proto-field="pf_15" class="in"></td><td><input data-proto-field="pf_16" class="in"></td><td><input data-proto-field="pf_17" class="in"></td></tr><tr><td class="tc">4</td><td><input data-proto-field="pf_18" class="in"></td><td><input data-proto-field="pf_19" class="in"></td><td><input data-proto-field="pf_20" class="in"></td></tr><tr><td class="tc">5</td><td><input data-proto-field="pf_21" class="in"></td><td><input data-proto-field="pf_22" class="in"></td><td><input data-proto-field="pf_23" class="in"></td></tr><tr><td class="tc">6</td><td><input data-proto-field="pf_24" class="in"></td><td><input data-proto-field="pf_25" class="in"></td><td><input data-proto-field="pf_26" class="in"></td></tr><tr><td class="tc">7</td><td><input data-proto-field="pf_27" class="in"></td><td><input data-proto-field="pf_28" class="in"></td><td><input data-proto-field="pf_29" class="in"></td></tr></tbody>
+            </table>
+          </div>
+
+          <div class="block">
+            <div class="sec-h">2. Kältetechnische Installation, Dichtheit &amp; Kältemittel (F-Gas)</div>
+            <div class="two-col two-col-klima2">
+              <table class="tbl tbl-tall">
+                <tr><td class="c-lbl">Rohrleitung isoliert (FL/SL)</td><td class="chk-yn"><label><input data-proto-field="pf_30" type="checkbox"> Ja</label> <label><input data-proto-field="pf_31" type="checkbox"> Nein</label></td></tr>
+                <tr><td class="c-lbl">Unter N₂ gelötet / gebördelt</td><td class="chk-yn"><label><input data-proto-field="pf_32" type="checkbox"> Ja</label> <label><input data-proto-field="pf_33" type="checkbox"> Nein</label></td></tr>
+                <tr><td class="c-lbl">Gesamtlänge Flüssigkeitsl.</td><td><input data-proto-field="pf_34" class="in tr" placeholder="m"></td></tr>
+                <tr><td class="c-lbl">Max. Höhendiff. AE – IE</td><td><input data-proto-field="pf_35" class="in tr" placeholder="m"></td></tr>
+                <tr><td class="c-lbl">Druckprobe N₂ (Prüfdruck)</td><td><input data-proto-field="pf_36" class="in tr" placeholder="bar"></td></tr>
+                <tr><td class="c-lbl">Prüfdauer / Druckabfall</td><td><input data-proto-field="pf_37" class="in tr" placeholder="Std. / 0 bar"></td></tr>
+                <tr><td class="c-lbl">Vakuum nach Evakuierung</td><td><input data-proto-field="pf_38" class="in tr" placeholder="Micron / mbar"></td></tr>
+              </table>
+              <table class="tbl tbl-tall">
+                <tr><td class="c-lbl">Kältemittel</td><td class="chk-inline" style="padding-left:3px;padding-right:2px"><label style="margin-right:2px"><input data-proto-field="pf_39" type="checkbox"> R32</label> <label style="margin-right:2px"><input data-proto-field="pf_40" type="checkbox"> R410A</label> <label style="margin-right:0"><input data-proto-field="pf_41" type="checkbox"> R290</label></td></tr>
+                <tr><td class="c-lbl">Werksfüllung Außeneinheit</td><td><input data-proto-field="pf_42" class="in tr" placeholder="kg"></td></tr>
+                <tr><td class="c-lbl">Nachfüllmenge (Leitung)</td><td><input data-proto-field="pf_43" class="in tr" placeholder="kg"></td></tr>
+                <tr><td class="c-lbl">Gesamtfüllmenge System</td><td><input data-proto-field="pf_44" class="in tr" placeholder="kg"></td></tr>
+                <tr><td class="c-lbl">CO₂-Äquivalent (t)</td><td><input data-proto-field="pf_45" class="in tr" placeholder="t CO₂-Äq."></td></tr>
+                <tr><td class="c-lbl">Dichtheitsprüf. (Lecksuchg.)</td><td class="chk-yn"><label><input data-proto-field="pf_46" type="checkbox"> dicht</label> <label><input data-proto-field="pf_47" type="checkbox"> n. i. O.</label></td></tr>
+                <tr><td class="c-lbl">F-Gas-Etikett angebracht</td><td class="chk-yn"><label><input data-proto-field="pf_48" type="checkbox"> Ja</label> <label><input data-proto-field="pf_49" type="checkbox"> Nein</label></td></tr>
+              </table>
+            </div>
+          </div>
+
+          <div class="block">
+            <div class="sec-h">3. Elektrotechnische Installation &amp; Kondensatableitung</div>
+            <div class="two-col">
+              <table class="tbl tbl-tall">
+                <tr><td class="c-lbl">Absicherung AE/IE geprüft</td><td class="chk-yn"><label><input data-proto-field="pf_50" type="checkbox"> Ja</label> <label><input data-proto-field="pf_51" type="checkbox"> Nein</label></td></tr>
+                <tr><td class="c-lbl">Spannung / Drehfeld AE</td><td class="chk-yn"><label><input data-proto-field="pf_52" type="checkbox"> 230V</label> <label><input data-proto-field="pf_53" type="checkbox"> 400V</label></td></tr>
+                <tr><td class="c-lbl">Steuerleitung / Schirmung</td><td class="chk-yn"><label><input data-proto-field="pf_54" type="checkbox"> Ja</label> <label><input data-proto-field="pf_55" type="checkbox"> n. v.</label></td></tr>
+                <tr><td class="c-lbl">Adressierung / Bus-Komm.</td><td class="chk-yn"><label><input data-proto-field="pf_56" type="checkbox"> i. O.</label> <label><input data-proto-field="pf_57" type="checkbox"> n. v.</label></td></tr>
+              </table>
+              <table class="tbl tbl-tall">
+                <tr><td class="c-lbl">Kondensatabfluss (Wasser)</td><td class="chk-yn"><label><input data-proto-field="pf_58" type="checkbox"> Ja</label> <label><input data-proto-field="pf_59" type="checkbox"> Nein</label></td></tr>
+                <tr><td class="c-lbl">Ext. Kondensatpumpe vorh.</td><td class="chk-yn"><label><input data-proto-field="pf_60" type="checkbox"> Ja</label> <label><input data-proto-field="pf_61" type="checkbox"> Nein</label></td></tr>
+                <tr><td class="c-lbl">Pumpe / Rückschlagventil</td><td class="chk-yn"><label><input data-proto-field="pf_62" type="checkbox"> i. O.</label> <label><input data-proto-field="pf_63" type="checkbox"> n. v.</label></td></tr>
+                <tr><td class="c-lbl">Alarmkontakt / Schwimmer</td><td class="chk-yn"><label><input data-proto-field="pf_64" type="checkbox"> i. O.</label> <label><input data-proto-field="pf_65" type="checkbox"> n. v.</label></td></tr>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section></div>
+
+      <div class="a4-scale-box"><section class="a4-page">
+        
+        <div class="hdr-wrap hdr-p2">
+          <img src="form-bilder.png" alt="Fubosol Banner">
+          <div class="p2-subbar">
+            <span>Klimaanlage – Inbetriebnahmeprotokoll – Fortsetzung</span>
+            <span>Seite 2 / 2</span>
+          </div>
+        </div>
+        <div class="page-body p2-body">
+          <div class="block">
+            <div class="sec-h">4. Probelauf &amp; Messwerte (nach mind. 15 Min. Betrieb)</div>
+            <table class="tbl tbl-spacious">
+              <tr>
+                <th style="width:29%">Probelauf Kühlen</th><td style="width:20.5%" class="chk-inline"><label><input data-proto-field="pf_66" type="checkbox"> Ja</label> <label><input data-proto-field="pf_67" type="checkbox"> Nein</label> <input data-proto-field="pf_68" class="in w44" placeholder="Min."></td>
+                <th style="width:30%">Probelauf Heizen</th><td style="width:20.5%" class="chk-inline"><label><input data-proto-field="pf_69" type="checkbox"> Ja</label> <label><input data-proto-field="pf_70" type="checkbox"> Nein</label> <input data-proto-field="pf_71" class="in w44" placeholder="Min."></td>
+              </tr>
+              <tr>
+                <th>Hochdruck (HD) Manometer</th><td><input data-proto-field="pf_72" class="in tr" placeholder="bar"></td>
+                <th>Niederdruck (ND) Manometer</th><td><input data-proto-field="pf_73" class="in tr" placeholder="bar"></td>
+              </tr>
+              <tr>
+                <th>Außentemperatur</th><td><input data-proto-field="pf_74" class="in tr" placeholder="°C"></td>
+                <th>Verdampfer-/WT-Temp. IE</th><td><input data-proto-field="pf_75" class="in tr" placeholder="°C"></td>
+              </tr>
+              <tr>
+                <th>Ansaugtemperatur IE</th><td><input data-proto-field="pf_76" class="in tr" placeholder="°C"></td>
+                <th>Ausblastemperatur IE (ΔT)</th><td><input data-proto-field="pf_77" class="in tr" placeholder="°C / K"></td>
+              </tr>
+              <tr>
+                <th>Verdichterfrequenz</th><td><input data-proto-field="pf_78" class="in tr" placeholder="Hz"></td>
+                <th>Betriebsstrom Verdichter</th><td><input data-proto-field="pf_79" class="in tr" placeholder="A"></td>
+              </tr>
+              <tr>
+                <th>Heißgastemperatur</th><td><input data-proto-field="pf_80" class="in tr" placeholder="°C"></td>
+                <th>Probelauf ohne Störung</th><td class="chk-yn"><label><input data-proto-field="pf_81" type="checkbox"> Ja</label> <label><input data-proto-field="pf_82" type="checkbox"> Nein</label></td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="block">
+            <div class="sec-h">5. Regelung, Zubehör &amp; Betreibereinweisung</div>
+            <table class="tbl tbl-spacious">
+              <thead><tr><th>Prüfpunkt / Komponente</th><th style="width:6%" class="tc">Ja</th><th style="width:7%" class="tc">Nein</th><th style="width:6%" class="tc">n. v.</th><th style="width:24%">Typ / Bemerkung</th></tr></thead>
+              <tbody>
+                <tr><td class="c-lbl">Kabel-/IR-Fernbedienung konfiguriert &amp; getestet</td><td class="c-chk"><input data-proto-field="pf_83" type="checkbox" aria-label="Kabel-/IR-Fernbedienung konfiguriert &amp; getestet Ja"></td><td class="c-chk"><input data-proto-field="pf_84" type="checkbox" aria-label="Kabel-/IR-Fernbedienung konfiguriert &amp; getestet Nein"></td><td class="c-chk"><input data-proto-field="pf_85" type="checkbox" aria-label="Kabel-/IR-Fernbedienung konfiguriert &amp; getestet n. v."></td><td><input data-proto-field="pf_86" class="in" placeholder="Typ / Stck."></td></tr>
+                <tr><td class="c-lbl">Zentralsteuerung / App / WLAN-Adapter eingerichtet</td><td class="c-chk"><input data-proto-field="pf_87" type="checkbox" aria-label="Zentralsteuerung / App / WLAN-Adapter eingerichtet Ja"></td><td class="c-chk"><input data-proto-field="pf_88" type="checkbox" aria-label="Zentralsteuerung / App / WLAN-Adapter eingerichtet Nein"></td><td class="c-chk"><input data-proto-field="pf_89" type="checkbox" aria-label="Zentralsteuerung / App / WLAN-Adapter eingerichtet n. v."></td><td><input data-proto-field="pf_90" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Zusatzplatinen (Betriebs-/Störmeldung, GLT) getestet</td><td class="c-chk"><input data-proto-field="pf_91" type="checkbox" aria-label="Zusatzplatinen (Betriebs-/Störmeldung, GLT) getestet Ja"></td><td class="c-chk"><input data-proto-field="pf_92" type="checkbox" aria-label="Zusatzplatinen (Betriebs-/Störmeldung, GLT) getestet Nein"></td><td class="c-chk"><input data-proto-field="pf_93" type="checkbox" aria-label="Zusatzplatinen (Betriebs-/Störmeldung, GLT) getestet n. v."></td><td><input data-proto-field="pf_94" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Einweisung (Bedienung, Filterreinigung &amp; Störverhalten)</td><td class="c-chk"><input data-proto-field="pf_95" type="checkbox" aria-label="Einweisung (Bedienung, Filterreinigung &amp; Störverhalten) Ja"></td><td class="c-chk"><input data-proto-field="pf_96" type="checkbox" aria-label="Einweisung (Bedienung, Filterreinigung &amp; Störverhalten) Nein"></td><td class="c-chk"><input data-proto-field="pf_97" type="checkbox" aria-label="Einweisung (Bedienung, Filterreinigung &amp; Störverhalten) n. v."></td><td><input data-proto-field="pf_98" class="in" placeholder="Eingewiesene Person"></td></tr>
+                <tr><td class="c-lbl">Bedienungsanleitung &amp; Dokumentation übergeben</td><td class="c-chk"><input data-proto-field="pf_99" type="checkbox" aria-label="Bedienungsanleitung &amp; Dokumentation übergeben Ja"></td><td class="c-chk"><input data-proto-field="pf_100" type="checkbox" aria-label="Bedienungsanleitung &amp; Dokumentation übergeben Nein"></td><td class="c-chk"><input data-proto-field="pf_101" type="checkbox" aria-label="Bedienungsanleitung &amp; Dokumentation übergeben n. v."></td><td><input data-proto-field="pf_102" class="in" placeholder=""></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          
+        <div class="block notes-block">
+          <div class="sec-h">6. Notizen / Abweichungen / Besondere Hinweise</div>
+          <textarea data-proto-field="pf_103" class="notes-area"></textarea>
+          
+        </div>
+        </div>
+        <div class="ftr-wrap"><img src="stopka.png" alt="Fubosol Stopka">
+          <input class="p-ov p-ftr" style="left:12.2%;top:46.8%;width:22.8%;height:17.2%" data-proto-field="klima_inbetriebnahme_ort" aria-label="Ort">
+          <input class="p-ov p-ftr" style="left:38.4%;top:46.8%;width:13.0%;height:17.2%" data-proto-field="klima_inbetriebnahme_datum_unterschrift" data-date-field="true" aria-label="Datum">
+          <button type="button" class="proto-sign-target" data-proto-sign="klima_inbetriebnahme" aria-label="Unterschrift des Kunden erfassen"><span class="prompt">✍ Hier unterschreiben</span><img alt="Unterschrift des Kunden" hidden></button></div>
+      </section></div>
+    </div>
+  
+    <div class="proto-group" data-proto="klima_wartung">
+      <div class="a4-scale-box"><section class="a4-page">
+        
+        <div class="hdr-wrap hdr-time">
+          <img src="form-naglowek-azeit.png" alt="Fubosol Header">
+          <div class="proto-title proto-title-time">Klimaanlage – Wartungsprotokoll</div>
+          <div class="page-num-tag">Seite 1 / 2</div>
+          <input class="p-ov p-top" style="left:15.1%;top:49.15%;width:22.6%;height:4.65%" data-proto-field="klima_wartung_baustelle_1" aria-label="Baustelle Zeile 1">
+          <input class="p-ov p-top" style="left:9.8%;top:54.75%;width:27.9%;height:4.65%" data-proto-field="klima_wartung_baustelle_2" aria-label="Baustelle Zeile 2">
+          <input class="p-ov p-top" style="left:9.8%;top:60.40%;width:27.9%;height:4.65%" data-proto-field="klima_wartung_baustelle_3" aria-label="Baustelle Zeile 3">
+          <input class="p-ov p-top" style="left:47.7%;top:49.15%;width:20.2%;height:4.65%" data-proto-field="klima_wartung_auftraggeber_1" aria-label="Auftraggeber Zeile 1">
+          <input class="p-ov p-top" style="left:40.3%;top:54.75%;width:27.6%;height:4.65%" data-proto-field="klima_wartung_auftraggeber_2" aria-label="Auftraggeber Zeile 2">
+          <input class="p-ov p-top" style="left:40.3%;top:60.40%;width:27.6%;height:4.65%" data-proto-field="klima_wartung_auftraggeber_3" aria-label="Auftraggeber Zeile 3">
+          <input class="p-ov p-top" style="left:82.0%;top:49.15%;width:13.2%;height:4.65%" data-proto-field="klima_wartung_anfahrt" aria-label="Rüstzeit" inputmode="decimal">
+          <input class="p-ov p-top" style="left:82.0%;top:54.75%;width:13.2%;height:4.65%" data-proto-field="klima_wartung_km" aria-label="Fahrtkilometer" inputmode="decimal">
+          <select class="p-ov p-top p-sel" style="left:82.0%;top:60.35%;width:10.5%;height:4.75%" data-proto-field="klima_wartung_pauschale" aria-label="Fahrtpauschale"><option value=""></option><option value="ja">ja</option><option value="nein">nein</option></select>
+          <div class="p-worktable">
+            <input data-proto-field="klima_wartung_wt_datum_1" data-date-field="true" aria-label="Datum Zeile 1">
+            <input data-proto-field="klima_wartung_wt_zeit_1" aria-label="Arbeitszeit von-bis Zeile 1">
+            <input data-proto-field="klima_wartung_wt_std_1" aria-label="Arbeitsstunden Zeile 1" inputmode="decimal">
+            <input data-proto-field="klima_wartung_wt_anzahl_1" aria-label="Monteurzahl Zeile 1" inputmode="numeric">
+            <input data-proto-field="klima_wartung_wt_name_1" aria-label="Name des Monteurs Zeile 1">
+            <input data-proto-field="klima_wartung_wt_datum_2" data-date-field="true" aria-label="Datum Zeile 2">
+            <input data-proto-field="klima_wartung_wt_zeit_2" aria-label="Arbeitszeit von-bis Zeile 2">
+            <input data-proto-field="klima_wartung_wt_std_2" aria-label="Arbeitsstunden Zeile 2" inputmode="decimal">
+            <input data-proto-field="klima_wartung_wt_anzahl_2" aria-label="Monteurzahl Zeile 2" inputmode="numeric">
+            <input data-proto-field="klima_wartung_wt_name_2" aria-label="Name des Monteurs Zeile 2">
+            <input data-proto-field="klima_wartung_wt_datum_3" data-date-field="true" aria-label="Datum Zeile 3">
+            <input data-proto-field="klima_wartung_wt_zeit_3" aria-label="Arbeitszeit von-bis Zeile 3">
+            <input data-proto-field="klima_wartung_wt_std_3" aria-label="Arbeitsstunden Zeile 3" inputmode="decimal">
+            <input data-proto-field="klima_wartung_wt_anzahl_3" aria-label="Monteurzahl Zeile 3" inputmode="numeric">
+            <input data-proto-field="klima_wartung_wt_name_3" aria-label="Name des Monteurs Zeile 3">
+          </div>
+        </div>
+        <div class="page-body">
+          <div class="block">
+            <div class="sec-h">1. Anlagendaten &amp; Inneneinheiten (bis 7 Stck.)</div>
+            <table class="tbl tbl-compact">
+              <tr>
+                <th style="width:21%">Hersteller</th><td style="width:29%"><input data-proto-field="pf_104" class="in"></td>
+                <th style="width:26%">Außeneinheit (Typ / S/N)</th><td style="width:24%"><input data-proto-field="pf_105" class="in"></td>
+              </tr>
+              <tr>
+                <th>Kältemittel / Menge</th><td><input data-proto-field="pf_106" class="in" placeholder="R32 / R410A · kg / t CO₂-Äq."></td>
+                <th>Baujahr / Standort</th><td><input data-proto-field="pf_107" class="in"></td>
+              </tr>
+            </table>
+            <table class="tbl tbl-compact mt6">
+              <thead>
+                <tr><th style="width:6%" class="tc">Nr.</th><th style="width:28%">Raum / Bereich</th><th style="width:36%">Inneneinheit Modell / Typ</th><th style="width:30%">Seriennummer IE</th></tr>
+              </thead>
+              <tbody><tr><td class="tc">1</td><td><input data-proto-field="pf_108" class="in"></td><td><input data-proto-field="pf_109" class="in"></td><td><input data-proto-field="pf_110" class="in"></td></tr><tr><td class="tc">2</td><td><input data-proto-field="pf_111" class="in"></td><td><input data-proto-field="pf_112" class="in"></td><td><input data-proto-field="pf_113" class="in"></td></tr><tr><td class="tc">3</td><td><input data-proto-field="pf_114" class="in"></td><td><input data-proto-field="pf_115" class="in"></td><td><input data-proto-field="pf_116" class="in"></td></tr><tr><td class="tc">4</td><td><input data-proto-field="pf_117" class="in"></td><td><input data-proto-field="pf_118" class="in"></td><td><input data-proto-field="pf_119" class="in"></td></tr><tr><td class="tc">5</td><td><input data-proto-field="pf_120" class="in"></td><td><input data-proto-field="pf_121" class="in"></td><td><input data-proto-field="pf_122" class="in"></td></tr><tr><td class="tc">6</td><td><input data-proto-field="pf_123" class="in"></td><td><input data-proto-field="pf_124" class="in"></td><td><input data-proto-field="pf_125" class="in"></td></tr><tr><td class="tc">7</td><td><input data-proto-field="pf_126" class="in"></td><td><input data-proto-field="pf_127" class="in"></td><td><input data-proto-field="pf_128" class="in"></td></tr></tbody>
+            </table>
+          </div>
+
+          <div class="block flex-table-block">
+            <div class="sec-h">2. Wartungsarbeiten &amp; Funktionsprüfung (Checkliste)</div>
+            <table class="tbl tbl-compact tbl-tall">
+              <thead><tr><th>Wartungstätigkeit</th><th style="width:6%" class="tc">i. O.</th><th style="width:9%" class="tc">Mangel</th><th style="width:6%" class="tc">n. v.</th><th style="width:22%">Bemerkung</th></tr></thead>
+              <tbody>
+                <tr><td class="c-lbl">Luftfilter Inneneinheit(en) gereinigt / erneuert</td><td class="c-chk"><input data-proto-field="pf_129" type="checkbox" aria-label="Luftfilter Inneneinheit(en) gereinigt / erneuert i. O."></td><td class="c-chk"><input data-proto-field="pf_130" type="checkbox" aria-label="Luftfilter Inneneinheit(en) gereinigt / erneuert Mangel"></td><td class="c-chk"><input data-proto-field="pf_131" type="checkbox" aria-label="Luftfilter Inneneinheit(en) gereinigt / erneuert n. v."></td><td><input data-proto-field="pf_132" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Verdampfer (Inneneinheit) gereinigt &amp; desinfiziert</td><td class="c-chk"><input data-proto-field="pf_133" type="checkbox" aria-label="Verdampfer (Inneneinheit) gereinigt &amp; desinfiziert i. O."></td><td class="c-chk"><input data-proto-field="pf_134" type="checkbox" aria-label="Verdampfer (Inneneinheit) gereinigt &amp; desinfiziert Mangel"></td><td class="c-chk"><input data-proto-field="pf_135" type="checkbox" aria-label="Verdampfer (Inneneinheit) gereinigt &amp; desinfiziert n. v."></td><td><input data-proto-field="pf_136" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Verflüssiger (Außeneinheit) gereinigt</td><td class="c-chk"><input data-proto-field="pf_137" type="checkbox" aria-label="Verflüssiger (Außeneinheit) gereinigt i. O."></td><td class="c-chk"><input data-proto-field="pf_138" type="checkbox" aria-label="Verflüssiger (Außeneinheit) gereinigt Mangel"></td><td class="c-chk"><input data-proto-field="pf_139" type="checkbox" aria-label="Verflüssiger (Außeneinheit) gereinigt n. v."></td><td><input data-proto-field="pf_140" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Kondensatwanne, -ablauf &amp; Siphon gereinigt/gespült</td><td class="c-chk"><input data-proto-field="pf_141" type="checkbox" aria-label="Kondensatwanne, -ablauf &amp; Siphon gereinigt/gespült i. O."></td><td class="c-chk"><input data-proto-field="pf_142" type="checkbox" aria-label="Kondensatwanne, -ablauf &amp; Siphon gereinigt/gespült Mangel"></td><td class="c-chk"><input data-proto-field="pf_143" type="checkbox" aria-label="Kondensatwanne, -ablauf &amp; Siphon gereinigt/gespült n. v."></td><td><input data-proto-field="pf_144" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Kondensatpumpe, Schwimmer &amp; Alarmkontakt getestet</td><td class="c-chk"><input data-proto-field="pf_145" type="checkbox" aria-label="Kondensatpumpe, Schwimmer &amp; Alarmkontakt getestet i. O."></td><td class="c-chk"><input data-proto-field="pf_146" type="checkbox" aria-label="Kondensatpumpe, Schwimmer &amp; Alarmkontakt getestet Mangel"></td><td class="c-chk"><input data-proto-field="pf_147" type="checkbox" aria-label="Kondensatpumpe, Schwimmer &amp; Alarmkontakt getestet n. v."></td><td><input data-proto-field="pf_148" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Ventilatorräder, Lamellen &amp; Laufgeräusche geprüft</td><td class="c-chk"><input data-proto-field="pf_149" type="checkbox" aria-label="Ventilatorräder, Lamellen &amp; Laufgeräusche geprüft i. O."></td><td class="c-chk"><input data-proto-field="pf_150" type="checkbox" aria-label="Ventilatorräder, Lamellen &amp; Laufgeräusche geprüft Mangel"></td><td class="c-chk"><input data-proto-field="pf_151" type="checkbox" aria-label="Ventilatorräder, Lamellen &amp; Laufgeräusche geprüft n. v."></td><td><input data-proto-field="pf_152" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Kältemittelleitung, Isolierung &amp; Befestigung geprüft</td><td class="c-chk"><input data-proto-field="pf_153" type="checkbox" aria-label="Kältemittelleitung, Isolierung &amp; Befestigung geprüft i. O."></td><td class="c-chk"><input data-proto-field="pf_154" type="checkbox" aria-label="Kältemittelleitung, Isolierung &amp; Befestigung geprüft Mangel"></td><td class="c-chk"><input data-proto-field="pf_155" type="checkbox" aria-label="Kältemittelleitung, Isolierung &amp; Befestigung geprüft n. v."></td><td><input data-proto-field="pf_156" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Elektrik: Klemmen, Absicherung &amp; Spannung geprüft</td><td class="c-chk"><input data-proto-field="pf_157" type="checkbox" aria-label="Elektrik: Klemmen, Absicherung &amp; Spannung geprüft i. O."></td><td class="c-chk"><input data-proto-field="pf_158" type="checkbox" aria-label="Elektrik: Klemmen, Absicherung &amp; Spannung geprüft Mangel"></td><td class="c-chk"><input data-proto-field="pf_159" type="checkbox" aria-label="Elektrik: Klemmen, Absicherung &amp; Spannung geprüft n. v."></td><td><input data-proto-field="pf_160" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Dichtheitsprüfung nach EU F-Gas-VO durchgeführt</td><td class="c-chk"><input data-proto-field="pf_161" type="checkbox" aria-label="Dichtheitsprüfung nach EU F-Gas-VO durchgeführt i. O."></td><td class="c-chk"><input data-proto-field="pf_162" type="checkbox" aria-label="Dichtheitsprüfung nach EU F-Gas-VO durchgeführt Mangel"></td><td class="c-chk"><input data-proto-field="pf_163" type="checkbox" aria-label="Dichtheitsprüfung nach EU F-Gas-VO durchgeführt n. v."></td><td><input data-proto-field="pf_164" class="in" placeholder="Gerät / Ergebnis"></td></tr>
+                <tr><td class="c-lbl">Fehlerspeicher ausgelesen &amp; Regelung geprüft</td><td class="c-chk"><input data-proto-field="pf_165" type="checkbox" aria-label="Fehlerspeicher ausgelesen &amp; Regelung geprüft i. O."></td><td class="c-chk"><input data-proto-field="pf_166" type="checkbox" aria-label="Fehlerspeicher ausgelesen &amp; Regelung geprüft Mangel"></td><td class="c-chk"><input data-proto-field="pf_167" type="checkbox" aria-label="Fehlerspeicher ausgelesen &amp; Regelung geprüft n. v."></td><td><input data-proto-field="pf_168" class="in" placeholder=""></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section></div>
+
+      <div class="a4-scale-box"><section class="a4-page">
+        
+        <div class="hdr-wrap hdr-p2">
+          <img src="form-bilder.png" alt="Fubosol Banner">
+          <div class="p2-subbar">
+            <span>Klimaanlage – Wartungsprotokoll – Fortsetzung</span>
+            <span>Seite 2 / 2</span>
+          </div>
+        </div>
+        <div class="page-body p2-body">
+          <div class="block">
+            <div class="sec-h">3. Betriebs- &amp; Messwerte (Probelauf)</div>
+            <table class="tbl tbl-spacious">
+              <tr>
+                <th style="width:27%">Betriebsmodus Probelauf</th><td style="width:22%" class="chk-inline"><label><input data-proto-field="pf_169" type="checkbox"> Kühlen</label> <label><input data-proto-field="pf_170" type="checkbox"> Heizen</label></td>
+                <th style="width:36%">Außentemperatur</th><td style="width:15%"><input data-proto-field="pf_171" class="in tr" placeholder="°C"></td>
+              </tr>
+              <tr>
+                <th>Ansaugtemperatur IE</th><td><input data-proto-field="pf_172" class="in tr" placeholder="°C"></td>
+                <th>Ausblastemperatur IE (ΔT)</th><td><input data-proto-field="pf_173" class="in tr" placeholder="°C / K"></td>
+              </tr>
+              <tr>
+                <th>Hochdruck (HD)</th><td><input data-proto-field="pf_174" class="in tr" placeholder="bar"></td>
+                <th>Niederdruck (ND)</th><td><input data-proto-field="pf_175" class="in tr" placeholder="bar"></td>
+              </tr>
+              <tr>
+                <th>Betriebsstrom Verdichter</th><td><input data-proto-field="pf_176" class="in tr" placeholder="A"></td>
+                <th>Kältemittel nachgefüllt / abgesaugt</th><td><input data-proto-field="pf_177" class="in tr" placeholder="kg"></td>
+              </tr>
+            </table>
+          </div>
+
+          
+        <div class="block">
+          <div class="sec-h">4. Verbrauchsmaterial / Ersatzteile</div>
+          <table class="tbl tbl-spacious">
+            <thead><tr><th style="width:14%" class="tc">Anzahl</th><th>Beschreibung / Artikel / Filterklasse</th></tr></thead>
+            <tbody><tr><td class="c-qty"><input data-proto-field="pf_178" class="in tc"></td><td><input data-proto-field="pf_179" class="in"></td></tr><tr><td class="c-qty"><input data-proto-field="pf_180" class="in tc"></td><td><input data-proto-field="pf_181" class="in"></td></tr><tr><td class="c-qty"><input data-proto-field="pf_182" class="in tc"></td><td><input data-proto-field="pf_183" class="in"></td></tr><tr><td class="c-qty"><input data-proto-field="pf_184" class="in tc"></td><td><input data-proto-field="pf_185" class="in"></td></tr><tr><td class="c-qty"><input data-proto-field="pf_186" class="in tc"></td><td><input data-proto-field="pf_187" class="in"></td></tr><tr><td class="c-qty"><input data-proto-field="pf_188" class="in tc"></td><td><input data-proto-field="pf_189" class="in"></td></tr></tbody>
+          </table>
+        </div>
+          
+        <div class="block notes-block">
+          <div class="sec-h">5. Festgestellte Mängel / Empfehlungen</div>
+          <textarea data-proto-field="pf_190" class="notes-area"></textarea>
+        </div>
+        </div>
+        <div class="ftr-wrap"><img src="stopka.png" alt="Fubosol Stopka">
+          <input class="p-ov p-ftr" style="left:12.2%;top:46.8%;width:22.8%;height:17.2%" data-proto-field="klima_wartung_ort" aria-label="Ort">
+          <input class="p-ov p-ftr" style="left:38.4%;top:46.8%;width:13.0%;height:17.2%" data-proto-field="klima_wartung_datum_unterschrift" data-date-field="true" aria-label="Datum">
+          <button type="button" class="proto-sign-target" data-proto-sign="klima_wartung" aria-label="Unterschrift des Kunden erfassen"><span class="prompt">✍ Hier unterschreiben</span><img alt="Unterschrift des Kunden" hidden></button></div>
+      </section></div>
+    </div>
+  
+    <div class="proto-group" data-proto="waermepumpe_inbetriebnahme">
+      <div class="a4-scale-box"><section class="a4-page">
+        
+        <div class="hdr-wrap hdr-notime">
+          <img src="form-naglowek.png" alt="Fubosol Header">
+          <div class="proto-title proto-title-notime">Wärmepumpe – Inbetriebnahmeprotokoll</div>
+          <div class="page-num-tag">Seite 1 / 2</div>
+          <input class="p-ov p-top" style="left:15.1%;top:70.5%;width:22.6%;height:6.9%" data-proto-field="waermepumpe_inbetriebnahme_baustelle_1" aria-label="Baustelle Zeile 1">
+          <input class="p-ov p-top" style="left:9.8%;top:78.9%;width:27.9%;height:6.9%" data-proto-field="waermepumpe_inbetriebnahme_baustelle_2" aria-label="Baustelle Zeile 2">
+          <input class="p-ov p-top" style="left:9.8%;top:87.2%;width:27.9%;height:6.9%" data-proto-field="waermepumpe_inbetriebnahme_baustelle_3" aria-label="Baustelle Zeile 3">
+          <input class="p-ov p-top" style="left:47.7%;top:70.5%;width:20.2%;height:6.9%" data-proto-field="waermepumpe_inbetriebnahme_auftraggeber_1" aria-label="Auftraggeber Zeile 1">
+          <input class="p-ov p-top" style="left:40.3%;top:78.9%;width:27.6%;height:6.9%" data-proto-field="waermepumpe_inbetriebnahme_auftraggeber_2" aria-label="Auftraggeber Zeile 2">
+          <input class="p-ov p-top" style="left:40.3%;top:87.2%;width:27.6%;height:6.9%" data-proto-field="waermepumpe_inbetriebnahme_auftraggeber_3" aria-label="Auftraggeber Zeile 3">
+        </div>
+        <div class="page-body">
+          <div class="block">
+            <div class="sec-h">1. Anlagendaten Wärmepumpe (nach Weishaupt-Standard)</div>
+            <table class="tbl tbl-compact">
+              <tr>
+                <th style="width:22%">Bauart</th><td style="width:29%" class="chk-inline"><label><input data-proto-field="pf_195" type="checkbox"> Luft/W</label> <label><input data-proto-field="pf_196" type="checkbox"> Sole/W</label> <label><input data-proto-field="pf_197" type="checkbox"> W/W</label></td>
+                <th style="width:24%">Ausführ.</th><td style="width:25%" class="chk-inline"><label><input data-proto-field="pf_198" type="checkbox"> Monoblock</label> <label><input data-proto-field="pf_199" type="checkbox"> Split</label></td>
+              </tr>
+              <tr>
+                <th>Hersteller / Typ</th><td><input data-proto-field="pf_200" class="in" placeholder="Weishaupt Biblock / Aeroblock"></td>
+                <th>Heizleistung</th><td><input data-proto-field="pf_201" class="in" placeholder="kW"></td>
+              </tr>
+              <tr>
+                <th>S/N Innengerät (IDU)</th><td><input data-proto-field="pf_202" class="in"></td>
+                <th>S/N Außengerät (ODU)</th><td><input data-proto-field="pf_203" class="in"></td>
+              </tr>
+              <tr>
+                <th>Kältemittel / Menge</th><td><input data-proto-field="pf_204" class="in" placeholder="R290 / R32 / R410A · kg"></td>
+                <th>Softwarestand</th><td><input data-proto-field="pf_205" class="in" placeholder="IDU / ODU"></td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="block">
+            <div class="sec-h">2. Aufstellung, Schutzbereich &amp; Hydraulik</div>
+            <div class="two-col">
+              <table class="tbl tbl-tall">
+                <tr><td class="c-lbl">Mindestabstände ODU i. O.</td><td class="chk-yn"><label><input data-proto-field="pf_206" type="checkbox"> Ja</label> <label><input data-proto-field="pf_207" type="checkbox"> Nein</label></td></tr>
+                <tr><td class="c-lbl">Schutzbereich R290 geprüft</td><td class="chk-yn"><label><input data-proto-field="pf_208" type="checkbox"> i. O.</label> <label><input data-proto-field="pf_209" type="checkbox"> n. v.</label></td></tr>
+                <tr><td class="c-lbl">Kondensat / Begleitheizung</td><td class="chk-yn"><label><input data-proto-field="pf_210" type="checkbox"> i. O.</label> <label><input data-proto-field="pf_211" type="checkbox"> n. v.</label></td></tr>
+                <tr><td class="c-lbl">Rohrisolierung außen/innen</td><td class="chk-yn"><label><input data-proto-field="pf_212" type="checkbox"> Ja</label> <label><input data-proto-field="pf_213" type="checkbox"> Nein</label></td></tr>
+              </table>
+              <table class="tbl tbl-tall">
+                <tr><td class="c-lbl">Hydraulik / Puffer / WW</td><td class="chk-yn"><label><input data-proto-field="pf_214" type="checkbox"> i. O.</label> <label><input data-proto-field="pf_215" type="checkbox"> Nein</label></td></tr>
+                <tr><td class="c-lbl">Schmutzfänger / Magnetit</td><td class="chk-yn"><label><input data-proto-field="pf_216" type="checkbox"> Ja</label> <label><input data-proto-field="pf_217" type="checkbox"> Nein</label></td></tr>
+                <tr><td class="c-lbl">SV &amp; Überströmventil</td><td class="chk-yn"><label><input data-proto-field="pf_218" type="checkbox"> i. O.</label> <label><input data-proto-field="pf_219" type="checkbox"> n. v.</label></td></tr>
+                <tr><td class="c-lbl">Anlage gespült &amp; entlüftet</td><td class="chk-yn"><label><input data-proto-field="pf_220" type="checkbox"> Ja</label> <label><input data-proto-field="pf_221" type="checkbox"> Nein</label></td></tr>
+              </table>
+            </div>
+          </div>
+
+          <div class="block">
+            <div class="sec-h">3. Kältekreis – nur Split-Ausführung (z. B. Biblock)</div>
+            <div class="two-col">
+              <table class="tbl tbl-tall">
+                <tr><td class="c-lbl">Leitungslänge (FL / SL)</td><td><input data-proto-field="pf_222" class="in tr" placeholder="m"></td></tr>
+                <tr><td class="c-lbl">Druckprobe N₂ (bar / Zeit)</td><td><input data-proto-field="pf_223" class="in tr" placeholder="bar / Min."></td></tr>
+                <tr><td class="c-lbl">Vakuum nach Evakuierung</td><td><input data-proto-field="pf_224" class="in tr" placeholder="Micron / mbar"></td></tr>
+                <tr><td class="c-lbl">Vakuum-Stehtest i. O.</td><td class="chk-yn"><label><input data-proto-field="pf_225" type="checkbox"> Ja</label> <label><input data-proto-field="pf_226" type="checkbox"> n. v.</label></td></tr>
+              </table>
+              <table class="tbl tbl-tall">
+                <tr><td class="c-lbl">Werksfüllung / Nachfüll.</td><td><input data-proto-field="pf_227" class="in tr" placeholder="kg / kg"></td></tr>
+                <tr><td class="c-lbl">Gesamtfüllmenge / CO₂-Äq.</td><td><input data-proto-field="pf_228" class="in tr" placeholder="kg / t"></td></tr>
+                <tr><td class="c-lbl">Dichtheitsprüf. (Lecksuchg.)</td><td class="chk-yn"><label><input data-proto-field="pf_229" type="checkbox"> dicht</label> <label><input data-proto-field="pf_230" type="checkbox"> n. v.</label></td></tr>
+                <tr><td class="c-lbl">F-Gas-Etikett angebracht</td><td class="chk-yn"><label><input data-proto-field="pf_231" type="checkbox"> Ja</label> <label><input data-proto-field="pf_232" type="checkbox"> n. v.</label></td></tr>
+              </table>
+            </div>
+          </div>
+
+          <div class="block">
+            <div class="sec-h">4. Heizungswasserqualität &amp; Druckhaltung</div>
+            <table class="tbl tbl-tall">
+              <tr>
+                <th style="width:27%">Wasserhärte (°dH)</th><td style="width:23%"><input data-proto-field="pf_233" class="in tr" placeholder="°dH"></td>
+                <th style="width:26%">Leitfähigkeit (µS/cm)</th><td style="width:24%"><input data-proto-field="pf_234" class="in tr" placeholder="µS/cm"></td>
+              </tr>
+              <tr>
+                <th>pH-Wert (8,2–10,0)</th><td><input data-proto-field="pf_235" class="in tr" placeholder="pH"></td>
+                <th>Vordruck MAG</th><td><input data-proto-field="pf_236" class="in tr" placeholder="bar"></td>
+              </tr>
+              <tr>
+                <th>Anlagendruck Heizkreis</th><td><input data-proto-field="pf_237" class="in tr" placeholder="bar"></td>
+                <th>Mindestvolumenstrom</th><td><input data-proto-field="pf_238" class="in tr" placeholder="l/h"></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </section></div>
+
+      <div class="a4-scale-box"><section class="a4-page">
+        
+        <div class="hdr-wrap hdr-p2">
+          <img src="form-bilder.png" alt="Fubosol Banner">
+          <div class="p2-subbar">
+            <span>Wärmepumpe – Inbetriebnahmeprotokoll – Fortsetzung</span>
+            <span>Seite 2 / 2</span>
+          </div>
+        </div>
+        <div class="page-body p2-body">
+          <div class="block">
+            <div class="sec-h">5. Elektrik, Fühler &amp; Regelung</div>
+            <table class="tbl tbl-spacious">
+              <thead><tr><th>Prüfpunkt</th><th style="width:6%" class="tc">i. O.</th><th style="width:9%" class="tc">Mangel</th><th style="width:6%" class="tc">n. v.</th><th style="width:24%">Messwert / Bemerkung</th></tr></thead>
+              <tbody>
+                <tr><td class="c-lbl">Spannung (230V/400V) &amp; Drehfeld geprüft</td><td class="c-chk"><input data-proto-field="pf_239" type="checkbox" aria-label="Spannung (230V/400V) &amp; Drehfeld geprüft i. O."></td><td class="c-chk"><input data-proto-field="pf_240" type="checkbox" aria-label="Spannung (230V/400V) &amp; Drehfeld geprüft Mangel"></td><td class="c-chk"><input data-proto-field="pf_241" type="checkbox" aria-label="Spannung (230V/400V) &amp; Drehfeld geprüft n. v."></td><td><input data-proto-field="pf_242" class="in" placeholder="V / Rechts"></td></tr>
+                <tr><td class="c-lbl">Absicherung &amp; FI-Schalter (RCD Typ A/B) geprüft</td><td class="c-chk"><input data-proto-field="pf_243" type="checkbox" aria-label="Absicherung &amp; FI-Schalter (RCD Typ A/B) geprüft i. O."></td><td class="c-chk"><input data-proto-field="pf_244" type="checkbox" aria-label="Absicherung &amp; FI-Schalter (RCD Typ A/B) geprüft Mangel"></td><td class="c-chk"><input data-proto-field="pf_245" type="checkbox" aria-label="Absicherung &amp; FI-Schalter (RCD Typ A/B) geprüft n. v."></td><td><input data-proto-field="pf_246" class="in" placeholder="Typ / mA"></td></tr>
+                <tr><td class="c-lbl">EVU-Sperre / SG-Ready / PV angeschlossen &amp; getestet</td><td class="c-chk"><input data-proto-field="pf_247" type="checkbox" aria-label="EVU-Sperre / SG-Ready / PV angeschlossen &amp; getestet i. O."></td><td class="c-chk"><input data-proto-field="pf_248" type="checkbox" aria-label="EVU-Sperre / SG-Ready / PV angeschlossen &amp; getestet Mangel"></td><td class="c-chk"><input data-proto-field="pf_249" type="checkbox" aria-label="EVU-Sperre / SG-Ready / PV angeschlossen &amp; getestet n. v."></td><td><input data-proto-field="pf_250" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Temperaturfühler (AT, VL, RL, WW, Puffer) geprüft</td><td class="c-chk"><input data-proto-field="pf_251" type="checkbox" aria-label="Temperaturfühler (AT, VL, RL, WW, Puffer) geprüft i. O."></td><td class="c-chk"><input data-proto-field="pf_252" type="checkbox" aria-label="Temperaturfühler (AT, VL, RL, WW, Puffer) geprüft Mangel"></td><td class="c-chk"><input data-proto-field="pf_253" type="checkbox" aria-label="Temperaturfühler (AT, VL, RL, WW, Puffer) geprüft n. v."></td><td><input data-proto-field="pf_254" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">3-Wege-Ventil (Hzg./WW) &amp; Umwälzpumpen getestet</td><td class="c-chk"><input data-proto-field="pf_255" type="checkbox" aria-label="3-Wege-Ventil (Hzg./WW) &amp; Umwälzpumpen getestet i. O."></td><td class="c-chk"><input data-proto-field="pf_256" type="checkbox" aria-label="3-Wege-Ventil (Hzg./WW) &amp; Umwälzpumpen getestet Mangel"></td><td class="c-chk"><input data-proto-field="pf_257" type="checkbox" aria-label="3-Wege-Ventil (Hzg./WW) &amp; Umwälzpumpen getestet n. v."></td><td><input data-proto-field="pf_258" class="in" placeholder=""></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="block">
+            <div class="sec-h">6. Probelauf, Messwerte &amp; Betreibereinweisung</div>
+            <table class="tbl tbl-spacious">
+              <tr>
+                <th style="width:30.5%">Test Heiz- / WW-Betrieb</th><td style="width:24.5%" class="chk-inline"><label><input data-proto-field="pf_259" type="checkbox"> Hzg. i. O.</label> <label><input data-proto-field="pf_260" type="checkbox"> WW i. O.</label></td>
+                <th style="width:27%">Test Heizstab (2. WE)</th><td style="width:18%" class="chk-yn"><label><input data-proto-field="pf_261" type="checkbox"> i. O.</label> <label><input data-proto-field="pf_262" type="checkbox"> n. v.</label></td>
+              </tr>
+              <tr>
+                <th>Vorlauf / Rücklauf (ΔT)</th><td><input data-proto-field="pf_263" class="in tr" placeholder="°C / °C / K"></td>
+                <th>Außentemp. / WW-Temp.</th><td><input data-proto-field="pf_264" class="in tr" placeholder="°C / °C"></td>
+              </tr>
+              <tr>
+                <th>Heizkurve (Steigung / Niveau)</th><td><input data-proto-field="pf_265" class="in tr" placeholder="z. B. 0,45 / 0 K"></td>
+                <th>Volumenstrom im Betrieb</th><td><input data-proto-field="pf_266" class="in tr" placeholder="l/h"></td>
+              </tr>
+              <tr>
+                <th>Einweisung &amp; Übergabe</th><td colspan="3" class="chk-inline"><label><input data-proto-field="pf_267" type="checkbox"> Bedienung &amp; Störverhalten</label> <label><input data-proto-field="pf_268" type="checkbox"> Dokumentation übergeben</label></td>
+              </tr>
+            </table>
+          </div>
+
+          
+        <div class="block notes-block">
+          <div class="sec-h">7. Bemerkungen / Abweichungen / Hinweise</div>
+          <textarea data-proto-field="pf_269" class="notes-area"></textarea>
+          
+        </div>
+        </div>
+        <div class="ftr-wrap"><img src="stopka.png" alt="Fubosol Stopka">
+          <input class="p-ov p-ftr" style="left:12.2%;top:46.8%;width:22.8%;height:17.2%" data-proto-field="waermepumpe_inbetriebnahme_ort" aria-label="Ort">
+          <input class="p-ov p-ftr" style="left:38.4%;top:46.8%;width:13.0%;height:17.2%" data-proto-field="waermepumpe_inbetriebnahme_datum_unterschrift" data-date-field="true" aria-label="Datum">
+          <button type="button" class="proto-sign-target" data-proto-sign="waermepumpe_inbetriebnahme" aria-label="Unterschrift des Kunden erfassen"><span class="prompt">✍ Hier unterschreiben</span><img alt="Unterschrift des Kunden" hidden></button></div>
+      </section></div>
+    </div>
+  
+    <div class="proto-group" data-proto="waermepumpe_wartung">
+      <div class="a4-scale-box"><section class="a4-page">
+        
+        <div class="hdr-wrap hdr-time">
+          <img src="form-naglowek-azeit.png" alt="Fubosol Header">
+          <div class="proto-title proto-title-time">Wärmepumpe – Wartungsprotokoll</div>
+          <div class="page-num-tag">Seite 1 / 2</div>
+          <input class="p-ov p-top" style="left:15.1%;top:49.15%;width:22.6%;height:4.65%" data-proto-field="waermepumpe_wartung_baustelle_1" aria-label="Baustelle Zeile 1">
+          <input class="p-ov p-top" style="left:9.8%;top:54.75%;width:27.9%;height:4.65%" data-proto-field="waermepumpe_wartung_baustelle_2" aria-label="Baustelle Zeile 2">
+          <input class="p-ov p-top" style="left:9.8%;top:60.40%;width:27.9%;height:4.65%" data-proto-field="waermepumpe_wartung_baustelle_3" aria-label="Baustelle Zeile 3">
+          <input class="p-ov p-top" style="left:47.7%;top:49.15%;width:20.2%;height:4.65%" data-proto-field="waermepumpe_wartung_auftraggeber_1" aria-label="Auftraggeber Zeile 1">
+          <input class="p-ov p-top" style="left:40.3%;top:54.75%;width:27.6%;height:4.65%" data-proto-field="waermepumpe_wartung_auftraggeber_2" aria-label="Auftraggeber Zeile 2">
+          <input class="p-ov p-top" style="left:40.3%;top:60.40%;width:27.6%;height:4.65%" data-proto-field="waermepumpe_wartung_auftraggeber_3" aria-label="Auftraggeber Zeile 3">
+          <input class="p-ov p-top" style="left:82.0%;top:49.15%;width:13.2%;height:4.65%" data-proto-field="waermepumpe_wartung_anfahrt" aria-label="Rüstzeit" inputmode="decimal">
+          <input class="p-ov p-top" style="left:82.0%;top:54.75%;width:13.2%;height:4.65%" data-proto-field="waermepumpe_wartung_km" aria-label="Fahrtkilometer" inputmode="decimal">
+          <select class="p-ov p-top p-sel" style="left:82.0%;top:60.35%;width:10.5%;height:4.75%" data-proto-field="waermepumpe_wartung_pauschale" aria-label="Fahrtpauschale"><option value=""></option><option value="ja">ja</option><option value="nein">nein</option></select>
+          <div class="p-worktable">
+            <input data-proto-field="waermepumpe_wartung_wt_datum_1" data-date-field="true" aria-label="Datum Zeile 1">
+            <input data-proto-field="waermepumpe_wartung_wt_zeit_1" aria-label="Arbeitszeit von-bis Zeile 1">
+            <input data-proto-field="waermepumpe_wartung_wt_std_1" aria-label="Arbeitsstunden Zeile 1" inputmode="decimal">
+            <input data-proto-field="waermepumpe_wartung_wt_anzahl_1" aria-label="Monteurzahl Zeile 1" inputmode="numeric">
+            <input data-proto-field="waermepumpe_wartung_wt_name_1" aria-label="Name des Monteurs Zeile 1">
+            <input data-proto-field="waermepumpe_wartung_wt_datum_2" data-date-field="true" aria-label="Datum Zeile 2">
+            <input data-proto-field="waermepumpe_wartung_wt_zeit_2" aria-label="Arbeitszeit von-bis Zeile 2">
+            <input data-proto-field="waermepumpe_wartung_wt_std_2" aria-label="Arbeitsstunden Zeile 2" inputmode="decimal">
+            <input data-proto-field="waermepumpe_wartung_wt_anzahl_2" aria-label="Monteurzahl Zeile 2" inputmode="numeric">
+            <input data-proto-field="waermepumpe_wartung_wt_name_2" aria-label="Name des Monteurs Zeile 2">
+            <input data-proto-field="waermepumpe_wartung_wt_datum_3" data-date-field="true" aria-label="Datum Zeile 3">
+            <input data-proto-field="waermepumpe_wartung_wt_zeit_3" aria-label="Arbeitszeit von-bis Zeile 3">
+            <input data-proto-field="waermepumpe_wartung_wt_std_3" aria-label="Arbeitsstunden Zeile 3" inputmode="decimal">
+            <input data-proto-field="waermepumpe_wartung_wt_anzahl_3" aria-label="Monteurzahl Zeile 3" inputmode="numeric">
+            <input data-proto-field="waermepumpe_wartung_wt_name_3" aria-label="Name des Monteurs Zeile 3">
+          </div>
+        </div>
+        <div class="page-body">
+          <div class="block">
+            <div class="sec-h">1. Anlagendaten Wärmepumpe</div>
+            <table class="tbl tbl-spacious">
+              <tr>
+                <th style="width:21%">Bauart</th><td style="width:29%" class="chk-inline"><label><input data-proto-field="pf_270" type="checkbox"> Luft/W</label> <label><input data-proto-field="pf_271" type="checkbox"> Sole/W</label> <label><input data-proto-field="pf_272" type="checkbox"> W/W</label></td>
+                <th style="width:21%">Hersteller / Typ</th><td style="width:29%"><input data-proto-field="pf_273" class="in" placeholder="Weishaupt / Viessmann"></td>
+              </tr>
+              <tr>
+                <th>Seriennummer</th><td><input data-proto-field="pf_274" class="in"></td>
+                <th>Baujahr / Leistung</th><td><input data-proto-field="pf_275" class="in" placeholder="JJJJ / kW"></td>
+              </tr>
+              <tr>
+                <th>Kältemittel / Menge</th><td><input data-proto-field="pf_276" class="in" placeholder="R290 / R32 / R410A · kg"></td>
+                <th>Aufstellungsort</th><td><input data-proto-field="pf_277" class="in"></td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="block flex-table-block">
+            <div class="sec-h">2. Checkliste Hydraulik, Wasserqualität, Kältekreis &amp; Elektrik</div>
+            <table class="tbl tbl-tall">
+              <thead><tr><th>Prüf- und Wartungspunkt</th><th style="width:6%" class="tc">i. O.</th><th style="width:9%" class="tc">Mangel</th><th style="width:6%" class="tc">n. v.</th><th style="width:24%">Messwert / Bemerkung</th></tr></thead>
+              <tbody>
+                <tr><td class="c-lbl">Schmutzfänger / Magnetit gereinigt & gespült</td><td class="c-chk"><input data-proto-field="pf_278" type="checkbox" aria-label="Schmutzfänger / Magnetit gereinigt & gespült i. O."></td><td class="c-chk"><input data-proto-field="pf_279" type="checkbox" aria-label="Schmutzfänger / Magnetit gereinigt & gespült Mangel"></td><td class="c-chk"><input data-proto-field="pf_280" type="checkbox" aria-label="Schmutzfänger / Magnetit gereinigt & gespült n. v."></td><td><input data-proto-field="pf_281" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Anlagendruck Heizkreis geprüft &amp; Anlage entlüftet</td><td class="c-chk"><input data-proto-field="pf_282" type="checkbox" aria-label="Anlagendruck Heizkreis geprüft &amp; Anlage entlüftet i. O."></td><td class="c-chk"><input data-proto-field="pf_283" type="checkbox" aria-label="Anlagendruck Heizkreis geprüft &amp; Anlage entlüftet Mangel"></td><td class="c-chk"><input data-proto-field="pf_284" type="checkbox" aria-label="Anlagendruck Heizkreis geprüft &amp; Anlage entlüftet n. v."></td><td><input data-proto-field="pf_285" class="in" placeholder="Ist: ___ bar"></td></tr>
+                <tr><td class="c-lbl">Membran-Ausdehnungsgefäß (MAG) Vordruck geprüft</td><td class="c-chk"><input data-proto-field="pf_286" type="checkbox" aria-label="Membran-Ausdehnungsgefäß (MAG) Vordruck geprüft i. O."></td><td class="c-chk"><input data-proto-field="pf_287" type="checkbox" aria-label="Membran-Ausdehnungsgefäß (MAG) Vordruck geprüft Mangel"></td><td class="c-chk"><input data-proto-field="pf_288" type="checkbox" aria-label="Membran-Ausdehnungsgefäß (MAG) Vordruck geprüft n. v."></td><td><input data-proto-field="pf_289" class="in" placeholder="Vordruck: ___ bar"></td></tr>
+                <tr><td class="c-lbl">Sicherheitsventil (SV) &amp; Überströmventil geprüft</td><td class="c-chk"><input data-proto-field="pf_290" type="checkbox" aria-label="Sicherheitsventil (SV) &amp; Überströmventil geprüft i. O."></td><td class="c-chk"><input data-proto-field="pf_291" type="checkbox" aria-label="Sicherheitsventil (SV) &amp; Überströmventil geprüft Mangel"></td><td class="c-chk"><input data-proto-field="pf_292" type="checkbox" aria-label="Sicherheitsventil (SV) &amp; Überströmventil geprüft n. v."></td><td><input data-proto-field="pf_293" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Umwälzpumpen &amp; 3-Wege-Ventil (Hzg./WW) geprüft</td><td class="c-chk"><input data-proto-field="pf_294" type="checkbox" aria-label="Umwälzpumpen &amp; 3-Wege-Ventil (Hzg./WW) geprüft i. O."></td><td class="c-chk"><input data-proto-field="pf_295" type="checkbox" aria-label="Umwälzpumpen &amp; 3-Wege-Ventil (Hzg./WW) geprüft Mangel"></td><td class="c-chk"><input data-proto-field="pf_296" type="checkbox" aria-label="Umwälzpumpen &amp; 3-Wege-Ventil (Hzg./WW) geprüft n. v."></td><td><input data-proto-field="pf_297" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Heizungswasser: pH, Leitfähigkeit & Härte geprüft</td><td class="c-chk"><input data-proto-field="pf_298" type="checkbox" aria-label="Heizungswasser: pH, Leitfähigkeit & Härte geprüft i. O."></td><td class="c-chk"><input data-proto-field="pf_299" type="checkbox" aria-label="Heizungswasser: pH, Leitfähigkeit & Härte geprüft Mangel"></td><td class="c-chk"><input data-proto-field="pf_300" type="checkbox" aria-label="Heizungswasser: pH, Leitfähigkeit & Härte geprüft n. v."></td><td><input data-proto-field="pf_301" class="in" placeholder="pH / µS/cm / °dH"></td></tr>
+                <tr><td class="c-lbl">Außengerät: Verdampfer &amp; Kondensatablauf gereinigt</td><td class="c-chk"><input data-proto-field="pf_302" type="checkbox" aria-label="Außengerät: Verdampfer &amp; Kondensatablauf gereinigt i. O."></td><td class="c-chk"><input data-proto-field="pf_303" type="checkbox" aria-label="Außengerät: Verdampfer &amp; Kondensatablauf gereinigt Mangel"></td><td class="c-chk"><input data-proto-field="pf_304" type="checkbox" aria-label="Außengerät: Verdampfer &amp; Kondensatablauf gereinigt n. v."></td><td><input data-proto-field="pf_305" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Kältekreis: Dichtheit (F-Gas) &amp; Isolierung geprüft</td><td class="c-chk"><input data-proto-field="pf_306" type="checkbox" aria-label="Kältekreis: Dichtheit (F-Gas) &amp; Isolierung geprüft i. O."></td><td class="c-chk"><input data-proto-field="pf_307" type="checkbox" aria-label="Kältekreis: Dichtheit (F-Gas) &amp; Isolierung geprüft Mangel"></td><td class="c-chk"><input data-proto-field="pf_308" type="checkbox" aria-label="Kältekreis: Dichtheit (F-Gas) &amp; Isolierung geprüft n. v."></td><td><input data-proto-field="pf_309" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Elektrik: Klemmen, Drehfeld, RCD &amp; EVU-Sperre</td><td class="c-chk"><input data-proto-field="pf_310" type="checkbox" aria-label="Elektrik: Klemmen, Drehfeld, RCD &amp; EVU-Sperre i. O."></td><td class="c-chk"><input data-proto-field="pf_311" type="checkbox" aria-label="Elektrik: Klemmen, Drehfeld, RCD &amp; EVU-Sperre Mangel"></td><td class="c-chk"><input data-proto-field="pf_312" type="checkbox" aria-label="Elektrik: Klemmen, Drehfeld, RCD &amp; EVU-Sperre n. v."></td><td><input data-proto-field="pf_313" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Heizstab getestet &amp; Fehlerspeicher ausgelesen</td><td class="c-chk"><input data-proto-field="pf_314" type="checkbox" aria-label="Heizstab getestet &amp; Fehlerspeicher ausgelesen i. O."></td><td class="c-chk"><input data-proto-field="pf_315" type="checkbox" aria-label="Heizstab getestet &amp; Fehlerspeicher ausgelesen Mangel"></td><td class="c-chk"><input data-proto-field="pf_316" type="checkbox" aria-label="Heizstab getestet &amp; Fehlerspeicher ausgelesen n. v."></td><td><input data-proto-field="pf_317" class="in" placeholder=""></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section></div>
+
+      <div class="a4-scale-box"><section class="a4-page">
+        
+        <div class="hdr-wrap hdr-p2">
+          <img src="form-bilder.png" alt="Fubosol Banner">
+          <div class="p2-subbar">
+            <span>Wärmepumpe – Wartungsprotokoll – Fortsetzung</span>
+            <span>Seite 2 / 2</span>
+          </div>
+        </div>
+        <div class="page-body p2-body">
+          <div class="block">
+            <div class="sec-h">3. Betriebs-, Zähler- &amp; Regelungsparameter</div>
+            <table class="tbl tbl-spacious">
+              <tr>
+                <th style="width:34.5%">Vorlauftemperatur Heizkreis</th><td style="width:15.5%"><input data-proto-field="pf_318" class="in tr" placeholder="°C"></td>
+                <th style="width:33.5%">Rücklauftemperatur (ΔT)</th><td style="width:16.5%"><input data-proto-field="pf_319" class="in tr" placeholder="°C / K"></td>
+              </tr>
+              <tr>
+                <th>Warmwassertemperatur (Ist/Soll)</th><td><input data-proto-field="pf_320" class="in tr" placeholder="°C"></td>
+                <th>Außentemperatur / Sole Ein-Aus</th><td><input data-proto-field="pf_321" class="in tr" placeholder="°C"></td>
+              </tr>
+              <tr>
+                <th>Volumenstrom / Durchfluss</th><td><input data-proto-field="pf_322" class="in tr" placeholder="l/h oder l/min"></td>
+                <th>Heizkurve (Steigung / Niveau)</th><td><input data-proto-field="pf_323" class="in tr" placeholder="z. B. 0,45 / 0 K"></td>
+              </tr>
+              <tr>
+                <th>Betriebsstunden Verdichter</th><td><input data-proto-field="pf_324" class="in tr" placeholder="h"></td>
+                <th>Anzahl Verdichterstarts</th><td><input data-proto-field="pf_325" class="in tr" placeholder="Starts"></td>
+              </tr>
+              <tr>
+                <th>Betriebsstunden Heizstab (2. WE)</th><td><input data-proto-field="pf_326" class="in tr" placeholder="h"></td>
+                <th>Aktuelle Störmeldungen</th><td><input data-proto-field="pf_327" class="in tr" placeholder="keine / Code"></td>
+              </tr>
+            </table>
+          </div>
+
+          
+        <div class="block">
+          <div class="sec-h">4. Verbrauchsmaterial / Ersatzteile</div>
+          <table class="tbl tbl-spacious">
+            <thead><tr><th style="width:14%" class="tc">Anzahl</th><th>Beschreibung / Artikel / Filterklasse</th></tr></thead>
+            <tbody><tr><td class="c-qty"><input data-proto-field="pf_328" class="in tc"></td><td><input data-proto-field="pf_329" class="in"></td></tr><tr><td class="c-qty"><input data-proto-field="pf_330" class="in tc"></td><td><input data-proto-field="pf_331" class="in"></td></tr><tr><td class="c-qty"><input data-proto-field="pf_332" class="in tc"></td><td><input data-proto-field="pf_333" class="in"></td></tr><tr><td class="c-qty"><input data-proto-field="pf_334" class="in tc"></td><td><input data-proto-field="pf_335" class="in"></td></tr><tr><td class="c-qty"><input data-proto-field="pf_336" class="in tc"></td><td><input data-proto-field="pf_337" class="in"></td></tr><tr><td class="c-qty"><input data-proto-field="pf_338" class="in tc"></td><td><input data-proto-field="pf_339" class="in"></td></tr></tbody>
+          </table>
+        </div>
+          
+        <div class="block notes-block">
+          <div class="sec-h">5. Festgestellte Mängel / Empfehlungen (z. B. Wasseraufbereitung / Nachrüstung)</div>
+          <textarea data-proto-field="pf_340" class="notes-area"></textarea>
+        </div>
+        </div>
+        <div class="ftr-wrap"><img src="stopka.png" alt="Fubosol Stopka">
+          <input class="p-ov p-ftr" style="left:12.2%;top:46.8%;width:22.8%;height:17.2%" data-proto-field="waermepumpe_wartung_ort" aria-label="Ort">
+          <input class="p-ov p-ftr" style="left:38.4%;top:46.8%;width:13.0%;height:17.2%" data-proto-field="waermepumpe_wartung_datum_unterschrift" data-date-field="true" aria-label="Datum">
+          <button type="button" class="proto-sign-target" data-proto-sign="waermepumpe_wartung" aria-label="Unterschrift des Kunden erfassen"><span class="prompt">✍ Hier unterschreiben</span><img alt="Unterschrift des Kunden" hidden></button></div>
+      </section></div>
+    </div>
+  
+    <div class="proto-group" data-proto="lueftung_inbetriebnahme">
+      <div class="a4-scale-box"><section class="a4-page">
+        
+        <div class="hdr-wrap hdr-notime">
+          <img src="form-naglowek.png" alt="Fubosol Header">
+          <div class="proto-title proto-title-notime">Lüftungsanlage – Inbetriebnahmeprotokoll</div>
+          <div class="page-num-tag">Seite 1 / 2</div>
+          <input class="p-ov p-top" style="left:15.1%;top:70.5%;width:22.6%;height:6.9%" data-proto-field="lueftung_inbetriebnahme_baustelle_1" aria-label="Baustelle Zeile 1">
+          <input class="p-ov p-top" style="left:9.8%;top:78.9%;width:27.9%;height:6.9%" data-proto-field="lueftung_inbetriebnahme_baustelle_2" aria-label="Baustelle Zeile 2">
+          <input class="p-ov p-top" style="left:9.8%;top:87.2%;width:27.9%;height:6.9%" data-proto-field="lueftung_inbetriebnahme_baustelle_3" aria-label="Baustelle Zeile 3">
+          <input class="p-ov p-top" style="left:47.7%;top:70.5%;width:20.2%;height:6.9%" data-proto-field="lueftung_inbetriebnahme_auftraggeber_1" aria-label="Auftraggeber Zeile 1">
+          <input class="p-ov p-top" style="left:40.3%;top:78.9%;width:27.6%;height:6.9%" data-proto-field="lueftung_inbetriebnahme_auftraggeber_2" aria-label="Auftraggeber Zeile 2">
+          <input class="p-ov p-top" style="left:40.3%;top:87.2%;width:27.6%;height:6.9%" data-proto-field="lueftung_inbetriebnahme_auftraggeber_3" aria-label="Auftraggeber Zeile 3">
+        </div>
+        <div class="page-body">
+          <div class="block">
+            <div class="sec-h">1. Anlagendaten RLT-Gerät</div>
+            <table class="tbl tbl-spacious">
+              <tr>
+                <th style="width:23.5%">Hersteller</th><td style="width:28%"><input data-proto-field="pf_345" class="in"></td>
+                <th style="width:24.5%">Gerätetyp / S/N</th><td style="width:24%"><input data-proto-field="pf_346" class="in"></td>
+              </tr>
+              <tr>
+                <th>Aufstellungsort</th><td><input data-proto-field="pf_347" class="in"></td>
+                <th>Nenn-Volumenstrom</th><td><input data-proto-field="pf_348" class="in" placeholder="ZUL / ABL m³/h"></td>
+              </tr>
+              <tr>
+                <th>Wärmerückgewinnung</th><td class="chk-inline"><label><input data-proto-field="pf_349" type="checkbox"> Kreuz</label> <label><input data-proto-field="pf_350" type="checkbox"> Rotation</label> <label><input data-proto-field="pf_351" type="checkbox"> KVS</label></td>
+                <th>Filterklassen ZUL / ABL</th><td><input data-proto-field="pf_352" class="in" placeholder="z. B. ePM1 55% / ePM10"></td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="block">
+            <div class="sec-h">2. DDC-Regler, Fühlersignale &amp; Klappenstellantriebe</div>
+            <table class="tbl tbl-spacious">
+              <tr>
+                <th style="width:26%">DDC-Parametrierung</th><td colspan="3" class="chk-inline"><label><input data-proto-field="pf_353" type="checkbox"> Anlagenspezifische Parametrierung vorhanden &amp; geprüft</label></td>
+              </tr>
+              <tr>
+                <th>Temperaturfühler</th><td colspan="3" class="chk-inline"><label><input data-proto-field="pf_354" type="checkbox"> ZUL</label> <label><input data-proto-field="pf_355" type="checkbox"> ABL/Raum</label> <label><input data-proto-field="pf_356" type="checkbox"> WRG-FOL</label> <label><input data-proto-field="pf_357" type="checkbox"> AUL</label></td>
+              </tr>
+              <tr>
+                <th>Feuchte- / Luftqualität</th><td colspan="3" class="chk-inline"><label><input data-proto-field="pf_358" type="checkbox"> Feuchte ZUL</label> <label><input data-proto-field="pf_359" type="checkbox"> Feuchte ABL</label> <label><input data-proto-field="pf_360" type="checkbox"> CO₂-Fühler</label> <label><input data-proto-field="pf_361" type="checkbox"> VOC / Sonstige</label></td>
+              </tr>
+              <tr>
+                <th>Klappenstellantriebe</th><td colspan="3" class="chk-inline"><label><input data-proto-field="pf_362" type="checkbox"> AUL</label> <label><input data-proto-field="pf_363" type="checkbox"> FOL</label> <label><input data-proto-field="pf_364" type="checkbox"> WRG-Bypass</label> <label><input data-proto-field="pf_365" type="checkbox"> UML</label> (Laufzeit &amp; Endlagen geprüft)</td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="block flex-table-block">
+            <div class="sec-h">3. Wärme- &amp; Kältebereitstellung, Brandschutz &amp; Sicherheitseinrichtungen</div>
+            <div class="two-col">
+              <table class="tbl tbl-tall">
+                <tr><td class="c-lbl">Erhitzer: Wärme (VL/RL)</td><td><input data-proto-field="pf_366" class="in tr" placeholder="°C / °C"></td></tr>
+                <tr><td class="c-lbl">Erhitzer-Ventil &amp; Pumpe</td><td class="chk-yn"><label><input data-proto-field="pf_367" type="checkbox"> i. O.</label> <label><input data-proto-field="pf_368" type="checkbox"> n. v.</label></td></tr>
+                <tr><td class="c-lbl">Frostschutzfühler (QAF)</td><td><input data-proto-field="pf_369" class="in tr" placeholder="Einstellw. °C"></td></tr>
+                <tr><td class="c-lbl">Kühler (DX/KW) &amp; Ventil</td><td class="chk-yn"><label><input data-proto-field="pf_370" type="checkbox"> i. O.</label> <label><input data-proto-field="pf_371" type="checkbox"> n. v.</label></td></tr>
+                <tr><td class="c-lbl">E-Erhitzer (STB/TW)</td><td class="chk-yn"><label><input data-proto-field="pf_372" type="checkbox"> i. O.</label> <label><input data-proto-field="pf_373" type="checkbox"> n. v.</label></td></tr>
+                <tr><td class="c-lbl">Kondensatablauf / Siphon</td><td class="chk-yn"><label><input data-proto-field="pf_374" type="checkbox"> i. O.</label> <label><input data-proto-field="pf_375" type="checkbox"> n. v.</label></td></tr>
+              </table>
+              <table class="tbl tbl-tall">
+                <tr><td class="c-lbl">Brandschutzklappen (BSK)</td><td><input data-proto-field="pf_376" class="in tr" placeholder="Stck. / i. O."></td></tr>
+                <tr><td class="c-lbl">Kanalrauchmelder (KRM)</td><td><input data-proto-field="pf_377" class="in tr" placeholder="Stck. / i. O."></td></tr>
+                <tr><td class="c-lbl">BMZ / GLT-Kontakt</td><td class="chk-yn"><label><input data-proto-field="pf_378" type="checkbox"> i. O.</label> <label><input data-proto-field="pf_379" type="checkbox"> n. v.</label></td></tr>
+                <tr><td class="c-lbl">Volumenstromregler (VSR)</td><td class="chk-yn"><label><input data-proto-field="pf_380" type="checkbox"> i. O.</label> <label><input data-proto-field="pf_381" type="checkbox"> n. v.</label></td></tr>
+                <tr><td class="c-lbl">Befeuchter / Schwimmer</td><td class="chk-yn"><label><input data-proto-field="pf_382" type="checkbox"> i. O.</label> <label><input data-proto-field="pf_383" type="checkbox"> n. v.</label></td></tr>
+                <tr><td class="c-lbl">Anlagenschalter / Not-Aus</td><td class="chk-yn"><label><input data-proto-field="pf_384" type="checkbox"> i. O.</label> <label><input data-proto-field="pf_385" type="checkbox"> n. v.</label></td></tr>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section></div>
+
+      <div class="a4-scale-box"><section class="a4-page">
+        
+        <div class="hdr-wrap hdr-p2">
+          <img src="form-bilder.png" alt="Fubosol Banner">
+          <div class="p2-subbar">
+            <span>Lüftungsanlage – Inbetriebnahmeprotokoll – Fortsetzung</span>
+            <span>Seite 2 / 2</span>
+          </div>
+        </div>
+        <div class="page-body p2-body">
+          <div class="block">
+            <div class="sec-h">4. Messwerte Ventilatoren (ZULUFT &amp; ABLUFT) &amp; Filterüberwachung</div>
+            <table class="tbl tbl-spacious">
+              <thead><tr><th style="width:41%">Parameter</th><th style="width:29.5%">Ventilator ZULUFT</th><th style="width:29.5%">Ventilator ABLUFT</th></tr></thead>
+              <tbody>
+                <tr><td class="c-lbl">Antrieb / Spannung</td><td class="chk-inline"><label><input data-proto-field="pf_386" type="checkbox"> EC</label> <label><input data-proto-field="pf_387" type="checkbox"> FU</label> <label><input data-proto-field="pf_388" type="checkbox"> 230V</label> <label><input data-proto-field="pf_389" type="checkbox"> 400V</label></td><td class="chk-inline"><label><input data-proto-field="pf_390" type="checkbox"> EC</label> <label><input data-proto-field="pf_391" type="checkbox"> FU</label> <label><input data-proto-field="pf_392" type="checkbox"> 230V</label> <label><input data-proto-field="pf_393" type="checkbox"> 400V</label></td></tr>
+                <tr><td class="c-lbl">Regelart (Druck Pa / Vol.-Strom m³/h)</td><td><input data-proto-field="pf_394" class="in" placeholder="Pa / m³/h"></td><td><input data-proto-field="pf_395" class="in" placeholder="Pa / m³/h"></td></tr>
+                <tr><td class="c-lbl">Drehzahl kl. / gr. Stufe (%)</td><td><input data-proto-field="pf_396" class="in" placeholder="z. B. 50 % / 80 %"></td><td><input data-proto-field="pf_397" class="in" placeholder="z. B. 50 % / 80 %"></td></tr>
+                <tr><td class="c-lbl">Nennleistung / Nennstrom (Typenschild)</td><td><input data-proto-field="pf_398" class="in" placeholder="kW / A"></td><td><input data-proto-field="pf_399" class="in" placeholder="kW / A"></td></tr>
+                <tr><td class="c-lbl">Betriebsstrom gemessen (A)</td><td><input data-proto-field="pf_400" class="in tr" placeholder="A"></td><td><input data-proto-field="pf_401" class="in tr" placeholder="A"></td></tr>
+                <tr><td class="c-lbl">Filter-Differenzdruck / Druckschalter (Pa)</td><td><input data-proto-field="pf_402" class="in tr" placeholder="Pa"></td><td><input data-proto-field="pf_403" class="in tr" placeholder="Pa"></td></tr>
+                <tr><td class="c-lbl">Luftstromüberwachung (Pa / m/s)</td><td><input data-proto-field="pf_404" class="in tr" placeholder="Pa / m/s"></td><td><input data-proto-field="pf_405" class="in tr" placeholder="Pa / m/s"></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="block">
+            <div class="sec-h">5. Sollwerte &amp; Betreibereinweisung</div>
+            <table class="tbl tbl-spacious">
+              <tr>
+                <th style="width:27%">Sollwert Kühlen</th><td style="width:24.5%"><input data-proto-field="pf_406" class="in" placeholder="Komf. / Eco °C"></td>
+                <th style="width:33.5%">Sollwert Heizen</th><td style="width:15%"><input data-proto-field="pf_407" class="in" placeholder="°C / °C"></td>
+              </tr>
+              <tr>
+                <th>Zeitschaltuhr / Nachtlüften</th><td class="chk-inline"><label><input data-proto-field="pf_408" type="checkbox"> Zeitprogr.</label> <label><input data-proto-field="pf_409" type="checkbox"> Nachtlüft.</label></td>
+                <th>Fernbedientableau / Störmeldung</th><td class="chk-yn"><label><input data-proto-field="pf_410" type="checkbox"> i. O.</label> <label><input data-proto-field="pf_411" type="checkbox"> n. v.</label></td>
+              </tr>
+              <tr>
+                <th>Einweisung erfolgt</th><td colspan="3" class="chk-inline"><label><input data-proto-field="pf_412" type="checkbox"> Grundfunktionen</label> <label><input data-proto-field="pf_413" type="checkbox"> Reglerbedienung</label> &nbsp; Name: <input data-proto-field="pf_414" class="in" style="width:140px;display:inline-block;border-bottom:1px solid #888"></td>
+              </tr>
+            </table>
+          </div>
+
+          
+        <div class="block notes-block">
+          <div class="sec-h">6. Bemerkungen / Besondere Einstellungen</div>
+          <textarea data-proto-field="pf_415" class="notes-area"></textarea>
+          
+        </div>
+        </div>
+        <div class="ftr-wrap"><img src="stopka.png" alt="Fubosol Stopka">
+          <input class="p-ov p-ftr" style="left:12.2%;top:46.8%;width:22.8%;height:17.2%" data-proto-field="lueftung_inbetriebnahme_ort" aria-label="Ort">
+          <input class="p-ov p-ftr" style="left:38.4%;top:46.8%;width:13.0%;height:17.2%" data-proto-field="lueftung_inbetriebnahme_datum_unterschrift" data-date-field="true" aria-label="Datum">
+          <button type="button" class="proto-sign-target" data-proto-sign="lueftung_inbetriebnahme" aria-label="Unterschrift des Kunden erfassen"><span class="prompt">✍ Hier unterschreiben</span><img alt="Unterschrift des Kunden" hidden></button></div>
+      </section></div>
+    </div>
+  
+    <div class="proto-group" data-proto="lueftung_wartung">
+      <div class="a4-scale-box"><section class="a4-page">
+        
+        <div class="hdr-wrap hdr-time">
+          <img src="form-naglowek-azeit.png" alt="Fubosol Header">
+          <div class="proto-title proto-title-time">Lüftungsanlage – Wartungsprotokoll</div>
+          <div class="page-num-tag">Seite 1 / 2</div>
+          <input class="p-ov p-top" style="left:15.1%;top:49.15%;width:22.6%;height:4.65%" data-proto-field="lueftung_wartung_baustelle_1" aria-label="Baustelle Zeile 1">
+          <input class="p-ov p-top" style="left:9.8%;top:54.75%;width:27.9%;height:4.65%" data-proto-field="lueftung_wartung_baustelle_2" aria-label="Baustelle Zeile 2">
+          <input class="p-ov p-top" style="left:9.8%;top:60.40%;width:27.9%;height:4.65%" data-proto-field="lueftung_wartung_baustelle_3" aria-label="Baustelle Zeile 3">
+          <input class="p-ov p-top" style="left:47.7%;top:49.15%;width:20.2%;height:4.65%" data-proto-field="lueftung_wartung_auftraggeber_1" aria-label="Auftraggeber Zeile 1">
+          <input class="p-ov p-top" style="left:40.3%;top:54.75%;width:27.6%;height:4.65%" data-proto-field="lueftung_wartung_auftraggeber_2" aria-label="Auftraggeber Zeile 2">
+          <input class="p-ov p-top" style="left:40.3%;top:60.40%;width:27.6%;height:4.65%" data-proto-field="lueftung_wartung_auftraggeber_3" aria-label="Auftraggeber Zeile 3">
+          <input class="p-ov p-top" style="left:82.0%;top:49.15%;width:13.2%;height:4.65%" data-proto-field="lueftung_wartung_anfahrt" aria-label="Rüstzeit" inputmode="decimal">
+          <input class="p-ov p-top" style="left:82.0%;top:54.75%;width:13.2%;height:4.65%" data-proto-field="lueftung_wartung_km" aria-label="Fahrtkilometer" inputmode="decimal">
+          <select class="p-ov p-top p-sel" style="left:82.0%;top:60.35%;width:10.5%;height:4.75%" data-proto-field="lueftung_wartung_pauschale" aria-label="Fahrtpauschale"><option value=""></option><option value="ja">ja</option><option value="nein">nein</option></select>
+          <div class="p-worktable">
+            <input data-proto-field="lueftung_wartung_wt_datum_1" data-date-field="true" aria-label="Datum Zeile 1">
+            <input data-proto-field="lueftung_wartung_wt_zeit_1" aria-label="Arbeitszeit von-bis Zeile 1">
+            <input data-proto-field="lueftung_wartung_wt_std_1" aria-label="Arbeitsstunden Zeile 1" inputmode="decimal">
+            <input data-proto-field="lueftung_wartung_wt_anzahl_1" aria-label="Monteurzahl Zeile 1" inputmode="numeric">
+            <input data-proto-field="lueftung_wartung_wt_name_1" aria-label="Name des Monteurs Zeile 1">
+            <input data-proto-field="lueftung_wartung_wt_datum_2" data-date-field="true" aria-label="Datum Zeile 2">
+            <input data-proto-field="lueftung_wartung_wt_zeit_2" aria-label="Arbeitszeit von-bis Zeile 2">
+            <input data-proto-field="lueftung_wartung_wt_std_2" aria-label="Arbeitsstunden Zeile 2" inputmode="decimal">
+            <input data-proto-field="lueftung_wartung_wt_anzahl_2" aria-label="Monteurzahl Zeile 2" inputmode="numeric">
+            <input data-proto-field="lueftung_wartung_wt_name_2" aria-label="Name des Monteurs Zeile 2">
+            <input data-proto-field="lueftung_wartung_wt_datum_3" data-date-field="true" aria-label="Datum Zeile 3">
+            <input data-proto-field="lueftung_wartung_wt_zeit_3" aria-label="Arbeitszeit von-bis Zeile 3">
+            <input data-proto-field="lueftung_wartung_wt_std_3" aria-label="Arbeitsstunden Zeile 3" inputmode="decimal">
+            <input data-proto-field="lueftung_wartung_wt_anzahl_3" aria-label="Monteurzahl Zeile 3" inputmode="numeric">
+            <input data-proto-field="lueftung_wartung_wt_name_3" aria-label="Name des Monteurs Zeile 3">
+          </div>
+        </div>
+        <div class="page-body">
+          <div class="block">
+            <div class="sec-h">1. Anlagendaten RLT-Anlage</div>
+            <table class="tbl tbl-spacious">
+              <tr>
+                <th style="width:20%">Hersteller</th><td style="width:30%"><input data-proto-field="pf_416" class="in"></td>
+                <th style="width:25%">Gerätetyp / S/N</th><td style="width:25%"><input data-proto-field="pf_417" class="in"></td>
+              </tr>
+              <tr>
+                <th>Baujahr / Standort</th><td><input data-proto-field="pf_418" class="in"></td>
+                <th>Filterklassen ZUL / ABL</th><td><input data-proto-field="pf_419" class="in" placeholder="z. B. ePM1 55% / ePM10"></td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="block flex-table-block">
+            <div class="sec-h">2. Wartungs- &amp; Hygieneprüfung (Checkliste)</div>
+            <table class="tbl tbl-tall">
+              <thead><tr><th>Wartungstätigkeit</th><th style="width:6%" class="tc">i. O.</th><th style="width:9%" class="tc">Mangel</th><th style="width:6%" class="tc">n. v.</th><th style="width:22%">Bemerkung</th></tr></thead>
+              <tbody>
+                <tr><td class="c-lbl">ZUL-/ABL-Filter erneuert, Filterkammer gereinigt</td><td class="c-chk"><input data-proto-field="pf_420" type="checkbox" aria-label="ZUL-/ABL-Filter erneuert, Filterkammer gereinigt i. O."></td><td class="c-chk"><input data-proto-field="pf_421" type="checkbox" aria-label="ZUL-/ABL-Filter erneuert, Filterkammer gereinigt Mangel"></td><td class="c-chk"><input data-proto-field="pf_422" type="checkbox" aria-label="ZUL-/ABL-Filter erneuert, Filterkammer gereinigt n. v."></td><td><input data-proto-field="pf_423" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">WRG (Kreuz-/Rotations-WT) gereinigt &amp; geprüft</td><td class="c-chk"><input data-proto-field="pf_424" type="checkbox" aria-label="WRG (Kreuz-/Rotations-WT) gereinigt &amp; geprüft i. O."></td><td class="c-chk"><input data-proto-field="pf_425" type="checkbox" aria-label="WRG (Kreuz-/Rotations-WT) gereinigt &amp; geprüft Mangel"></td><td class="c-chk"><input data-proto-field="pf_426" type="checkbox" aria-label="WRG (Kreuz-/Rotations-WT) gereinigt &amp; geprüft n. v."></td><td><input data-proto-field="pf_427" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Ventilatoren (Laufrad, Lager, Riemen/EC, Dämpfer)</td><td class="c-chk"><input data-proto-field="pf_428" type="checkbox" aria-label="Ventilatoren (Laufrad, Lager, Riemen/EC, Dämpfer) i. O."></td><td class="c-chk"><input data-proto-field="pf_429" type="checkbox" aria-label="Ventilatoren (Laufrad, Lager, Riemen/EC, Dämpfer) Mangel"></td><td class="c-chk"><input data-proto-field="pf_430" type="checkbox" aria-label="Ventilatoren (Laufrad, Lager, Riemen/EC, Dämpfer) n. v."></td><td><input data-proto-field="pf_431" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Kondensatwanne, Siphon &amp; Ablauf gereinigt/desinfiziert</td><td class="c-chk"><input data-proto-field="pf_432" type="checkbox" aria-label="Kondensatwanne, Siphon &amp; Ablauf gereinigt/desinfiziert i. O."></td><td class="c-chk"><input data-proto-field="pf_433" type="checkbox" aria-label="Kondensatwanne, Siphon &amp; Ablauf gereinigt/desinfiziert Mangel"></td><td class="c-chk"><input data-proto-field="pf_434" type="checkbox" aria-label="Kondensatwanne, Siphon &amp; Ablauf gereinigt/desinfiziert n. v."></td><td><input data-proto-field="pf_435" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Wärmeübertrager (Erhitzer/Kühler) gereinigt/entlüftet</td><td class="c-chk"><input data-proto-field="pf_436" type="checkbox" aria-label="Wärmeübertrager (Erhitzer/Kühler) gereinigt/entlüftet i. O."></td><td class="c-chk"><input data-proto-field="pf_437" type="checkbox" aria-label="Wärmeübertrager (Erhitzer/Kühler) gereinigt/entlüftet Mangel"></td><td class="c-chk"><input data-proto-field="pf_438" type="checkbox" aria-label="Wärmeübertrager (Erhitzer/Kühler) gereinigt/entlüftet n. v."></td><td><input data-proto-field="pf_439" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Frostschutz (QAF) &amp; Pumpen / Ventile getestet</td><td class="c-chk"><input data-proto-field="pf_440" type="checkbox" aria-label="Frostschutz (QAF) &amp; Pumpen / Ventile getestet i. O."></td><td class="c-chk"><input data-proto-field="pf_441" type="checkbox" aria-label="Frostschutz (QAF) &amp; Pumpen / Ventile getestet Mangel"></td><td class="c-chk"><input data-proto-field="pf_442" type="checkbox" aria-label="Frostschutz (QAF) &amp; Pumpen / Ventile getestet n. v."></td><td><input data-proto-field="pf_443" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Luftklappen &amp; Antriebe (AUL/FOL/Bypass) geprüft</td><td class="c-chk"><input data-proto-field="pf_444" type="checkbox" aria-label="Luftklappen &amp; Antriebe (AUL/FOL/Bypass) geprüft i. O."></td><td class="c-chk"><input data-proto-field="pf_445" type="checkbox" aria-label="Luftklappen &amp; Antriebe (AUL/FOL/Bypass) geprüft Mangel"></td><td class="c-chk"><input data-proto-field="pf_446" type="checkbox" aria-label="Luftklappen &amp; Antriebe (AUL/FOL/Bypass) geprüft n. v."></td><td><input data-proto-field="pf_447" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Brandschutzklappen &amp; Kanalrauchmelder geprüft</td><td class="c-chk"><input data-proto-field="pf_448" type="checkbox" aria-label="Brandschutzklappen &amp; Kanalrauchmelder geprüft i. O."></td><td class="c-chk"><input data-proto-field="pf_449" type="checkbox" aria-label="Brandschutzklappen &amp; Kanalrauchmelder geprüft Mangel"></td><td class="c-chk"><input data-proto-field="pf_450" type="checkbox" aria-label="Brandschutzklappen &amp; Kanalrauchmelder geprüft n. v."></td><td><input data-proto-field="pf_451" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Schaltschrank, Klemmen, Sicherheit &amp; Fehlerspeicher</td><td class="c-chk"><input data-proto-field="pf_452" type="checkbox" aria-label="Schaltschrank, Klemmen, Sicherheit &amp; Fehlerspeicher i. O."></td><td class="c-chk"><input data-proto-field="pf_453" type="checkbox" aria-label="Schaltschrank, Klemmen, Sicherheit &amp; Fehlerspeicher Mangel"></td><td class="c-chk"><input data-proto-field="pf_454" type="checkbox" aria-label="Schaltschrank, Klemmen, Sicherheit &amp; Fehlerspeicher n. v."></td><td><input data-proto-field="pf_455" class="in" placeholder=""></td></tr>
+                <tr><td class="c-lbl">Hygienischer Gesamtzustand der Anlage bewertet</td><td class="c-chk"><input data-proto-field="pf_456" type="checkbox" aria-label="Hygienischer Gesamtzustand der Anlage bewertet i. O."></td><td class="c-chk"><input data-proto-field="pf_457" type="checkbox" aria-label="Hygienischer Gesamtzustand der Anlage bewertet Mangel"></td><td class="c-chk"><input data-proto-field="pf_458" type="checkbox" aria-label="Hygienischer Gesamtzustand der Anlage bewertet n. v."></td><td><input data-proto-field="pf_459" class="in" placeholder=""></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section></div>
+
+      <div class="a4-scale-box"><section class="a4-page">
+        
+        <div class="hdr-wrap hdr-p2">
+          <img src="form-bilder.png" alt="Fubosol Banner">
+          <div class="p2-subbar">
+            <span>Lüftungsanlage – Wartungsprotokoll – Fortsetzung</span>
+            <span>Seite 2 / 2</span>
+          </div>
+        </div>
+        <div class="page-body p2-body">
+          <div class="block">
+            <div class="sec-h">3. Messwerte (vor / nach Filterwechsel)</div>
+            <table class="tbl tbl-spacious">
+              <tr>
+                <th style="width:31%">Differenzdruck Filter ZUL</th><td style="width:19%"><input data-proto-field="pf_460" class="in tr" placeholder="vor / nach Pa"></td>
+                <th style="width:31%">Differenzdruck Filter ABL</th><td style="width:19%"><input data-proto-field="pf_461" class="in tr" placeholder="vor / nach Pa"></td>
+              </tr>
+              <tr>
+                <th>Betriebsstrom Ventilator ZUL</th><td><input data-proto-field="pf_462" class="in tr" placeholder="A"></td>
+                <th>Betriebsstrom Ventilator ABL</th><td><input data-proto-field="pf_463" class="in tr" placeholder="A"></td>
+              </tr>
+              <tr>
+                <th>Zuluft- / Ablufttemperatur</th><td><input data-proto-field="pf_464" class="in tr" placeholder="°C / °C"></td>
+                <th>Außenlufttemperatur</th><td><input data-proto-field="pf_465" class="in tr" placeholder="°C"></td>
+              </tr>
+              <tr>
+                <th>Störmeldungen / Fehlerspeicher</th><td colspan="3"><input data-proto-field="pf_466" class="in" placeholder="keine / Details"></td>
+              </tr>
+            </table>
+          </div>
+
+          
+        <div class="block">
+          <div class="sec-h">4. Verbrauchsmaterial / Ersatzteile</div>
+          <table class="tbl tbl-spacious">
+            <thead><tr><th style="width:14%" class="tc">Anzahl</th><th>Beschreibung / Artikel / Filterklasse</th></tr></thead>
+            <tbody><tr><td class="c-qty"><input data-proto-field="pf_467" class="in tc"></td><td><input data-proto-field="pf_468" class="in"></td></tr><tr><td class="c-qty"><input data-proto-field="pf_469" class="in tc"></td><td><input data-proto-field="pf_470" class="in"></td></tr><tr><td class="c-qty"><input data-proto-field="pf_471" class="in tc"></td><td><input data-proto-field="pf_472" class="in"></td></tr><tr><td class="c-qty"><input data-proto-field="pf_473" class="in tc"></td><td><input data-proto-field="pf_474" class="in"></td></tr><tr><td class="c-qty"><input data-proto-field="pf_475" class="in tc"></td><td><input data-proto-field="pf_476" class="in"></td></tr><tr><td class="c-qty"><input data-proto-field="pf_477" class="in tc"></td><td><input data-proto-field="pf_478" class="in"></td></tr></tbody>
+          </table>
+        </div>
+          
+        <div class="block notes-block">
+          <div class="sec-h">5. Festgestellte Mängel / Hygienehinweise / Empfehlungen</div>
+          <textarea data-proto-field="pf_479" class="notes-area"></textarea>
+        </div>
+        </div>
+        <div class="ftr-wrap"><img src="stopka.png" alt="Fubosol Stopka">
+          <input class="p-ov p-ftr" style="left:12.2%;top:46.8%;width:22.8%;height:17.2%" data-proto-field="lueftung_wartung_ort" aria-label="Ort">
+          <input class="p-ov p-ftr" style="left:38.4%;top:46.8%;width:13.0%;height:17.2%" data-proto-field="lueftung_wartung_datum_unterschrift" data-date-field="true" aria-label="Datum">
+          <button type="button" class="proto-sign-target" data-proto-sign="lueftung_wartung" aria-label="Unterschrift des Kunden erfassen"><span class="prompt">✍ Hier unterschreiben</span><img alt="Unterschrift des Kunden" hidden></button></div>
+      </section></div>
+    </div>
+
   </div>
   <div class="sheet-wrap" id="sheetWrap">
     <!-- SEITE 1 -->
@@ -961,11 +1861,11 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
       <button type="button" class="am-close-btn no-print" id="closeAufmassBtn" title="Aufmaß / Material schließen" aria-label="Aufmaß / Material schließen">✕</button>
       <div class="am-subbadge no-print" id="amPage1Badge" hidden="">Seite 1 / 2</div>
 
-      <input class="am-field am-topfield" style="left:9.3%;top:19.45%;width:27.6%" data-am-field="Baustelle-1" aria-label="Baustelle Zeile 1">
+      <input class="am-field am-topfield" style="left:14.7%;top:19.45%;width:22.2%" data-am-field="Baustelle-1" aria-label="Baustelle Zeile 1">
       <input class="am-field am-topfield" style="left:9.3%;top:21.70%;width:27.6%" data-am-field="Baustelle-2" aria-label="Baustelle Zeile 2">
       <input class="am-field am-topfield" style="left:9.3%;top:23.92%;width:27.6%" data-am-field="Baustelle-3" aria-label="Baustelle Zeile 3">
 
-      <input class="am-field am-topfield" style="left:39.4%;top:19.45%;width:27.6%" data-am-field="Auftraggeber-1" aria-label="Auftraggeber Zeile 1">
+      <input class="am-field am-topfield" style="left:47.0%;top:19.45%;width:20.0%" data-am-field="Auftraggeber-1" aria-label="Auftraggeber Zeile 1">
       <input class="am-field am-topfield" style="left:39.4%;top:21.70%;width:27.6%" data-am-field="Auftraggeber-2" aria-label="Auftraggeber Zeile 2">
       <input class="am-field am-topfield" style="left:39.4%;top:23.92%;width:27.6%" data-am-field="Auftraggeber-3" aria-label="Auftraggeber Zeile 3">
 
@@ -985,11 +1885,11 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
       <button type="button" class="am-close-btn no-print" id="closeAufmass2Btn" title="Aufmaß / Material schließen" aria-label="Aufmaß / Material schließen">✕</button>
       <div class="am-subbadge no-print" id="amPage2Badge">Seite 2 / 2</div>
 
-      <input class="am-field am-topfield" style="left:9.3%;top:19.45%;width:27.6%" data-am-sync-field="Baustelle-1" aria-label="Baustelle Zeile 1 (Seite 2)">
+      <input class="am-field am-topfield" style="left:14.7%;top:19.45%;width:22.2%" data-am-sync-field="Baustelle-1" aria-label="Baustelle Zeile 1 (Seite 2)">
       <input class="am-field am-topfield" style="left:9.3%;top:21.70%;width:27.6%" data-am-sync-field="Baustelle-2" aria-label="Baustelle Zeile 2 (Seite 2)">
       <input class="am-field am-topfield" style="left:9.3%;top:23.92%;width:27.6%" data-am-sync-field="Baustelle-3" aria-label="Baustelle Zeile 3 (Seite 2)">
 
-      <input class="am-field am-topfield" style="left:39.4%;top:19.45%;width:27.6%" data-am-sync-field="Auftraggeber-1" aria-label="Auftraggeber Zeile 1 (Seite 2)">
+      <input class="am-field am-topfield" style="left:47.0%;top:19.45%;width:20.0%" data-am-sync-field="Auftraggeber-1" aria-label="Auftraggeber Zeile 1 (Seite 2)">
       <input class="am-field am-topfield" style="left:39.4%;top:21.70%;width:27.6%" data-am-sync-field="Auftraggeber-2" aria-label="Auftraggeber Zeile 2 (Seite 2)">
       <input class="am-field am-topfield" style="left:39.4%;top:23.92%;width:27.6%" data-am-sync-field="Auftraggeber-3" aria-label="Auftraggeber Zeile 3 (Seite 2)">
 
@@ -1009,11 +1909,11 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
         <label for="zoomScale">Dokumentgröße: <strong id="zoomValue">100 %</strong></label>
         <div class="slider-row">
           <button type="button" class="step-btn" id="zoomMinusBtn" title="Dokument verkleinern (−5 %)" aria-label="Dokument verkleinern">−</button>
-          <input id="zoomScale" type="range" min="50" max="160" value="100" step="5">
+          <input id="zoomScale" type="range" min="50" max="200" value="100" step="5">
           <button type="button" class="step-btn" id="zoomPlusBtn" title="Dokument vergrößern (+5 %)" aria-label="Dokument vergrößern">+</button>
         </div>
       </div>
-      <button type="button" class="primary" id="saveLwHistoryOnlyBtn" style="display:none;height:30px;padding:0 11px;font-size:12px" title="Aktuellen Stand der Lohnwoche in der Historie sichern">💾 In Historie speichern</button>
+      <button type="button" class="primary" id="saveLwHistoryOnlyBtn" style="display:none;height:30px;padding:0 12px;font-size:12px;align-items:center;justify-content:center;text-align:center;line-height:1" title="Aktuellen Stand der Lohnwoche in der Historie sichern">💾 In Historie speichern</button>
     </div>
     <div>
       <label for="sigScale">Größe der Unterschrift: <strong id="scaleValue">100 %</strong></label>
@@ -1362,6 +2262,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    }
    aufmassWrap.appendChild(sheet);
    if(ta&&typeof bindKeyboardVoiceCommands==='function')bindKeyboardVoiceCommands(ta);
+   if(ta&&typeof bindSmartListHandlers==='function')bindSmartListHandlers(ta);
    sheet.querySelectorAll('[data-date-field="true"]').forEach(bindDatePickerField);
    attachAufmassSheetEvents(sheet,pageIndex1Based);
    return sheet;
@@ -1759,14 +2660,121 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    });
  }
 
- function updateFormView(){
+ 
+const PROTO_FORM_IDS=['klima_inbetriebnahme','klima_wartung','waermepumpe_inbetriebnahme','waermepumpe_wartung','lueftung_inbetriebnahme','lueftung_wartung'];
+const PROTO_TITLES={
+  klima_inbetriebnahme:'Klimaanlage - Inbetriebnahmeprotokoll',
+  klima_wartung:'Klimaanlage - Wartungsprotokoll',
+  waermepumpe_inbetriebnahme:'Wärmepumpe - Inbetriebnahmeprotokoll',
+  waermepumpe_wartung:'Wärmepumpe - Wartungsprotokoll',
+  lueftung_inbetriebnahme:'Lüftungsanlage - Inbetriebnahmeprotokoll',
+  lueftung_wartung:'Lüftungsanlage - Wartungsprotokoll'
+};
+const protocolsWrap=document.getElementById('protocolsWrap');
+let lastProtoNotesToastAt=0;
+function enforceProtoNotesLimit(ta,showNotice){
+  if(!ta||!ta.classList||!ta.classList.contains('notes-area'))return false;
+  if(ta.clientHeight<10)return false;
+  const fits=()=>ta.scrollHeight<=ta.clientHeight+1;
+  if(fits()){
+    ta._lastValidVal=ta.value;
+    return false;
+  }
+  const curVal=ta.value;
+  const selStart=ta.selectionStart;
+  const prevVal=(typeof ta._lastValidVal==='string')?ta._lastValidVal:'';
+  if(prevVal&&curVal.length<=prevVal.length+2){
+    ta.value=prevVal;
+    if(fits()){
+      try{
+        const pos=Math.max(0,Math.min(prevVal.length,(selStart||prevVal.length)-(curVal.length-prevVal.length)));
+        ta.setSelectionRange(pos,pos);
+      }catch(_){}
+      if(showNotice&&Date.now()-lastProtoNotesToastAt>1600){
+        lastProtoNotesToastAt=Date.now();
+        showToast('Maximale Zeilenanzahl im Feld Notizen erreicht.');
+      }
+      return true;
+    }
+  }
+  let lo=0,hi=curVal.length,best=0;
+  while(lo<=hi){
+    const mid=(lo+hi)>>1;
+    ta.value=curVal.slice(0,mid);
+    if(fits()){best=mid;lo=mid+1;}else{hi=mid-1;}
+  }
+  let cut=curVal.slice(0,best);
+  if(best<curVal.length&&best>0&&!/[\s\n]/.test(curVal[best])){
+    const lastBreak=Math.max(cut.lastIndexOf(' '),cut.lastIndexOf('\n'));
+    if(lastBreak>best-24&&lastBreak>0)cut=cut.slice(0,lastBreak);
+  }
+  ta.value=cut.replace(/[ \t]+$/,'');
+  ta._lastValidVal=ta.value;
+  if(showNotice&&Date.now()-lastProtoNotesToastAt>1600){
+    lastProtoNotesToastAt=Date.now();
+    showToast('Maximale Zeilenanzahl im Feld Notizen erreicht.');
+  }
+  return true;
+}
+if(protocolsWrap){
+  protocolsWrap.querySelectorAll('.notes-area').forEach(ta=>{
+    ta._lastValidVal=ta.value||'';
+    ta.addEventListener('focus',()=>{ta._lastValidVal=ta.value||'';});
+    ta.addEventListener('keydown',(e)=>{
+      if(e.key==='Enter'&&ta.clientHeight>=10){
+        const s=ta.selectionStart,en=ta.selectionEnd,val=ta.value;
+        ta.value=val.slice(0,s)+'\n'+val.slice(en);
+        const overflows=ta.scrollHeight>ta.clientHeight+1;
+        ta.value=val;
+        try{ta.setSelectionRange(s,en);}catch(_){}
+        if(overflows){
+          e.preventDefault();
+          if(Date.now()-lastProtoNotesToastAt>1600){
+            lastProtoNotesToastAt=Date.now();
+            showToast('Maximale Zeilenanzahl im Feld Notizen erreicht.');
+          }
+        }
+      }
+    });
+    ta.addEventListener('input',()=>{
+      enforceProtoNotesLimit(ta,true);
+    });
+  });
+  protocolsWrap.addEventListener('input',()=>{if(typeof saveDraft==='function')saveDraft()});
+  protocolsWrap.addEventListener('change',()=>{if(typeof saveDraft==='function')saveDraft()});
+}
+
+const DEFAULT_FORM_ZOOM=100;
+let zoomByForm={};
+function getCurrentFormKey(){
+  return (formSelector&&formSelector.value)||'arbeitsbericht';
+}
+function syncZoomControlForForm(formKey){
+  const zEl=document.getElementById('zoomScale');
+  const zValEl=document.getElementById('zoomValue');
+  if(!zEl||!zValEl)return;
+  const saved=Number(zoomByForm[formKey]);
+  const zVal=(Number.isFinite(saved)&&saved>=50&&saved<=200)?saved:DEFAULT_FORM_ZOOM;
+  zEl.value=String(zVal);
+  zValEl.textContent=zVal+' %';
+}
+function resetCurrentFormZoom(){
+  const k=getCurrentFormKey();
+  delete zoomByForm[k];
+  syncZoomControlForForm(k);
+  if(typeof applyZoom==='function')applyZoom(false);
+}
+
+function updateFormView(){
    const val=formSelector.value;
+   syncZoomControlForForm(val);
+   if(typeof hideFloatingVoicePill==='function'){pillManualPos=null;hideFloatingVoicePill(true);}
    if(val==='aufmass_material')switchAufmassContext('standalone');
    else if(val==='arbeitsbericht')switchAufmassContext('attached');
    syncActivePhotosBucket();
    renderPhotoList();
    const photoBoxEl=document.getElementById('photoBox');
-   document.body.classList.remove('print-landscape','print-heizung','print-aufmass');
+   document.body.classList.remove('print-landscape','print-heizung','print-aufmass','print-proto');
    const lwHistBtn=document.getElementById('saveLwHistoryOnlyBtn');
    if(lwHistBtn)lwHistBtn.style.display=(val==='lohnwoche')?'inline-flex':'none';
    if(val==='arbeitsbericht'){
@@ -1780,6 +2788,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
      const emailFieldWrap=document.querySelector('.control-field.email-field');
      if(emailFieldWrap)emailFieldWrap.style.display='';
      placeholderWrap.style.display='none';
+     if(typeof applyZoom==='function')applyZoom(false);
    }else if(val==='lohnwoche'){
      if(photoBoxEl)photoBoxEl.style.display='none';const galB=document.getElementById('photoGalleryBox');if(galB)galB.style.display='none';
      sheetWrapElement.style.display='none';
@@ -1830,13 +2839,31 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
      if(heizungWrap)heizungWrap.style.display='none';
      if(aufmassWrap)aufmassWrap.style.display='none';
      controlsEl.style.display='none';
-     placeholderWrap.style.display='flex';
+     if(PROTO_FORM_IDS.includes(val)&&protocolsWrap){
+       placeholderWrap.style.display='none';
+       protocolsWrap.style.display='block';
+       controlsEl.style.display='flex';
+       if(sigScaleWrap)sigScaleWrap.style.display='';
+       if(clearSigBtn)clearSigBtn.style.display='';
+       const emailFieldWrap=document.querySelector('.control-field.email-field');
+       if(emailFieldWrap)emailFieldWrap.style.display='none';
+       document.body.classList.add('print-proto');
+       protocolsWrap.querySelectorAll('.proto-group').forEach(g=>{
+         g.classList.toggle('active',g.dataset.proto===val);
+       });
+       applyDefaultProtoTechnicianIfEmpty();
+       applyZoom();
+     }else{
+       if(protocolsWrap)protocolsWrap.style.display='none';
+       placeholderWrap.style.display='flex';
+     }
    }
+   if(!PROTO_FORM_IDS.includes(val)&&protocolsWrap)protocolsWrap.style.display='none';
    if(val!=='arbeitsbericht'&&val!=='aufmass_material'&&aufmassWrap){
      aufmassWrap.style.display='none';
    }
    updateAufmassAttachmentUI();
-   const isPlaceholder=(val!=='arbeitsbericht'&&val!=='lohnwoche'&&val!=='heizung_wartung'&&val!=='aufmass_material');
+   const isPlaceholder=(val!=='arbeitsbericht'&&val!=='lohnwoche'&&val!=='heizung_wartung'&&val!=='aufmass_material'&&!PROTO_FORM_IDS.includes(val));
    ['clearSignatureBtn','clearBtn','printBtn','savePdfBtn','whatsappBtn','emailBtn'].forEach(btnId=>{
      const b=document.getElementById(btnId);
      if(b){
@@ -1916,14 +2943,32 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
 
  function wrapLine(text,maxChars){
    if(!text)return [''];
-   const words=text.split(/\s+/);const out=[];let line='';
+   const bulletMatch=text.match(/^(\s*(?:\d+\.|-|•)\s+)(.*)$/);
+   const prefix=bulletMatch?bulletMatch[1]:'';
+   const indent=prefix?' '.repeat(prefix.length):'';
+   const body=bulletMatch?bulletMatch[2]:text;
+   if(!body.trim())return [text];
+   const words=body.trim().split(/\s+/);
+   const out=[];
+   let line=prefix;
    for(const word of words){
-     if(word.length>maxChars){
-       if(line){out.push(line);line=''}
-       for(let i=0;i<word.length;i+=maxChars)out.push(word.slice(i,i+maxChars));
-     }else if(!line){line=word}
-     else if((line+' '+word).length<=maxChars){line+=' '+word}
-     else{out.push(line);line=word}
+     const curIndent=(out.length===0)?prefix:indent;
+     const avail=Math.max(8,maxChars-curIndent.length);
+     if(word.length>avail){
+       if(line.trim()){out.push(line);line=indent}
+       for(let i=0;i<word.length;i+=avail){
+         const chunk=word.slice(i,i+avail);
+         if(i+avail<word.length){out.push((out.length===0&&line===prefix?prefix:indent)+chunk);line=indent}
+         else{line=(out.length===0&&line===prefix?prefix:indent)+chunk}
+       }
+     }else if(line===curIndent){
+       line=curIndent+word;
+     }else if((line+' '+word).length<=maxChars){
+       line+=' '+word;
+     }else{
+       out.push(line);
+       line=indent+word;
+     }
    }
    if(line)out.push(line);
    return out.length?out:[''];
@@ -2029,6 +3074,11 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    const dataUrl=canvas.toDataURL('image/png');
    if(formSelector.value==='heizung_wartung'){
      if(hwSigImg&&hwSignTarget){hwSigImg.src=dataUrl;hwSigImg.hidden=false;hwSignTarget.classList.add('signed')}
+   }else if(activeSignContext&&activeSignContext.startsWith('proto:')){
+     const pid=activeSignContext.slice(6);
+     const t=protocolsWrap?protocolsWrap.querySelector('.proto-sign-target[data-proto-sign="'+pid+'"]'):null;
+     const im=t?t.querySelector('img'):null;
+     if(im&&t){im.src=dataUrl;im.hidden=false;t.classList.add('signed')}
    }else if(formSelector.value==='aufmass_material'||activeSignContext==='aufmass'){
      getAllAufmassSheets().forEach(sh=>{
        const t=sh.querySelector('.am-sign-target');
@@ -2049,6 +3099,16 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
  if(amSignTarget2)amSignTarget2.addEventListener('click',()=>{activeSignContext='aufmass';openModal()});
 
  function clearSignatureOnly(){
+   if(PROTO_FORM_IDS.includes(formSelector.value)&&protocolsWrap){
+     const grp=protocolsWrap.querySelector('.proto-group[data-proto="'+formSelector.value+'"]');
+     const targets=grp?grp.querySelectorAll('.proto-sign-target'):protocolsWrap.querySelectorAll('.proto-sign-target[data-proto-sign="'+formSelector.value+'"]');
+     targets.forEach(t=>{
+       const im=t.querySelector('img');
+       if(im){im.removeAttribute('src');im.hidden=true;t.classList.remove('signed')}
+     });
+     saveDraft();
+     return;
+   }
    if(formSelector.value==='heizung_wartung'){
      if(hwSigImg&&hwSignTarget){hwSigImg.removeAttribute('src');hwSigImg.hidden=true;hwSignTarget.classList.remove('signed')}
      saveDraft();
@@ -2078,6 +3138,23 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
  document.getElementById('clearSignatureBtn').addEventListener('click',clearSignatureOnly);
 
  function clearEntireDocument(){
+   resetCurrentFormZoom();
+   if(PROTO_FORM_IDS.includes(formSelector.value)&&protocolsWrap){
+     const grp=protocolsWrap.querySelector('.proto-group[data-proto="'+formSelector.value+'"]');
+     if(grp){
+       grp.querySelectorAll('[data-proto-field]').forEach(el=>{
+         if(el.type==='checkbox')el.checked=false;
+         else el.value='';
+       });
+       grp.querySelectorAll('.proto-sign-target').forEach(t=>{
+         const im=t.querySelector('img');
+         if(im){im.removeAttribute('src');im.hidden=true;t.classList.remove('signed')}
+       });
+     }
+     applyDefaultProtoTechnicianIfEmpty();
+     saveDraft();
+     return;
+   }
    if(formSelector.value==='lohnwoche'){
      document.querySelectorAll('[data-lw-field]').forEach(el=>{el.value=''});
      document.querySelectorAll('[data-lw-day-sum]').forEach(el=>{el.value='';delete el.dataset.manualEdited});
@@ -2146,6 +3223,9 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
      const t=sh.querySelector('.am-sign-target');
      if(t)t.style.setProperty('--sig-scale',val);
    });
+   if(protocolsWrap){
+     protocolsWrap.querySelectorAll('.proto-sign-target').forEach(t=>t.style.setProperty('--sig-scale',val));
+   }
    document.getElementById('scaleValue').textContent=Number(scale.value)+' %';
    saveDraft();
  }
@@ -2183,9 +3263,10 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
  function bindDatePickerField(el){
    if(!el||el.dataset.datePickerBound==='1')return;
    el.dataset.datePickerBound='1';
-   el.setAttribute('inputmode','none');
-   if(isTouchDevice)el.readOnly=true;
-   el.addEventListener('click',()=>{
+   el.readOnly=false;
+   el.removeAttribute('readonly');
+   el.setAttribute('inputmode','text');
+   const openPicker=()=>{
      activeDateField=el;
      dateClearedByPicker=false;
      const existingISO=toISODate(el.value);
@@ -2195,12 +3276,18 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
      datePicker.style.left=Math.max(0,rect.left)+'px';
      datePicker.style.top=Math.max(0,rect.top)+'px';
      try{if(datePicker.showPicker)datePicker.showPicker();else datePicker.click()}catch(err){datePicker.click()}
+   };
+   el.addEventListener('click',()=>{
+     if(!(el.value||'').trim())openPicker();
    });
-   el.addEventListener('keydown',(e)=>{
-     if(e.key==='Backspace'||e.key==='Delete'){
-       e.preventDefault();
-       clearSingleDateField(el);
+   el.addEventListener('dblclick',()=>{openPicker()});
+   el.addEventListener('input',()=>{
+     const trimmed=(el.value||'').trim();
+     if(!trimmed){
        datePicker.value='';
+       syncPage2Fields();
+       if(typeof syncAufmassPage2Fields==='function')syncAufmassPage2Fields();
+       saveDraft();
      }
    });
    el.addEventListener('blur',()=>{
@@ -2217,6 +3304,21 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    });
  }
  document.querySelectorAll('[data-date-field="true"]').forEach(bindDatePickerField);
+ if(protocolsWrap){
+   protocolsWrap.querySelectorAll('.proto-sign-target').forEach(t=>{
+     t.addEventListener('click',()=>{activeSignContext='proto:'+t.dataset.protoSign;openModal()});
+   });
+   ['klima_wartung','waermepumpe_wartung','lueftung_wartung'].forEach(pid=>{
+     for(let r=1;r<=3;r++){
+       const tInp=protocolsWrap.querySelector('[data-proto-field="'+pid+'_wt_zeit_'+r+'"]');
+       const hInp=protocolsWrap.querySelector('[data-proto-field="'+pid+'_wt_std_'+r+'"]');
+       if(tInp&&hInp){
+         tInp.addEventListener('input',()=>{if(!(tInp.value||'').trim()){hInp.value='';saveDraft()}});
+         tInp.addEventListener('blur',()=>applyTimeFieldUpdate(tInp,hInp));
+       }
+     }
+   });
+ }
  function applyPickedDate(){
    if(!activeDateField)return;
    const val=(datePicker.value||'').trim();
@@ -2481,7 +3583,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
        </div>
        <div class="photo-crop-bar">
          <span class="photo-crop-hint" data-photo-zoom-lbl="${p.id}">🔍 ${Math.round(cz*100)}%</span>
-         <input type="range" min="100" max="250" step="5" value="${Math.round(cz*100)}" data-photo-zoom="${p.id}" aria-label="Foto Zoom">
+         <input type="range" min="100" max="350" step="5" value="${Math.round(cz*100)}" data-photo-zoom="${p.id}" aria-label="Foto Zoom">
          <button type="button" class="photo-mini-btn" data-photo-rot="${p.id}" title="Bild um 90° drehen">↻ 90°</button>
          <button type="button" class="photo-mini-btn" data-photo-reset-crop="${p.id}" title="Ausschnitt zurücksetzen">↺</button>
        </div>
@@ -2584,7 +3686,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
        if(curPts.length>=2&&pinchState&&pinchState.boxId===id){
          const [a,b]=[curPts[0][1],curPts[1][1]];
          const curDist=Math.max(10,Math.hypot(b.x-a.x,b.y-a.y));
-         const nextZoom=Math.max(1,Math.min(2.5,Math.round((pinchState.startZoom*(curDist/pinchState.startDist))*20)/20));
+         const nextZoom=Math.max(1,Math.min(3.5,Math.round((pinchState.startZoom*(curDist/pinchState.startDist))*20)/20));
          item.cropZoom=nextZoom;
          const curMidX=(a.x+b.x)/2,curMidY=(a.y+b.y)/2;
          const maxPan=Math.max(15,(nextZoom-1)*55);
@@ -2649,7 +3751,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
      if(zInp){
        const item=reportPhotos.find(x=>x.id===zInp.dataset.photoZoom);
        if(item){
-         item.cropZoom=Math.max(1,Math.min(2.5,(Number(zInp.value)||100)/100));
+         item.cropZoom=Math.max(1,Math.min(3.5,(Number(zInp.value)||100)/100));
          const imgEl=photoListEl.querySelector('[data-photo-pan-img="'+item.id+'"]');
          if(imgEl)imgEl.style.transform=`translate(${item.cropX||0}%,${item.cropY||0}%) scale(${item.cropZoom})`;
          const hintEl=zInp.parentElement?.querySelector('.photo-crop-hint');
@@ -2842,10 +3944,12 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
  function collectSnapshot(){
    if(activeAufmassContext==='standalone')standaloneAufmassState=readAufmassDomState();
    else if(activeAufmassContext==='attached')attachedAufmassState=readAufmassDomState();
-   const fields={},lwFields={},lwDaySums={},hwFields={};
+   const fields={},lwFields={},lwDaySums={},hwFields={},protoFields={};
    document.querySelectorAll('[data-field]').forEach(el=>{fields[el.dataset.field]=el.value});
    document.querySelectorAll('[data-lw-field]').forEach(el=>{lwFields[el.dataset.lwField]=el.value});
    document.querySelectorAll('[data-hw-field]').forEach(el=>{hwFields[el.dataset.hwField]=el.value});
+   document.querySelectorAll('[data-proto-field]').forEach(el=>{protoFields[el.dataset.protoField]=el.type==='checkbox'?el.checked:el.value});
+   const protoSigs={};if(protocolsWrap){protocolsWrap.querySelectorAll('.proto-sign-target').forEach(t=>{const im=t.querySelector('img');if(im&&!im.hidden&&im.src)protoSigs[t.dataset.protoSign]=im.src});}
    document.querySelectorAll('[data-lw-day-sum]').forEach(el=>{
      lwDaySums[el.dataset.lwDaySum]={val:el.value,manual:el.dataset.manualEdited||''};
    });
@@ -2854,7 +3958,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
      fields,
      lwFields,
      lwDaySums,
-     hwFields,
+     hwFields,protoFields,protoSigs,zoomByForm:{...zoomByForm},
      amFields:curAm.fields,
      standaloneAufmassState,
      attachedAufmassState,
@@ -3246,6 +4350,22 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
          if(data.lwFields[el.dataset.lwField]!==undefined)el.value=data.lwFields[el.dataset.lwField];
        });
      }
+     if(data.protoSigs&&protocolsWrap){
+       protocolsWrap.querySelectorAll('.proto-sign-target').forEach(t=>{
+         const s=data.protoSigs[t.dataset.protoSign];
+         const im=t.querySelector('img');
+         if(s&&im){im.src=s;im.hidden=false;t.classList.add('signed')}
+       });
+     }
+     if(data.protoFields){
+       document.querySelectorAll('[data-proto-field]').forEach(el=>{
+         const v=data.protoFields[el.dataset.protoField];
+         if(v!==undefined){
+           if(el.type==='checkbox')el.checked=!!v;
+           else el.value=v;
+         }
+       });
+     }
      if(data.hwFields){
        document.querySelectorAll('[data-hw-field]').forEach(el=>{
          if(data.hwFields[el.dataset.hwField]!==undefined)el.value=data.hwFields[el.dataset.hwField];
@@ -3288,8 +4408,14 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
      }
      syncActivePhotosBucket();
      renderPhotoList();
+     if(data.zoomByForm&&typeof data.zoomByForm==='object'){
+       zoomByForm={...data.zoomByForm};
+     }
      if(data.selectedForm)formSelector.value=data.selectedForm;
      updateFormView();
+     if(protocolsWrap){
+       protocolsWrap.querySelectorAll('.notes-area').forEach(ta=>enforceProtoNotesLimit(ta,false));
+     }
      syncPage2Fields();
      enforcePage1Overflow(false);
    }catch(e){}
@@ -3314,7 +4440,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
      pageOrientStyle.id='dynamicPrintOrientStyle';
      document.head.appendChild(pageOrientStyle);
    }
-   document.body.classList.remove('print-landscape','print-heizung','print-aufmass');
+   document.body.classList.remove('print-landscape','print-heizung','print-aufmass','print-proto','arbeitsbericht-with-aufmass');
    if(formSelector.value==='lohnwoche'){
      document.body.classList.add('print-landscape');
      pageOrientStyle.textContent='@page{size:A4 portrait;margin:0}';
@@ -3323,6 +4449,9 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
      pageOrientStyle.textContent='@page{size:A4 portrait;margin:0}';
    }else if(formSelector.value==='aufmass_material'){
      document.body.classList.add('print-aufmass');
+     pageOrientStyle.textContent='@page{size:A4 portrait;margin:0}';
+   }else if(PROTO_FORM_IDS.includes(formSelector.value)){
+     document.body.classList.add('print-proto');
      pageOrientStyle.textContent='@page{size:A4 portrait;margin:0}';
    }else{
      if(attachAufmassToArbeitsbericht)document.body.classList.add('arbeitsbericht-with-aufmass');
@@ -3338,6 +4467,14 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
  });
 
  function filename(){
+   if(PROTO_FORM_IDS.includes(formSelector.value)){
+     const pid=formSelector.value;
+     const customer=[1,2,3].map(n=>(protocolsWrap?.querySelector('[data-proto-field="'+pid+'_auftraggeber_'+n+'"]')?.value||'').trim()).filter(Boolean).join(' ');
+     const site=[1,2,3].map(n=>(protocolsWrap?.querySelector('[data-proto-field="'+pid+'_baustelle_'+n+'"]')?.value||'').trim()).filter(Boolean).join(' ');
+     const chosen=(customer||site).replace(/[\\/:*?"<>|]/g,'-').replace(/\s+/g,' ').trim();
+     const baseTitle=PROTO_TITLES[pid]||'FUBOSOL Protokoll';
+     return (chosen?(baseTitle+' - '+chosen):baseTitle)+'.pdf';
+   }
    if(formSelector.value==='aufmass_material'){
      const customer=[1,2,3].map(n=>(sheetAufmass?.querySelector('[data-am-field="Auftraggeber-'+n+'"]')?.value||'').trim()).filter(Boolean).join(' ');
      const site=[1,2,3].map(n=>(sheetAufmass?.querySelector('[data-am-field="Baustelle-'+n+'"]')?.value||'').trim()).filter(Boolean).join(' ');
@@ -4379,6 +5516,13 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
  }
 
  document.getElementById('savePdfBtn').addEventListener('click',async()=>{
+    if(PROTO_FORM_IDS.includes(formSelector.value)){
+      document.body.classList.remove('print-landscape','print-heizung','print-aufmass','arbeitsbericht-with-aufmass');
+      document.body.classList.add('print-proto');
+      showToast('Als PDF speichern: Im Druckdialog "Als PDF speichern" wählen (A4, 2 Seiten).');
+      setTimeout(()=>window.print(),150);
+      return;
+    }
    try{
      const name=filename();
      const {blob,pagesCount}=await makePdfBlob();
@@ -4401,6 +5545,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
 
  function getFormDocLabelForShare(){
    const v=formSelector?formSelector.value:'arbeitsbericht';
+   if(PROTO_FORM_IDS.includes(v))return PROTO_TITLES[v]||'FUBOSOL Protokoll';
    if(v==='lohnwoche')return 'Stundennachweis (Lohnwoche)';
    if(v==='heizung_wartung')return 'Wartungs- und Regiebericht';
    if(v==='aufmass_material')return 'Aufmaß / Material';
@@ -4419,6 +5564,14 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
 
    await copyToClipboard(clipboardRecipients);
    showToast('📋 Kopiert: '+clipboardRecipients+' (Im Feld „An“ einfügen)');
+
+   if(PROTO_FORM_IDS.includes(formSelector.value)){
+     showToast('📋 Kopiert: '+clipboardRecipients+' — Protokoll über Druckdialog als PDF speichern (A4, 2 Seiten) & anhängen.');
+     document.body.classList.remove('print-landscape','print-heizung','print-aufmass','arbeitsbericht-with-aufmass');
+     document.body.classList.add('print-proto');
+     setTimeout(()=>window.print(),250);
+     return;
+   }
 
    try{
      const {blob,pagesCount}=await makePdfBlob();
@@ -4459,6 +5612,14 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    const name=filename();
    const title=buildMailSubject(name);
    const msgText=docLabel+': '+title+' ('+OFFICE_EMAIL+')';
+
+   if(PROTO_FORM_IDS.includes(formSelector.value)){
+     showToast('Protokoll im Druckdialog „Als PDF speichern“ (A4, 2 Seiten) und danach per WhatsApp senden.');
+     document.body.classList.remove('print-landscape','print-heizung','print-aufmass','arbeitsbericht-with-aufmass');
+     document.body.classList.add('print-proto');
+     setTimeout(()=>window.print(),250);
+     return;
+   }
 
    try{
      const {blob,pagesCount}=await makePdfBlob();
@@ -4505,7 +5666,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    const sliderRectBefore=(keepSliderAnchored&&zoom)?zoom.getBoundingClientRect():null;
    const z=(overrideZ!==undefined)?overrideZ:(Number(zoom.value)/100);
    if(overrideZ===undefined)zoomValue.textContent=zoom.value+' %';
-   const wrapW=sheetWrap.clientWidth||(lohnwocheWrap&&lohnwocheWrap.clientWidth)||Math.min(window.innerWidth-12,1000);
+   const wrapW=sheetWrap.clientWidth||(lohnwocheWrap&&lohnwocheWrap.clientWidth)||(heizungWrap&&heizungWrap.clientWidth)||(aufmassWrap&&aufmassWrap.clientWidth)||(protocolsWrap&&protocolsWrap.clientWidth)||Math.min(document.documentElement.clientWidth-12,1000);
    const base=Math.min(wrapW,794);
    const scaledW=Math.round(base*z);
    document.querySelectorAll('.sheet,#sheetHeizung,.aufmass-sheet').forEach(s=>{
@@ -4519,6 +5680,16 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
      sheetLohnwoche.style.width=lwScaledW+'px';
      sheetLohnwoche.style.setProperty('--scale',String(lwScaledW/794));
    }
+   if(protocolsWrap){
+     const pScale=scaledW/794;
+     const pScaledH=Math.round(1123*pScale);
+     protocolsWrap.querySelectorAll('.a4-scale-box').forEach(box=>{
+       box.style.width=scaledW+'px';
+       box.style.height=pScaledH+'px';
+       const pg=box.querySelector('.a4-page');
+       if(pg)pg.style.transform='scale('+pScale+')';
+     });
+   }
    if(sliderRectBefore&&zoom){
      const sliderRectAfter=zoom.getBoundingClientRect();
      const deltaY=sliderRectAfter.top-sliderRectBefore.top;
@@ -4529,13 +5700,19 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
  }
  function stepZoom(delta){
    const cur=Number(zoom.value)||100;
-   const minV=Number(zoom.min)||50,maxV=Number(zoom.max)||160;
+   const minV=Number(zoom.min)||50,maxV=Number(zoom.max)||200;
    const next=Math.min(maxV,Math.max(minV,cur+delta));
    if(next===cur)return;
    zoom.value=String(next);
+   zoomByForm[getCurrentFormKey()]=next;
    applyZoom(true);
+   saveDraft();
  }
- zoom.addEventListener('input',()=>applyZoom(true));
+ zoom.addEventListener('input',()=>{
+   zoomByForm[getCurrentFormKey()]=Number(zoom.value)||DEFAULT_FORM_ZOOM;
+   applyZoom(true);
+   saveDraft();
+ });
  const zoomMinusBtn=document.getElementById('zoomMinusBtn');
  const zoomPlusBtn=document.getElementById('zoomPlusBtn');
  if(zoomMinusBtn)zoomMinusBtn.addEventListener('click',()=>stepZoom(-5));
@@ -4610,8 +5787,8 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    const maxBottom=vv?(vv.height+vv.offsetTop):window.innerHeight;
    const minTop=vv?(vv.offsetTop+6):6;
    let left=rect.right-pillW-4;
-   let top=rect.top-pillH-4;
-   if(top<minTop)top=Math.min(maxBottom-pillH-6,rect.bottom+4);
+   let top=rect.top-pillH-10;
+   if(top<minTop)top=Math.min(maxBottom-pillH-6,rect.bottom+10);
    const c=clampPillCoords(left,top);
    floatingVoicePill.style.left=c.left+'px';
    floatingVoicePill.style.top=c.top+'px';
@@ -4707,6 +5884,7 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
      if(/^Fabrik-Nr-/i.test(hwKey))return false;
      return true;
    }
+   if(el.classList&&el.classList.contains('notes-area')&&el.dataset.protoField)return true;
    return false;
  }
 
@@ -4800,6 +5978,97 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    return t;
  }
 
+ function computeSmartListContinuation(before){
+   const lastNl=before.lastIndexOf('\n');
+   const currentLine=before.slice(lastNl+1);
+   const trimmedRight=currentLine.replace(/\s+$/,'');
+
+   // Any line ending with ":" (e.g. "Wartung:" or "1. Wartung:") -> next line starts with "- "
+   if(trimmedRight.endsWith(':')&&trimmedRight.length>1){
+     const leadMatch=currentLine.match(/^(\s*)/);
+     const lead=leadMatch?leadMatch[1]:'';
+     return{handled:true,newBefore:before,insert:'\n'+lead+'- '};
+   }
+
+   const numMatch=currentLine.match(/^(\s*)(\d+)\.\s*(.*)$/);
+   if(numMatch){
+     const lead=numMatch[1]||'';
+     const num=parseInt(numMatch[2],10);
+     const content=(numMatch[3]||'').trim();
+     if(!content){
+       return{handled:true,newBefore:before.slice(0,lastNl+1),insert:''};
+     }
+     return{handled:true,newBefore:before,insert:'\n'+lead+(num+1)+'. '};
+   }
+
+   const bulletMatch=currentLine.match(/^(\s*)-\s*(.*)$/);
+   if(bulletMatch){
+     const lead=bulletMatch[1]||'';
+     const content=(bulletMatch[2]||'').trim();
+     if(!content){
+       const prevLines=before.slice(0,Math.max(0,lastNl)).split('\n');
+       let prevNum=null;
+       for(let i=prevLines.length-1;i>=0;i--){
+         const mNum=prevLines[i].match(/^\s*(\d+)\.\s+\S/);
+         if(mNum){prevNum=parseInt(mNum[1],10);break}
+         if(!/^\s*-\s+/.test(prevLines[i])&&prevLines[i].trim()!=='')break;
+       }
+       const nextPrefix=(prevNum!==null)?((prevNum+1)+'. '):'';
+       return{handled:true,newBefore:before.slice(0,lastNl+1),insert:nextPrefix};
+     }
+     return{handled:true,newBefore:before,insert:'\n'+lead+'- '};
+   }
+
+   return{handled:false};
+ }
+
+ let lastSmartEnterTs=0;
+ function handleSmartListEnter(e){
+   if(e.key!=='Enter'||e.shiftKey||e.ctrlKey||e.altKey||e.metaKey)return;
+   const ta=e.target;
+   const val=ta.value||'';
+   const selStart=ta.selectionStart||0;
+   const selEnd=ta.selectionEnd||0;
+   if(selStart!==selEnd)return;
+   const before=val.slice(0,selStart);
+   const after=val.slice(selEnd);
+   const res=computeSmartListContinuation(before);
+   if(!res.handled)return;
+   e.preventDefault();
+   lastSmartEnterTs=Date.now();
+   ta.value=res.newBefore+res.insert+after;
+   const pos=res.newBefore.length+res.insert.length;
+   ta.setSelectionRange(pos,pos);
+   ta.dispatchEvent(new Event('input',{bubbles:true}));
+ }
+
+ function bindSmartListHandlers(ta){
+   if(!ta||ta.dataset.smartListBound==='1')return;
+   ta.dataset.smartListBound='1';
+   ta.addEventListener('keydown',handleSmartListEnter);
+   // Fallback for mobile soft keyboards that insert '\n' via input without firing keydown Enter
+   ta.addEventListener('input',(ev)=>{
+     if(Date.now()-lastSmartEnterTs<80)return;
+     const isLineBreak=(ev&&ev.inputType==='insertLineBreak')||(ev&&ev.data==='\n');
+     if(!isLineBreak)return;
+     const val=ta.value||'';
+     const sel=ta.selectionStart||0;
+     if(sel<=0||val[sel-1]!=='\n')return;
+     const beforeNewline=val.slice(0,sel-1);
+     const afterNewline=val.slice(sel);
+     const res=computeSmartListContinuation(beforeNewline);
+     if(!res.handled)return;
+     lastSmartEnterTs=Date.now();
+     ta.value=res.newBefore+res.insert+afterNewline;
+     const pos=res.newBefore.length+res.insert.length;
+     ta.setSelectionRange(pos,pos);
+     if(ta.classList.contains('am-maindesc'))enforceAufmassOverflow(true);
+     else enforcePage1Overflow(ta===workdescPage1);
+     saveDraft();
+   });
+ }
+ [workdescPage1,workdescPage2,amMainDesc,amMainDesc2].forEach(bindSmartListHandlers);
+
  function bindKeyboardVoiceCommands(ta){
    if(!ta||ta.dataset.kbVoiceBound==='1')return;
    ta.dataset.kbVoiceBound='1';
@@ -4832,6 +6101,9 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
 
    if(targetEl===workdescPage1||targetEl===workdescPage2){
      enforcePage1Overflow(targetEl===workdescPage1);
+     if(lastActiveTextTarget)positionFloatingVoicePill(lastActiveTextTarget);
+   }else if(targetEl.classList&&targetEl.classList.contains('notes-area')){
+     enforceProtoNotesLimit(targetEl,true);
      if(lastActiveTextTarget)positionFloatingVoicePill(lastActiveTextTarget);
    }else if(targetEl.dataset.syncField){
      const src=getFieldOnPage1(targetEl.dataset.syncField);
@@ -4900,6 +6172,9 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
        if(lastActiveTextTarget)positionFloatingVoicePill(lastActiveTextTarget);
      }else if(targetEl.classList.contains('am-maindesc')){
        enforceAufmassOverflow(false);
+       if(lastActiveTextTarget)positionFloatingVoicePill(lastActiveTextTarget);
+     }else if(targetEl.classList.contains('notes-area')){
+       enforceProtoNotesLimit(targetEl,true);
        if(lastActiveTextTarget)positionFloatingVoicePill(lastActiveTextTarget);
      }else if(targetEl.dataset.amSyncField){
        const srcAm=getAmFieldOnPage1(targetEl.dataset.amSyncField);
@@ -4974,6 +6249,9 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
      listCounter=liveBaseCounter;
      const previewText=interimPart?buildCombinedText(liveBaseText,interimPart):applyVoiceCommands(liveBaseText,false);
      syncLiveTargetValue(targetEl,previewText);
+     if(!interimPart&&targetEl&&targetEl.classList&&targetEl.classList.contains('notes-area')){
+       liveBaseText=targetEl.value||'';
+     }
    };
 
    recognition.onspeechstart=()=>{
@@ -5074,7 +6352,15 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    PDF_MAX_LINES=m.lines;
    PDF_MAX_CHARS=m.chars;
    const px=(docFontPt*(96/72)).toFixed(2)+'px';
-   document.querySelectorAll('.sheet,.aufmass-sheet').forEach(s=>s.style.setProperty('--doc-px',px));
+   const _fbm=(()=>{try{return JSON.parse(localStorage.getItem('FUBOSOL_FONT_BY_FORM_V1')||'{}')}catch(e){return {}}})();
+    if(formSelector&&(formSelector.value==='arbeitsbericht'||formSelector.value==='aufmass_material')){
+      _fbm[formSelector.value]=docFontPt;
+      try{localStorage.setItem('FUBOSOL_FONT_BY_FORM_V1',JSON.stringify(_fbm))}catch(e){}
+    }
+    const _abPt=clampFontPt(_fbm.arbeitsbericht!==undefined?_fbm.arbeitsbericht:docFontPt);
+    const _amPt=clampFontPt(_fbm.aufmass_material!==undefined?_fbm.aufmass_material:docFontPt);
+    document.querySelectorAll('.sheet').forEach(s=>s.style.setProperty('--doc-px',(_abPt*96/72).toFixed(2)+'px'));
+    document.querySelectorAll('.aufmass-sheet').forEach(s=>s.style.setProperty('--doc-px',(_amPt*96/72).toFixed(2)+'px'));
    let dynPrintStyle=document.getElementById('dynamicPrintFontStyle');
    if(!dynPrintStyle){
      dynPrintStyle=document.createElement('style');
@@ -5132,24 +6418,27 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    applyDocumentFontSize(cleanPt);
    applyDefaultTechnicianIfEmpty(prevLast,true);
    applyDefaultHeizungTechnicianIfEmpty(prevLast,true);
+   applyDefaultProtoTechnicianIfEmpty(prevLast,true);
    applyDefaultLohnwocheNameIfEmpty(prevFull,true);
    saveDraft();
  }
 
  function openSettingsModal(){
-   const saveLwHistoryOnlyBtn=document.getElementById('saveLwHistoryOnlyBtn');
- if(saveLwHistoryOnlyBtn){
-   saveLwHistoryOnlyBtn.addEventListener('click',async()=>{
-     await recordPdfInHistory(null,null,1);
-     const histDet=document.getElementById('historyDetails');
-     if(histDet)histDet.open=true;
-     showToast('💾 Lohnwoche in der Historie gespeichert.');
-   });
- }
- loadUserSettings();
-   const isLw=(formSelector&&(formSelector.value==='lohnwoche'||formSelector.value==='heizung_wartung'));
+   loadUserSettings();
+   const isLw=(formSelector&&(formSelector.value==='lohnwoche'||formSelector.value==='heizung_wartung'||PROTO_FORM_IDS.includes(formSelector.value)));
    const fontCard=docFontSizePtInput?docFontSizePtInput.closest('.settings-card'):null;
-   if(fontCard)fontCard.style.display=isLw?'none':'';
+   if(fontCard){
+      fontCard.style.display=isLw?'none':'';
+      if(!isLw&&docFontSizePtInput){
+        const _fKey=(formSelector&&formSelector.value==='aufmass_material')?'aufmass_material':'arbeitsbericht';
+        const _fbm=(()=>{try{return JSON.parse(localStorage.getItem('FUBOSOL_FONT_BY_FORM_V1')||'{}')}catch(e){return {}}})();
+        const _curPt=clampFontPt(_fbm[_fKey]!==undefined?_fbm[_fKey]:docFontPt);
+        docFontSizePtInput.value=_curPt.toFixed(1);
+        updateFontPreviewLabel(_curPt);
+        const h3=fontCard.querySelector('h3');
+        if(h3)h3.textContent='📝 Schriftgröße ('+(_fKey==='aufmass_material'?'Aufmaß / Material':'Arbeits- und Regiebericht')+')';
+      }
+    }
    const settingsSub=settingsModal?settingsModal.querySelector('.dialog-head p'):null;
    if(settingsSub)settingsSub.textContent=isLw?'Standard-Monteur & Konfigurations-Backup':'Schriftgröße, Standard-Monteur & Konfigurations-Backup';
    if(importSettingsWrap)importSettingsWrap.style.display='none';
@@ -5260,6 +6549,22 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dictationGuideModal&&dictationGuideModal.classList.contains('open'))closeDictationGuide()});
 
  /* --- Lohnwoche / Stundennachweis Automatisierungen --- */
+  function applyDefaultProtoTechnicianIfEmpty(prevLastName,force){
+   if(!protocolsWrap)return;
+   ['klima_wartung','waermepumpe_wartung','lueftung_wartung'].forEach(pid=>{
+     const tech1=protocolsWrap.querySelector('[data-proto-field="'+pid+'_wt_name_1"]');
+     if(!tech1)return;
+     const cur=tech1.value.trim();
+     if(force){
+       if(defaultTechLastName||cur===prevLastName)tech1.value=defaultTechLastName||'';
+       return;
+     }
+     if(!cur||(prevLastName!==undefined&&cur===prevLastName)){
+       tech1.value=defaultTechLastName||'';
+     }
+   });
+ }
+
  function applyDefaultHeizungTechnicianIfEmpty(prevLastName,force){
    const tech1=sheetHeizung?sheetHeizung.querySelector('[data-hw-field="Name des Monteurs-1"]'):null;
    if(!tech1)return;
@@ -5561,10 +6866,20 @@ main{max-width:1000px;margin:6px auto;padding:0 6px calc(24px + env(safe-area-in
    }
  }catch(e){}
 
+ const saveLwHistoryOnlyBtn=document.getElementById('saveLwHistoryOnlyBtn');
+ if(saveLwHistoryOnlyBtn){
+   saveLwHistoryOnlyBtn.addEventListener('click',async()=>{
+     await recordPdfInHistory(null,null,1);
+     const histDet=document.getElementById('historyDetails');
+     if(histDet)histDet.open=true;
+     showToast('💾 Lohnwoche in der Historie gespeichert.');
+   });
+ }
  loadUserSettings();
  loadDraft();
  applyDefaultTechnicianIfEmpty();
  applyDefaultHeizungTechnicianIfEmpty();
+ applyDefaultProtoTechnicianIfEmpty();
  applyDefaultLohnwocheNameIfEmpty();
  recalcLohnwocheTotals();
  renderPdfHistory();

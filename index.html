@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="de">
-<head><script type='text/javascript' nonce='Y0Eg8HTr1/fnyta+1rFHvw==' src='https://contribution.usercontent.google.com/mU1zCjgnJzFWFYKZWPveEVaIx6pZzUzH-xh2UR1tWo4itKv4vMhLnzU9deqGFh7c-QICYgSqlcV_gzG_0aBrpkpaAW0lTNyvQ86KoQh-PPkb99KvebKtaHBxyWFulYh4ydSU0YYWmHpMCU0V1aL5WVJAa3saQlQOoWaDsCF-x8PwNrfELTVALWZaefIK_f3g9Sdnbagj-MKnGCnnOKAsahcp6hP3yB4jX52RMCr1euftgWVo4tQr5Z2DZ71W2bbpeaCbuJ2d5sZF-gEhf2YaMdd3sAPTT7U9ey68ZixXx79VpTJeZn5AzhfClWTtVUigsRYDfH2xcR8YPF8-zRtex40Dmo3a7gkRH1XyXpS90L3suzFJca18tMdlvqdZ2lvuU17CiEZrv181NniZGfHPNWhjaGyyOfi1UeQx-hv5w-Y4MiLJVFpOJUcSanGE7zAFVE2l_q7TPXnAJd4cdoPZjMYVb1mtuPZVSpHSHZ8KvCoOTaeY02ZrI47lBngQldkpucmH0jlB7xQLAqZodZCLyW5vR44qrMBRLimBh6O74qHK9FK3LuNssZNO5ThkD7tMMQi33XpBtzb3vyCOrEhCApghpffbR15QeZGrm_LLJKwjVfZQuZiSDWvJWSYpKKwD9Z1lO8p3AREt4VTSCcd8entFHRvVXnaIFmmTUR_cSo2-6tn05HmwC0vTLs7qEA4rCNw0-GCJtxCww2ChZ8YOCCAbH6UA--6P8Lw8-jrtqlFeFkg14pqXbFxG124'></script>
+<head><script type='text/javascript' nonce='mnMh+GvuSYHpEs9YrLiFFQ==' src='https://contribution.usercontent.google.com/aVIiakdLr0gG1BKwGRTjr9YqAiZGIDdxWiSle3oqKrdG_xD6hkgddom13MTzvmRIhnX9_VRFiBDFSfFXNeqJRbsSQ4NKS2Ixcy7ZwOPBanoq_QpM59y8ENSQ-kRFYbAmEkb4enXY9gekZp11tYWpmmAfylJR25V9YrRTO6XaDzU1cr238U7xUfa-3UJPEnIWTA823VQN2LlL8WRs_se_4cb2FTj8N64tMKRB78lowKEt8yc82HDQxCTTBd7gS0SB4kW2JxjwdeAHeD0xkXyEmDLp02FGNr1vWMiRvt7WRDBI0PeM7fxTKe43RiH_sDS1f61nN6zgOZ-WwL-bhJl-aTWWM_HOshHDjpf8gf2pGb-cSHusNdbG4B99JZHDU1loJkIHGyHuo2pL2iioScmQIoXhZSMCmNXILL6tiMKspnhTniYxDLXIgGFKUHRu68FMM7t5gAw6ouTSEqxZekgAm6jdCHe8NLmRzAoNj3KJb8Rzwvim0qoB86QTXQMBed2ApO6of7M7fE32dP-81n4AvnsqMtk0F1NWRTefkE9BFUAE71RSdTb5p_Nd63b1qRSrFFHYDukQSq6_UbqX-2tRD0YqUdkosQEG808LszRS9jrJmfsmHS1D_lKEV66qPf7NLUC6-tqHHOB_qWxC6qJjrRuyO6EVsjjVn6_d7b6oVcMKKPdJcNRCMcwgILW6a09TNjcmk-MZX4VIHKpdo-iuIiCdVjIFuE2di5xnQwEO0IGAxjLK0SkkBCT5'></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="application-name" content="FUBOSOL">
@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#d91e79">
-<title>FUBOSOL APP v36 Team</title>
+<title>FUBOSOL APP v36 AI</title>
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" sizes="192x192" href="icon-192.png">
 <link rel="manifest" href="manifest.json">
@@ -468,7 +468,9 @@ header{width:100%;max-width:100%}
         <option value="lueftung_wartung">Lüftungsanlage – Wartungsprotokoll</option>
       </select>
     </div>
-    <button type="button" class="toggle-menu-btn" id="toggleMenuBtn">▲ Menü ausblenden</button>
+    <button type="button" class="toggle-menu-btn" id="scanFormPhotoBtn" style="background:#fdf2f8;color:#b81466;border-color:#f5b8d8" title="Papierformular fotografieren und automatisch ausfüllen">📷 Foto-Scan</button>
+    <input type="file" id="scanFormPhotoInput" accept="image/*" style="display:none">
+    <button type="button" class="toggle-menu-btn" id="toggleMenuBtn">▲ Menü</button>
   </div>
   <div class="actions icon-actions">
     <button type="button" class="secondary icon-btn" id="clearSignatureBtn" title="Unterschrift löschen" aria-label="Unterschrift löschen">
@@ -1985,6 +1987,7 @@ header{width:100%;max-width:100%}
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 14.2 14.47 16 12 16s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V20c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z"/></svg>
   </button>
   <button type="button" class="fvp-lang" id="dictateLangBtn" title="Sprache wechseln (DE / PL)" aria-label="Sprache wechseln">🌐 DE</button>
+  <button type="button" class="fvp-ai" id="aiTranslateBtn" title="PL → DE Fachtext">✨ PL→DE</button>
   <button type="button" class="fvp-close" id="closeVoicePillBtn" title="Diktierleiste schließen" aria-label="Schließen">✕</button>
 </div>
 
@@ -1993,7 +1996,7 @@ header{width:100%;max-width:100%}
     <div class="dialog-head" style="display:flex;align-items:center;justify-content:space-between;gap:8px">
       <div>
         <h2 id="settingsModalTitle">⚙️ Einstellungen</h2>
-        <p>Schriftgröße, Standard-Monteur &amp; Konfigurations-Backup</p>
+        <p>Schriftgröße, Standard-Monteur, KI-Schlüssel &amp; Konfigurations-Backup</p>
       </div>
       <button type="button" class="secondary" id="closeSettingsTopBtn" aria-label="Schließen">✕</button>
     </div>
@@ -2018,6 +2021,56 @@ header{width:100%;max-width:100%}
           <input type="text" id="defaultTechLastName" style="width:min(100%,230px)">
         </div>
         <p class="settings-note">Im Arbeitsbericht (Zeile 1) wird nur der Nachname eingetragen. Vor- und Nachname zusammen werden für die Lohnwoche-Stundenkarte gespeichert.</p>
+      </div>
+
+      <div class="settings-card">
+        <h3>✨ KI-Einstellungen (Mehrere Anbieter &amp; eigene API-Keys)</h3>
+        <div class="settings-row">
+          <label for="aiActiveProvider">Aktiver KI-Anbieter:</label>
+          <select id="aiActiveProvider" style="width:min(100%,240px)">
+            <option value="openrouter" selected="">1. OpenRouter (Universal: Text + Foto-Scan)</option>
+            <option value="gemini">2. Google AI Studio (Gemini: Text + Foto-Scan)</option>
+            <option value="deepseek">3. DeepSeek Direkt (nur Text PL→DE)</option>
+          </select>
+        </div>
+        <div class="settings-row" id="orPresetRow">
+          <label for="openrouterPresetSelect">OpenRouter Modell-Vorlage:</label>
+          <select id="openrouterPresetSelect" style="width:min(100%,240px)">
+            <option value="openrouter/auto">openrouter/auto (Universeller Auto-Router)</option>
+            <option value="google/gemini-3.8-flash" selected="">google/gemini-3.8-flash (Empfohlen: Foto + Text)</option>
+            <option value="google/gemini-4-hydrogen">google/gemini-4-hydrogen (Gemini 4 schnell &amp; stark)</option>
+            <option value="google/gemini-4-neon">google/gemini-4-neon (Gemini 4 Präzision)</option>
+            <option value="google/gemini-hydrogen-latest">google/gemini-hydrogen-latest (Immer aktuellste Hydrogen)</option>
+            <option value="custom">Eigene Modell-ID unten eingeben...</option>
+          </select>
+        </div>
+        <div class="settings-row" id="openrouterModelRow">
+          <label for="openrouterModelId">OpenRouter Modell-ID:</label>
+          <input type="text" id="openrouterModelId" placeholder="google/gemini-3.8-flash" value="google/gemini-3.8-flash" style="width:min(100%,240px)">
+        </div>
+        <div class="settings-row" id="geminiDirectModelRow" style="display:none">
+          <label for="geminiDirectModel">Google Gemini Modell:</label>
+          <select id="geminiDirectModel" style="width:min(100%,240px)">
+            <option value="gemini-3.8-flash" selected="">gemini-3.8-flash (Empfohlen)</option>
+            <option value="gemini-3.6-flash">gemini-3.6-flash</option>
+            <option value="gemini-3.1-flash-lite">gemini-3.1-flash-lite (sparsam)</option>
+            <option value="gemini-4-hydrogen">gemini-4-hydrogen</option>
+          </select>
+        </div>
+        <hr style="border:0;border-top:1px dashed #d1d5db;margin:8px 0">
+        <div class="settings-row">
+          <label for="openrouterApiKey">🔑 OpenRouter API-Key:</label>
+          <input type="password" id="openrouterApiKey" placeholder="sk-or-v1-..." autocomplete="off" style="width:min(100%,230px)">
+        </div>
+        <div class="settings-row">
+          <label for="geminiApiKey">🔑 Google Gemini API-Key:</label>
+          <input type="password" id="geminiApiKey" placeholder="AIzaSy..." autocomplete="off" style="width:min(100%,230px)">
+        </div>
+        <div class="settings-row">
+          <label for="deepseekApiKey">🔑 DeepSeek API-Key:</label>
+          <input type="password" id="deepseekApiKey" placeholder="sk-..." autocomplete="off" style="width:min(100%,230px)">
+        </div>
+        <p class="settings-note">Alle 3 API-Keys werden dauerhaft lokal gespeichert. Du kannst oben jederzeit zwischen den Anbietern wechseln. Tipp: <code>openrouter/auto</code> wählt auf OpenRouter automatisch ein verfügbares Modell.</p>
       </div>
 
       <div class="settings-card">
@@ -2117,6 +2170,16 @@ header{width:100%;max-width:100%}
       <ul>
         <li><strong>Automatische Seite 2:</strong> Sobald Seite 1 voll ist (standardmäßig ab Zeile 26 bei 9,6 pt), öffnet sich beim Diktieren automatisch Seite 2 und führt den Text dort nahtlos fort.</li>
       </ul>
+
+      <h3>5. ✨ KI-Fachübersetzung &amp; Textglättung (PL → DE)</h3>
+      <p>Sie können stichpunktartig oder umgangssprachlich auf Polnisch diktieren und den gesamten Berichtstext anschließend mit <strong>„✨ PL→DE“</strong> in sauberes SHK-/Klima-/Elektro-Fachdeutsch umwandeln lassen.</p>
+      <div class="guide-example">
+        <strong>Beispiel-Ablauf:</strong><br>
+        1. Ins Textfeld tippen, Sprache über <code>🌐 PL</code> auf Polnisch stellen und auf das Mikrofon tippen.<br>
+        2. Sprechen: <em>„numerowanie wymiana zaworu trójdrogowego na zasilaniu pompy ciepła numerowanie odpowietrzenie układu i dobicie ciśnienia do półtora bara numerowanie próba szczelności i uruchomienie próbne bez błędów“</em><br>
+        3. Auf <strong>„✨ PL→DE“</strong> tippen → Die KI erstellt sofort einen fachgerechten deutschen Berichtstext.<br>
+        4. Das Ergebnis wird direkt ins Formular eingefügt.
+      </div>
 
     </div>
     <div class="dialog-actions" style="justify-content:flex-end;border-top:1px solid #eee">
@@ -2880,7 +2943,7 @@ function updateFormView(){
  if(topHeader&&toggleMenuBtn){
    toggleMenuBtn.addEventListener('click',()=>{
      const collapsed=topHeader.classList.toggle('collapsed');
-     toggleMenuBtn.textContent=collapsed?'▼ Menü anzeigen':'▲ Menü ausblenden';
+     toggleMenuBtn.textContent=collapsed?'▼ Menü':'▲ Menü';
    });
  }
 
@@ -6310,7 +6373,14 @@ function updateFormView(){
    });
  }
 
- /* --- Einstellungen (Schriftgröße 9-12 pt, Standard-Monteur, Backup) --- */
+ /* --- KI-Übersetzung & Formular-Scanner (Multi-Provider: OpenRouter / Gemini / DeepSeek) --- */
+ const AI_KEY_STORAGE='fubosol_gemini_api_key_v1';
+ const AI_OR_KEY_STORAGE='fubosol_openrouter_api_key_v1';
+ const AI_DS_KEY_STORAGE='fubosol_deepseek_api_key_v1';
+ const AI_PROVIDER_STORAGE='fubosol_ai_provider_v1';
+ const AI_MODEL_STORAGE='fubosol_gemini_model_v1';
+
+ const aiTranslateBtn=document.getElementById('aiTranslateBtn');
  const settingsModal=document.getElementById('settingsModal');
  const openSettingsBtn=document.getElementById('openSettingsBtn');
  const closeSettingsTopBtn=document.getElementById('closeSettingsTopBtn');
@@ -6320,6 +6390,42 @@ function updateFormView(){
  const fontLinesPreview=document.getElementById('fontLinesPreview');
  const defaultTechFirstNameInput=document.getElementById('defaultTechFirstName');
  const defaultTechLastNameInput=document.getElementById('defaultTechLastName');
+
+ const aiActiveProviderSelect=document.getElementById('aiActiveProvider');
+ const orPresetRow=document.getElementById('orPresetRow');
+ const openrouterPresetSelect=document.getElementById('openrouterPresetSelect');
+ const openrouterModelRow=document.getElementById('openrouterModelRow');
+ const openrouterModelIdInput=document.getElementById('openrouterModelId');
+ const geminiDirectModelRow=document.getElementById('geminiDirectModelRow');
+ const geminiDirectModelSelect=document.getElementById('geminiDirectModel');
+ const openrouterApiKeyInput=document.getElementById('openrouterApiKey');
+ const geminiApiKeyInput=document.getElementById('geminiApiKey');
+ const deepseekApiKeyInput=document.getElementById('deepseekApiKey');
+
+ function updateAiProviderRowsVisibility(){
+   const prov=aiActiveProviderSelect?aiActiveProviderSelect.value:'openrouter';
+   if(orPresetRow)orPresetRow.style.display=(prov==='openrouter')?'flex':'none';
+   if(openrouterModelRow)openrouterModelRow.style.display=(prov==='openrouter')?'flex':'none';
+   if(geminiDirectModelRow)geminiDirectModelRow.style.display=(prov==='gemini')?'flex':'none';
+ }
+ if(aiActiveProviderSelect){
+   aiActiveProviderSelect.addEventListener('change',updateAiProviderRowsVisibility);
+ }
+ if(openrouterPresetSelect&&openrouterModelIdInput){
+   openrouterPresetSelect.addEventListener('change',()=>{
+     if(openrouterPresetSelect.value!=='custom'){
+       openrouterModelIdInput.value=openrouterPresetSelect.value;
+     }else{
+       openrouterModelIdInput.focus();
+     }
+   });
+   openrouterModelIdInput.addEventListener('input',()=>{
+     const cur=openrouterModelIdInput.value.trim();
+     const opts=[...openrouterPresetSelect.options].map(o=>o.value);
+     openrouterPresetSelect.value=opts.includes(cur)?cur:'custom';
+   });
+ }
+
  const exportSettingsBtn=document.getElementById('exportSettingsBtn');
  const toggleImportBoxBtn=document.getElementById('toggleImportBoxBtn');
  const importSettingsWrap=document.getElementById('importSettingsWrap');
@@ -6390,6 +6496,12 @@ function updateFormView(){
    }
  }
 
+ function normalizeLegacyOrModel(m){
+   const raw=(m||'').trim();
+   if(!raw||raw==='google/gemini-2.5-flash'||raw==='google/gemini-2.5-pro')return 'google/gemini-3.8-flash';
+   return raw;
+ }
+
  function loadUserSettings(){
    let cfg={};
    try{
@@ -6399,9 +6511,45 @@ function updateFormView(){
    const savedPt=cfg.fontPt!==undefined?cfg.fontPt:9.6;
    defaultTechFirstName=(cfg.defaultTechFirstName||'').trim();
    defaultTechLastName=(cfg.defaultTechLastName!==undefined?cfg.defaultTechLastName:(cfg.defaultTechnician||'')).trim();
+
+   // Migrate legacy single apiKey if present
+   const legacyKey=(cfg.apiKey!==undefined?cfg.apiKey:(localStorage.getItem(AI_KEY_STORAGE)||'')).trim();
+   let orKey=(cfg.openrouterApiKey!==undefined?cfg.openrouterApiKey:(localStorage.getItem(AI_OR_KEY_STORAGE)||'')).trim();
+   let gmKey=(cfg.geminiApiKey!==undefined?cfg.geminiApiKey:(localStorage.getItem(AI_KEY_STORAGE)||'')).trim();
+   let dsKey=(cfg.deepseekApiKey!==undefined?cfg.deepseekApiKey:(localStorage.getItem(AI_DS_KEY_STORAGE)||'')).trim();
+   if(legacyKey){
+     if(legacyKey.startsWith('sk-or-')&&!orKey)orKey=legacyKey;
+     else if(legacyKey.startsWith('AIza')&&!gmKey)gmKey=legacyKey;
+     else if(legacyKey.startsWith('sk-')&&!dsKey)dsKey=legacyKey;
+   }
+
+   let savedProvider=cfg.provider||localStorage.getItem(AI_PROVIDER_STORAGE)||'';
+   if(!savedProvider){
+     if(cfg.model==='deepseek')savedProvider='deepseek';
+     else if(cfg.model&&cfg.model.startsWith('gemini-')&&gmKey&&!orKey)savedProvider='gemini';
+     else savedProvider='openrouter';
+   }
+
+   const savedOrModel=normalizeLegacyOrModel(cfg.openrouterModel||'google/gemini-3.8-flash');
+   const savedGmModel=(cfg.geminiDirectModel||localStorage.getItem(AI_MODEL_STORAGE)||'gemini-3.8-flash').trim();
+
    if(docFontSizePtInput)docFontSizePtInput.value=clampFontPt(savedPt).toFixed(1);
    if(defaultTechFirstNameInput)defaultTechFirstNameInput.value=defaultTechFirstName;
    if(defaultTechLastNameInput)defaultTechLastNameInput.value=defaultTechLastName;
+   if(aiActiveProviderSelect)aiActiveProviderSelect.value=savedProvider;
+   if(openrouterApiKeyInput)openrouterApiKeyInput.value=orKey;
+   if(geminiApiKeyInput)geminiApiKeyInput.value=gmKey;
+   if(deepseekApiKeyInput)deepseekApiKeyInput.value=dsKey;
+   if(openrouterModelIdInput)openrouterModelIdInput.value=savedOrModel;
+   if(openrouterPresetSelect){
+     const opts=[...openrouterPresetSelect.options].map(o=>o.value);
+     openrouterPresetSelect.value=opts.includes(savedOrModel)?savedOrModel:'custom';
+   }
+   if(geminiDirectModelSelect){
+     const gOpts=[...geminiDirectModelSelect.options].map(o=>o.value);
+     geminiDirectModelSelect.value=gOpts.includes(savedGmModel)?savedGmModel:'gemini-3.8-flash';
+   }
+   updateAiProviderRowsVisibility();
    applyDocumentFontSize(savedPt);
  }
 
@@ -6411,8 +6559,31 @@ function updateFormView(){
    const cleanPt=clampFontPt(cfg.fontPt);
    const cleanFirst=(cfg.defaultTechFirstName||'').trim();
    const cleanLast=(cfg.defaultTechLastName||'').trim();
-   const payload={fontPt:cleanPt,defaultTechFirstName:cleanFirst,defaultTechLastName:cleanLast};
+   const cleanProvider=cfg.provider||'openrouter';
+   const cleanOrKey=(cfg.openrouterApiKey||'').trim();
+   const cleanGmKey=(cfg.geminiApiKey||'').trim();
+   const cleanDsKey=(cfg.deepseekApiKey||'').trim();
+   const cleanOrModel=normalizeLegacyOrModel(cfg.openrouterModel);
+   const cleanGmModel=(cfg.geminiDirectModel||'gemini-3.8-flash').trim();
+
+   const payload={
+     fontPt:cleanPt,
+     defaultTechFirstName:cleanFirst,
+     defaultTechLastName:cleanLast,
+     provider:cleanProvider,
+     openrouterApiKey:cleanOrKey,
+     geminiApiKey:cleanGmKey,
+     deepseekApiKey:cleanDsKey,
+     openrouterModel:cleanOrModel,
+     geminiDirectModel:cleanGmModel
+   };
    localStorage.setItem(SETTINGS_STORAGE_KEY,JSON.stringify(payload));
+   localStorage.setItem(AI_PROVIDER_STORAGE,cleanProvider);
+   if(cleanOrKey)localStorage.setItem(AI_OR_KEY_STORAGE,cleanOrKey); else localStorage.removeItem(AI_OR_KEY_STORAGE);
+   if(cleanGmKey)localStorage.setItem(AI_KEY_STORAGE,cleanGmKey); else localStorage.removeItem(AI_KEY_STORAGE);
+   if(cleanDsKey)localStorage.setItem(AI_DS_KEY_STORAGE,cleanDsKey); else localStorage.removeItem(AI_DS_KEY_STORAGE);
+   localStorage.setItem(AI_MODEL_STORAGE,cleanGmModel);
+
    defaultTechFirstName=cleanFirst;
    defaultTechLastName=cleanLast;
    applyDocumentFontSize(cleanPt);
@@ -6421,6 +6592,18 @@ function updateFormView(){
    applyDefaultProtoTechnicianIfEmpty(prevLast,true);
    applyDefaultLohnwocheNameIfEmpty(prevFull,true);
    saveDraft();
+ }
+
+ function getActiveAiCredentials(){
+   let cfg={};
+   try{const r=localStorage.getItem(SETTINGS_STORAGE_KEY);if(r)cfg=JSON.parse(r)||{}}catch(e){}
+   const provider=(aiActiveProviderSelect?aiActiveProviderSelect.value:(cfg.provider||'openrouter'))||'openrouter';
+   const orKey=(openrouterApiKeyInput?openrouterApiKeyInput.value:(cfg.openrouterApiKey||localStorage.getItem(AI_OR_KEY_STORAGE)||'')).trim();
+   const gmKey=(geminiApiKeyInput?geminiApiKeyInput.value:(cfg.geminiApiKey||localStorage.getItem(AI_KEY_STORAGE)||'')).trim();
+   const dsKey=(deepseekApiKeyInput?deepseekApiKeyInput.value:(cfg.deepseekApiKey||localStorage.getItem(AI_DS_KEY_STORAGE)||'')).trim();
+   const orModel=normalizeLegacyOrModel(openrouterModelIdInput?openrouterModelIdInput.value:cfg.openrouterModel);
+   const gmModel=(geminiDirectModelSelect?geminiDirectModelSelect.value:(cfg.geminiDirectModel||'gemini-3.8-flash')).trim();
+   return{provider,orKey,gmKey,dsKey,orModel,gmModel};
  }
 
  function openSettingsModal(){
@@ -6440,7 +6623,7 @@ function updateFormView(){
       }
     }
    const settingsSub=settingsModal?settingsModal.querySelector('.dialog-head p'):null;
-   if(settingsSub)settingsSub.textContent=isLw?'Standard-Monteur & Konfigurations-Backup':'Schriftgröße, Standard-Monteur & Konfigurations-Backup';
+   if(settingsSub)settingsSub.textContent=isLw?'Standard-Monteur, KI-Schlüssel & Konfigurations-Backup':'Schriftgröße, Standard-Monteur, KI-Schlüssel & Konfigurations-Backup';
    if(importSettingsWrap)importSettingsWrap.style.display='none';
    if(settingsModal){
      settingsModal.classList.add('open');
@@ -6475,7 +6658,13 @@ function updateFormView(){
      persistUserSettings({
        fontPt:rawPt,
        defaultTechFirstName:defaultTechFirstNameInput?defaultTechFirstNameInput.value:'',
-       defaultTechLastName:defaultTechLastNameInput?defaultTechLastNameInput.value:''
+       defaultTechLastName:defaultTechLastNameInput?defaultTechLastNameInput.value:'',
+       provider:aiActiveProviderSelect?aiActiveProviderSelect.value:'openrouter',
+       openrouterApiKey:openrouterApiKeyInput?openrouterApiKeyInput.value:'',
+       geminiApiKey:geminiApiKeyInput?geminiApiKeyInput.value:'',
+       deepseekApiKey:deepseekApiKeyInput?deepseekApiKeyInput.value:'',
+       openrouterModel:openrouterModelIdInput?openrouterModelIdInput.value:'google/gemini-3.8-flash',
+       geminiDirectModel:geminiDirectModelSelect?geminiDirectModelSelect.value:'gemini-3.8-flash'
      });
      closeSettingsModal();
      showToast('⚙️ Einstellungen gespeichert ('+docFontPt.toFixed(1).replace('.',',')+' pt, max. '+PDF_MAX_LINES+' Zeilen).');
@@ -6484,15 +6673,22 @@ function updateFormView(){
 
  if(exportSettingsBtn){
    exportSettingsBtn.addEventListener('click',async()=>{
+     const creds=getActiveAiCredentials();
      const backupObj={
-       app:'FUBOSOL',
-       v:1,
+       app:'FUBOSOL-AI',
+       v:2,
        fontPt:clampFontPt(docFontSizePtInput?docFontSizePtInput.value:docFontPt),
        defaultTechFirstName:(defaultTechFirstNameInput?defaultTechFirstNameInput.value:defaultTechFirstName).trim(),
-       defaultTechLastName:(defaultTechLastNameInput?defaultTechLastNameInput.value:defaultTechLastName).trim()
+       defaultTechLastName:(defaultTechLastNameInput?defaultTechLastNameInput.value:defaultTechLastName).trim(),
+       provider:creds.provider,
+       openrouterApiKey:creds.orKey,
+       geminiApiKey:creds.gmKey,
+       deepseekApiKey:creds.dsKey,
+       openrouterModel:creds.orModel,
+       geminiDirectModel:creds.gmModel
      };
      const ok=await copyToClipboard(JSON.stringify(backupObj));
-     showToast(ok?'📋 Backup-Code in die Zwischenablage kopiert!':'Kopieren fehlgeschlagen.');
+     showToast(ok?'📋 Backup-Code (inkl. aller API-Keys) in die Zwischenablage kopiert!':'Kopieren fehlgeschlagen.');
    });
  }
 
@@ -6518,6 +6714,29 @@ function updateFormView(){
        if(defaultTechFirstNameInput&&parsed.defaultTechFirstName!==undefined)defaultTechFirstNameInput.value=parsed.defaultTechFirstName;
        if(defaultTechLastNameInput&&parsed.defaultTechLastName!==undefined)defaultTechLastNameInput.value=parsed.defaultTechLastName;
        else if(defaultTechLastNameInput&&parsed.defaultTechnician!==undefined)defaultTechLastNameInput.value=parsed.defaultTechnician;
+
+       if(aiActiveProviderSelect&&parsed.provider)aiActiveProviderSelect.value=parsed.provider;
+       if(openrouterApiKeyInput&&parsed.openrouterApiKey!==undefined)openrouterApiKeyInput.value=parsed.openrouterApiKey;
+       if(geminiApiKeyInput&&parsed.geminiApiKey!==undefined)geminiApiKeyInput.value=parsed.geminiApiKey;
+       if(deepseekApiKeyInput&&parsed.deepseekApiKey!==undefined)deepseekApiKeyInput.value=parsed.deepseekApiKey;
+       if(parsed.apiKey){
+         const k=String(parsed.apiKey).trim();
+         if(k.startsWith('sk-or-')&&openrouterApiKeyInput)openrouterApiKeyInput.value=k;
+         else if(k.startsWith('AIza')&&geminiApiKeyInput)geminiApiKeyInput.value=k;
+         else if(k.startsWith('sk-')&&deepseekApiKeyInput)deepseekApiKeyInput.value=k;
+       }
+       if(openrouterModelIdInput&&parsed.openrouterModel){
+         const nm=normalizeLegacyOrModel(parsed.openrouterModel);
+         openrouterModelIdInput.value=nm;
+         if(openrouterPresetSelect){
+           const opts=[...openrouterPresetSelect.options].map(o=>o.value);
+           openrouterPresetSelect.value=opts.includes(nm)?nm:'custom';
+         }
+       }
+       if(geminiDirectModelSelect&&parsed.geminiDirectModel){
+         geminiDirectModelSelect.value=parsed.geminiDirectModel;
+       }
+       updateAiProviderRowsVisibility();
        updateFontPreviewLabel(docFontSizePtInput.value);
        importSettingsInput.value='';
        importSettingsWrap.style.display='none';
@@ -6525,6 +6744,424 @@ function updateFormView(){
      }catch(e){
        alert('Der Backup-Code konnte nicht gelesen werden. Bitte vollständigen Text einfügen.');
      }
+   });
+ }
+
+ async function polishAndTranslateWorkDescWithAI(){
+   const creds=getActiveAiCredentials();
+   const activeKey=(creds.provider==='openrouter')?creds.orKey:((creds.provider==='gemini')?creds.gmKey:creds.dsKey);
+   if(!activeKey){
+     openSettingsModal();
+     setTimeout(()=>{
+       if(creds.provider==='openrouter'&&openrouterApiKeyInput)openrouterApiKeyInput.focus();
+       else if(creds.provider==='gemini'&&geminiApiKeyInput)geminiApiKeyInput.focus();
+       else if(deepseekApiKeyInput)deepseekApiKeyInput.focus();
+     },80);
+     showToast('Bitte zuerst den API-Key für '+creds.provider.toUpperCase()+' in den Einstellungen eintragen.');
+     return;
+   }
+
+   const activeEl=(lastActiveTextTarget&&document.body.contains(lastActiveTextTarget))?lastActiveTextTarget:null;
+   const isAufmassTarget=Boolean(
+     (activeEl&&activeEl.closest('.aufmass-sheet'))
+     ||formSelector.value==='aufmass_material'
+     ||(formSelector.value==='arbeitsbericht'&&attachAufmassToArbeitsbericht&&activeEl&&activeEl.closest('#aufmassWrap'))
+   );
+   const isHeizungTarget=Boolean(
+     formSelector.value==='heizung_wartung'
+     &&(activeEl&&activeEl.closest('#sheetHeizung'))
+   );
+   const isProtoNotesTarget=Boolean(
+     PROTO_FORM_IDS.includes(formSelector.value)
+     &&(activeEl&&activeEl.classList&&activeEl.classList.contains('notes-area')&&activeEl.closest('#protocolsWrap'))
+   );
+   let fullRaw='';
+   if(isAufmassTarget){
+     fullRaw=getActiveAufmassSheets().map(sh=>(sh.querySelector('.am-maindesc')?.value||'').trim()).filter(Boolean).join('\n');
+   }else if(isHeizungTarget||isProtoNotesTarget){
+     fullRaw=(activeEl.value||'').trim();
+   }else{
+     const p1=(workdescPage1.value||'').trim();
+     const p2=(workdescPage2.value||'').trim();
+     fullRaw=[p1,p2].filter(Boolean).join('\n');
+   }
+   if(!fullRaw){
+     showToast('Bitte zuerst Text diktieren oder eingeben.');
+     return;
+   }
+
+   const origBtnText=aiTranslateBtn.textContent;
+   aiTranslateBtn.disabled=true;
+   aiTranslateBtn.textContent='⏳ KI übersetzt...';
+
+   const systemPrompt=[
+     'Du bist ein erfahrener deutscher Kundendiensttechniker und Meister für Sanitär-, Heizungs-, Klima-, Lüftungs- und Elektrotechnik (SHK / Kältetechnik / Elektro) bei der Firma Fubosol Heiztechnik GmbH.',
+     'Deine Aufgabe: Wandle den diktierten Rohtext (oft auf Polnisch, umgangssprachlich oder stichpunktartig, manchmal mit deutschen Fachbegriffen gemischt) in einen klaren, fachlich präzisen, professionellen deutschen Berichtstext für das Feld "Ausgeführte Arbeiten/Material" eines offiziellen Arbeits- und Regieberichts um.',
+     'Regeln:',
+     '1. Übersetze alles ins korrekte, natürliche Handwerker-/Techniker-Deutsch mit passender SHK-, Kälte- und Elektro-Fachterminologie (z. B. Kältemittelleitungen evakuiert, Druckprobe mit Stickstoff durchgeführt, Kondensatpumpe erneuert, Anlage entlüftet und auf Dichtheit geprüft, Probelauf durchgeführt).',
+     '2. Strukturiere unordentliche oder verschachtelte Sätze logisch, streiche Füllwörter und Wiederholungen, aber erfinde KEINE Arbeiten, Messwerte oder Materialien hinzu, die nicht im Rohtext stehen.',
+     '3. Behalte Aufzählungen (- oder 1., 2., 3.) und Zeilenumbrüche sinnvoll bei, damit der Text auf einem DIN-A4-Arbeitsbericht gut lesbar ist.',
+     '4. Gib ausschließlich den fertigen deutschen Berichtstext zurück – ohne Einleitung, ohne Anführungszeichen, ohne Markdown-Fettschrift (**), ohne Kommentare.'
+   ].join('\n');
+
+   try{
+     let translated='';
+     if(creds.provider==='openrouter'){
+       const orResp=await fetch('https://openrouter.ai/api/v1/chat/completions',{
+         method:'POST',
+         headers:{
+           'Content-Type':'application/json',
+           'Authorization':'Bearer '+creds.orKey,
+           'HTTP-Referer':window.location.origin||'https://fubosol.de',
+           'X-Title':'FUBOSOL Arbeitsbericht'
+         },
+         body:JSON.stringify({
+           model:creds.orModel,
+           temperature:0.2,
+           messages:[
+             {role:'system',content:systemPrompt},
+             {role:'user',content:fullRaw}
+           ]
+         })
+       });
+       if(!orResp.ok){
+         const errData=await orResp.json().catch(()=>({}));
+         const errMsg=(errData&&errData.error&&errData.error.message)?errData.error.message:('OpenRouter HTTP '+orResp.status);
+         throw new Error(errMsg);
+       }
+       const orData=await orResp.json();
+       translated=(orData&&orData.choices&&orData.choices[0]&&orData.choices[0].message&&orData.choices[0].message.content)
+         ?String(orData.choices[0].message.content).trim()
+         :'';
+     }else if(creds.provider==='deepseek'){
+       const dsResp=await fetch('https://api.deepseek.com/chat/completions',{
+         method:'POST',
+         headers:{
+           'Content-Type':'application/json',
+           'Authorization':'Bearer '+creds.dsKey
+         },
+         body:JSON.stringify({
+           model:'deepseek-chat',
+           temperature:0.2,
+           messages:[
+             {role:'system',content:systemPrompt},
+             {role:'user',content:fullRaw}
+           ]
+         })
+       });
+       if(!dsResp.ok){
+         const errData=await dsResp.json().catch(()=>({}));
+         const errMsg=(errData&&errData.error&&errData.error.message)?errData.error.message:('DeepSeek HTTP '+dsResp.status);
+         throw new Error(errMsg);
+       }
+       const dsData=await dsResp.json();
+       translated=(dsData&&dsData.choices&&dsData.choices[0]&&dsData.choices[0].message&&dsData.choices[0].message.content)
+         ?String(dsData.choices[0].message.content).trim()
+         :'';
+     }else{
+       const genUrl='https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(creds.gmModel)+':generateContent?key='+encodeURIComponent(creds.gmKey);
+       const resp=await fetch(genUrl,{
+         method:'POST',
+         headers:{'Content-Type':'application/json'},
+         body:JSON.stringify({
+           systemInstruction:{parts:[{text:systemPrompt}]},
+           contents:[{role:'user',parts:[{text:fullRaw}]}],
+           generationConfig:{temperature:0.2}
+         })
+       });
+       if(!resp.ok){
+         const errData=await resp.json().catch(()=>({}));
+         const errMsg=(errData&&errData.error&&errData.error.message)?errData.error.message:('Gemini HTTP '+resp.status);
+         throw new Error(errMsg);
+       }
+       const data=await resp.json();
+       translated=(data&&data.candidates&&data.candidates[0]&&data.candidates[0].content&&data.candidates[0].content.parts)
+         ?data.candidates[0].content.parts.map(p=>p.text||'').join('').trim()
+         :'';
+     }
+     if(!translated)throw new Error('Leere Antwort von der KI erhalten.');
+
+     if(isAufmassTarget){
+       getAllAufmassSheets().forEach((sh,idx)=>{
+         const ta=sh.querySelector('.am-maindesc');
+         if(ta)ta.value=(idx===0)?translated:'';
+         if(idx>0){
+           delete sh.dataset.explicitOpen;
+           sh.classList.add('hidden-page');
+         }
+       });
+       enforceAufmassOverflow(false);
+     }else if(isProtoNotesTarget&&activeEl){
+       activeEl.value=translated;
+       enforceProtoNotesLimit(activeEl,true);
+     }else if(isHeizungTarget&&activeEl){
+       activeEl.value=translated;
+     }else{
+       workdescPage1.value=translated;
+       workdescPage2.value='';
+       enforcePage1Overflow(false);
+     }
+     saveDraft();
+     showToast('✨ Text in SHK-/Klima-Fachdeutsch übertragen.');
+   }catch(err){
+     alert('KI-Übersetzung fehlgeschlagen: '+(err&&err.message?err.message:'Netzwerkfehler'));
+   }finally{
+     aiTranslateBtn.disabled=false;
+     aiTranslateBtn.textContent=origBtnText;
+   }
+ }
+
+ if(aiTranslateBtn){
+   aiTranslateBtn.addEventListener('click',polishAndTranslateWorkDescWithAI);
+ }
+
+ /* --- KI Formular-Scanner (Automatische Formularerkennung & Handschrift-OCR via Vision LLM) --- */
+ const scanFormPhotoBtn=document.getElementById('scanFormPhotoBtn');
+ const scanFormPhotoInput=document.getElementById('scanFormPhotoInput');
+
+ function extractCleanJsonObject(rawStr){
+   if(!rawStr)throw new Error('Leere Antwort vom KI-Modell.');
+   let cleaned=String(rawStr).trim();
+   cleaned=cleaned.replace(/^```(?:json)?\s*/i,'').replace(/\s*```$/,'').trim();
+   const firstBrace=cleaned.indexOf('{');
+   const lastBrace=cleaned.lastIndexOf('}');
+   if(firstBrace!==-1&&lastBrace>firstBrace){
+     cleaned=cleaned.slice(firstBrace,lastBrace+1);
+   }
+   return JSON.parse(cleaned);
+ }
+
+ function populateScannedFormIntoApp(parsed){
+   if(!parsed||typeof parsed!=='object'||!parsed.form_type){
+     throw new Error('Formulartyp konnte nicht eindeutig erkannt werden.');
+   }
+   const validTypes=new Set(['arbeitsbericht','lohnwoche','heizung_wartung','aufmass_material']);
+   const fType=validTypes.has(parsed.form_type)?parsed.form_type:'arbeitsbericht';
+   const fields=(parsed.fields&&typeof parsed.fields==='object')?parsed.fields:{};
+
+   formSelector.value=fType;
+   updateFormView();
+
+   if(fType==='arbeitsbericht'){
+     Object.entries(fields).forEach(([k,v])=>{
+       if(v===null||v===undefined)return;
+       const valStr=String(v).trim();
+       if(!valStr)return;
+       const el=getFieldOnPage1(k);
+       if(el)el.value=valStr;
+     });
+     for(let i=1;i<=6;i++){
+       const tEl=getFieldOnPage1('Arbeitszeit von-bis-'+i);
+       const hEl=getFieldOnPage1('Arbeitsstunden-'+i);
+       if(tEl&&tEl.value.trim()&&hEl&&!hEl.value.trim()){
+         applyTimeFieldUpdate(tEl,hEl,null);
+       }
+     }
+     syncPage2Fields();
+     enforcePage1Overflow(false);
+     applyDefaultTechnicianIfEmpty();
+   }else if(fType==='lohnwoche'){
+     Object.entries(fields).forEach(([k,v])=>{
+       if(v===null||v===undefined)return;
+       const valStr=String(v).trim();
+       if(!valStr)return;
+       const el=document.querySelector('[data-lw-field="'+k+'"]');
+       if(el){
+         if(k.startsWith('lw_von_')||k.startsWith('lw_bis_'))el.value=formatSingleTimeToken(valStr);
+         else el.value=valStr;
+       }
+     });
+     applyDefaultLohnwocheNameIfEmpty();
+     recalcLohnwocheTotals();
+   }else if(fType==='heizung_wartung'){
+     Object.entries(fields).forEach(([k,v])=>{
+       if(v===null||v===undefined)return;
+       const valStr=String(v).trim();
+       if(!valStr)return;
+       const el=sheetHeizung?sheetHeizung.querySelector('[data-hw-field="'+k+'"]'):null;
+       if(el)el.value=valStr;
+     });
+     for(let i=1;i<=3;i++){
+       const tEl=sheetHeizung?sheetHeizung.querySelector('[data-hw-field="Arbeitszeit von-bis-'+i+'"]'):null;
+       const hEl=sheetHeizung?sheetHeizung.querySelector('[data-hw-field="Arbeitsstunden-'+i+'"]'):null;
+       if(tEl&&tEl.value.trim()&&hEl&&!hEl.value.trim()){
+         applyTimeFieldUpdate(tEl,hEl,null);
+       }
+     }
+     applyDefaultHeizungTechnicianIfEmpty();
+   }else if(fType==='aufmass_material'){
+     Object.entries(fields).forEach(([k,v])=>{
+       if(v===null||v===undefined)return;
+       const valStr=String(v).trim();
+       if(!valStr)return;
+       const el=getAmFieldOnPage1(k);
+       if(el)el.value=valStr;
+     });
+     syncAufmassPage2Fields();
+     enforceAufmassOverflow(false);
+   }
+
+   saveDraft();
+   renderPdfHistory();
+ }
+
+ async function scanPaperFormFromImageFile(file){
+   if(!file)return;
+   const creds=getActiveAiCredentials();
+   if(creds.provider==='deepseek'){
+     alert('DeepSeek (deepseek-chat) unterstützt keine Bilder. Bitte in den Einstellungen (⚙️) auf „1. OpenRouter“ oder „2. Google AI Studio“ umschalten (dein DeepSeek-Key bleibt dabei gespeichert!).');
+     return;
+   }
+   const activeKey=(creds.provider==='openrouter')?creds.orKey:creds.gmKey;
+   if(!activeKey){
+     openSettingsModal();
+     setTimeout(()=>{
+       if(creds.provider==='openrouter'&&openrouterApiKeyInput)openrouterApiKeyInput.focus();
+       else if(geminiApiKeyInput)geminiApiKeyInput.focus();
+     },80);
+     showToast('Bitte zuerst deinen '+creds.provider.toUpperCase()+' API-Key eintragen.');
+     return;
+   }
+
+   const origBtnLabel=scanFormPhotoBtn?scanFormPhotoBtn.textContent:'📷 Foto-Scan';
+   if(scanFormPhotoBtn){
+     scanFormPhotoBtn.disabled=true;
+     scanFormPhotoBtn.textContent='⏳ Analysiere...';
+   }
+
+   try{
+     const jpegDataUrl=await compressImageFileToJpeg(file,1500,0.85);
+     const base64Only=jpegDataUrl.split(',')[1];
+
+     const visionPrompt=[
+       'Du bist ein präziser Dokumenten-Scanner für die deutsche SHK-/Klima-/Elektro-Fachfirma Fubosol Heiztechnik GmbH.',
+       'Analysiere das Foto dieses handschriftlich ausgefüllten Papierformulars.',
+       'SCHRITT 1: Erkenne anhand der Überschrift und Tabellenstruktur, welches der 4 Fubosol-Formulare abgebildet ist:',
+       '- "arbeitsbericht": Überschrift "Arbeits- und Regiebericht" (oben rechts: Rüstzeit, Fahrtkilometer, Fahrtpauschale; 6 Arbeitszeilen; großes Feld "Ausgeführte Arbeiten/Material"; unten: Arbeit erledigt / Neuer Termin erforderlich).',
+       '- "lohnwoche": Querformat-Stundenzettel mit Überschrift "Name" und "Lohnwoche vom ... bis ..." sowie 6 Tagesblöcken à 5 Zeilen (Datum, von, bis, davon Reisezeit, Std./Tag, wo gearbeitet?, mit wem?, darüber Arbeitsbericht, Abrechnungsvermerke).',
+       '- "heizung_wartung": Überschrift "Wartungs- und Regiebericht" (3 Arbeitszeilen; links Anlagendaten: Anlagenart, Baujahr, Hersteller, Typ, Leistung, Fabrik-Nr.; rechts Messtabelle Stufe 1 / Stufe 2: Abgastemperatur, O2, CO2, CO, ETA, Düse, Ionisationsspannung, Gas-/Öldruck; unten 8 Materialzeilen + Festgestellte Mängel).',
+       '- "aufmass_material": Überschrift "Aufmaß / Material" (oben Baustelle & Auftraggeber, darunter großes liniertes Beschreibungsfeld).',
+       '',
+       'SCHRITT 2: Extrahiere alle handschriftlich eingetragenen Werte in das passende JSON-Objekt. Regeln:',
+       '- Gib AUSSCHLIESSLICH gültiges JSON im Format {"form_type":"...","fields":{...}} zurück (kein Markdown, kein Kommentar).',
+       '- Lasse leere oder völlig unleserliche Felder weg (nicht raten!).',
+       '- Formatiere Daten im deutschen Format TT.MM.JJ (z. B. "04.12.26").',
+       '- Formatiere Uhrzeiten als HH:MM (z. B. "07:30") und Zeitspannen als "07:30-16:00".',
+       '- Korrigiere offensichtliche Rechtschreibfehler bei deutschen SHK-/Klima-Fachbegriffen behutsam, ohne Inhalte hinzuzufügen.',
+       '',
+       'Erlaubte Feldnamen in "fields" je nach form_type:',
+       '1) Für "arbeitsbericht":',
+       '   Baustelle-1, Baustelle-2, Baustelle-3, Auftraggeber-1, Auftraggeber-2, Auftraggeber-3, Rüstzeit, Fahrtkilometer, Fahrtpauschale Ja Nein ("Ja" oder "Nein"),',
+       '   Datum-1..Datum-6, Arbeitszeit von-bis-1..Arbeitszeit von-bis-6, Arbeitsstunden-1..Arbeitsstunden-6, Monteurzahl-1..Monteurzahl-6, Name des Monteurs-1..Name des Monteurs-6,',
+       '   Ausgeführte Arbeiten/Material (mehrzeiliger Text mit \n), Arbeit erledigt ("Ja" oder "Nein"), Neuer Termin erforderlich ("Ja" oder "Nein"), Ort, Datum Unterschrift.',
+       '2) Für "lohnwoche":',
+       '   lw_name, lw_vom, lw_bis, sowie für Zeilen r = 1..30 (Tag 1 = Zeilen 1..5, Tag 2 = 6..10, Tag 3 = 11..15, Tag 4 = 16..20, Tag 5 = 21..25, Tag 6 = 26..30):',
+       '   lw_date_r, lw_von_r, lw_bis_r, lw_reise_r, lw_row_hours_r (nur für r nicht durch 5 teilbar), lw_wo_r, lw_wem_r, lw_bericht_r, lw_vermerk_r.',
+       '3) Für "heizung_wartung":',
+       '   Baustelle-1..3, Auftraggeber-1..3, An- u. Abfahrt, Fahrtkilometer, Fahrtpauschale ("Ja" oder "Nein"),',
+       '   Datum-1..3, Arbeitszeit von-bis-1..3, Arbeitsstunden-1..3, Monteurzahl-1..3, Name des Monteurs-1..3,',
+       '   Anlagenart, Baujahr, Hersteller, Typ, Leistung, Fabrik-Nr-1, Fabrik-Nr-2,',
+       '   Mess-Abgastemperatur-1, Mess-Abgastemperatur-2, Mess-O2-1, Mess-O2-2, Mess-CO2-1, Mess-CO2-2, Mess-CO-1, Mess-CO-2, Mess-ETA-1, Mess-ETA-2, Mess-Düse-1, Mess-Düse-2, Mess-Ionisationsspannung-1, Mess-Ionisationsspannung-2, Mess-Gas-/Öldruck-1, Mess-Gas-/Öldruck-2,',
+       '   Mat-Anzahl-1..8, Mat-Beschreibung-1..8, Maengel-1..3, Ort, Datum Unterschrift.',
+       '4) Für "aufmass_material":',
+       '   Baustelle-1..3, Auftraggeber-1..3, AufmassMaterialText (mehrzeiliger Text mit \n), Ort, Datum Unterschrift.'
+     ].join('\n');
+
+     let rawModelOutput='';
+     if(creds.provider==='openrouter'){
+       const reqBody={
+         model:creds.orModel,
+         temperature:0.1,
+         messages:[
+           {
+             role:'user',
+             content:[
+               {type:'text',text:visionPrompt},
+               {type:'image_url',image_url:{url:jpegDataUrl}}
+             ]
+           }
+         ]
+       };
+       // Only enforce json_object when not using openrouter/auto (since some routed models ignore response_format)
+       if(creds.orModel!=='openrouter/auto'){
+         reqBody.response_format={type:'json_object'};
+       }
+       const resp=await fetch('https://openrouter.ai/api/v1/chat/completions',{
+         method:'POST',
+         headers:{
+           'Content-Type':'application/json',
+           'Authorization':'Bearer '+creds.orKey,
+           'HTTP-Referer':window.location.origin||'https://fubosol.de',
+           'X-Title':'FUBOSOL Formular-Scanner'
+         },
+         body:JSON.stringify(reqBody)
+       });
+       if(!resp.ok){
+         const errData=await resp.json().catch(()=>({}));
+         const errMsg=(errData&&errData.error&&errData.error.message)?errData.error.message:('OpenRouter HTTP '+resp.status);
+         throw new Error(errMsg);
+       }
+       const data=await resp.json();
+       rawModelOutput=(data&&data.choices&&data.choices[0]&&data.choices[0].message&&data.choices[0].message.content)
+         ?String(data.choices[0].message.content)
+         :'';
+     }else{
+       const genUrl='https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(creds.gmModel)+':generateContent?key='+encodeURIComponent(creds.gmKey);
+       const resp=await fetch(genUrl,{
+         method:'POST',
+         headers:{'Content-Type':'application/json'},
+         body:JSON.stringify({
+           contents:[{
+             role:'user',
+             parts:[
+               {text:visionPrompt},
+               {inline_data:{mime_type:'image/jpeg',data:base64Only}}
+             ]
+           }],
+           generationConfig:{
+             temperature:0.1,
+             response_mime_type:'application/json'
+           }
+         })
+       });
+       if(!resp.ok){
+         const errData=await resp.json().catch(()=>({}));
+         const errMsg=(errData&&errData.error&&errData.error.message)?errData.error.message:('Gemini HTTP '+resp.status);
+         throw new Error(errMsg);
+       }
+       const data=await resp.json();
+       rawModelOutput=(data&&data.candidates&&data.candidates[0]&&data.candidates[0].content&&data.candidates[0].content.parts)
+         ?data.candidates[0].content.parts.map(p=>p.text||'').join('')
+         :'';
+     }
+
+     const parsed=extractCleanJsonObject(rawModelOutput);
+     populateScannedFormIntoApp(parsed);
+     const formNames={
+       arbeitsbericht:'Arbeits- und Regiebericht',
+       lohnwoche:'Lohnwoche / Stundennachweis',
+       heizung_wartung:'Heizungsanlage Wartungsprotokoll',
+       aufmass_material:'Aufmaß / Material'
+     };
+     showToast('✅ Erkannt: '+(formNames[parsed.form_type]||parsed.form_type)+' – Felder ausgefüllt!');
+   }catch(err){
+     alert('Formular-Scan fehlgeschlagen: '+(err&&err.message?err.message:'Unbekannter Fehler'));
+   }finally{
+     if(scanFormPhotoBtn){
+       scanFormPhotoBtn.disabled=false;
+       scanFormPhotoBtn.textContent=origBtnLabel;
+     }
+   }
+ }
+
+ if(scanFormPhotoBtn&&scanFormPhotoInput){
+   scanFormPhotoBtn.addEventListener('click',()=>{
+     scanFormPhotoInput.value='';
+     scanFormPhotoInput.click();
+   });
+   scanFormPhotoInput.addEventListener('change',()=>{
+     const f=scanFormPhotoInput.files&&scanFormPhotoInput.files[0];
+     if(f)scanPaperFormFromImageFile(f);
    });
  }
 

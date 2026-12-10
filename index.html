@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="de">
-<head><script type='text/javascript' nonce='hPX3gUQqxtaFz/ER74U9oQ==' src='https://contribution.usercontent.google.com/iHqXI4r4z2E3WQsgc0dUHBL2GducVrJG_Co2L-LAszMKVnejX886Qitb85RlrEv4LzA8kTEQy3KjDHB6n0JChZ1zLbpNGuqpNKcM1Ev81D3GslxbrzgJUNBmJbqj18_bb3baMm-8xDEbwUZAqALHIK2EQP_05T-z9e9rqGrPKBu0R_Sa8THPmI9zWUyxmvd-u3SbDqlnuy3CWYltiqV-YEpMWkprkO9ct9RIhbCNOCbjj2UE4RWdCD_TzYbkBzL9hd6MpO3ZI5gbdxyix3BqJ3Nm4E518Yf-sDNzLK7JONbnykmsd48vaFraL7T57xpjpso40147-wcfOyH0A_hxVdfXeyzteVExHpEkysmjRikmjxGWRVoFdnEBuZRBL9z6CNGijKwpIrihFywfyhTOpb98GjPmQuT5NNkUlP-jAbNIM7QIGaBfJZ63hnb6TEhfSpGNQh1po6vom0EcWnZ12ZlfXx8I4IGjFLeE43k9O5qFopLzp7BPVEClx9N7blYzaNpp5Fg34FYDw90FqhCDaoToy923k1RWXzzHcvCZmScmO1TNM5b1gwdx6h8h1H7Nv7BalB4c_ZPkykGRWTpXo4lnFhb-uK9pbb7eRKHEgQmj4Qp2wy7ALYmyIUXzF6L27NEi3SQIPZxnP-vttBh7z9VSp88O_MEj4BBVn2WW4bHFobZKZ_rUuLNladaAuPiTXQCOsz36701RCvZXIdVA1JlVYOIjvb1u_XTh0jwIbCrmqULxcGnJTxg5Scw'></script>
+<head><script type='text/javascript' nonce='U35jo3WGvqB0RPRiREEXHA==' src='https://contribution.usercontent.google.com/jBf3XnpmjjNDkuWi0WkIGWxToiau-4MZzQV43tkqkSIjI0XI4n34A3yb1CyTDrykXzfAarDwtVw_kgSuoqOtmIumPsIEaG5YnMJwaxlBQ_KZ_ahIWRxEM39UauFGEWDUZKB8uUK6GKT6lxBVYdeks4DPDUqidw4FqCh1QIGc0PNcdOPN1_FnByHuIHCMAFIrTP3vEr2qd_3v3648j0Q9TH4cb5oZNcl4-rFEgURCtk7-faMvhLxOe_PDH619l4nmUA90DWjjtPj8tSV_ZlPdmf9E088PbaOt7B17bCdsxp-rHwC36fV7QMFoDZ9Vbfh53Jd0qeTODB0waOcx7sr0_3Wcg1dLBICrPhLnh7g19wqxSmLiTNJ1nCk1TAHB7-hvXV808qAuWvLYcd9ySF5KDgL_m0S-oVOOuAzYOChatszr9JoWUUKz6XFYaR-M6oqVS_vosjlm2FiGRZNbhishwlTNXqQIv6Ayzbzr3mmdGC5FmmfXw5KZPYaak1AKyOErY76f0JrMwcsobA8sb76BrD32JTgvFmWgfGxsdnlFo_3Lt2mYknGoEq00Bx_mX6YV3asZCaG9R5WwDeGL2-wD7vUMSd2d0Ea4U72qbBK51IZY1aZTz6_RausFONqspRoVplVoy70HQW9L-6A5kodczCwnb7OH2I638QfOlm76bK-PUz5KRfPH9glKOV-UIs4kK677NyQ21acsTZQmOVzx6arS21agJF2uymAZPyjlExWLD8WXPk7Z4XyyZ_w'></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="application-name" content="FUBOSOL">
@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#d91e79">
-<title>FUBOSOL APP v46 Team</title>
+<title>FUBOSOL APP v47 Team</title>
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" sizes="192x192" href="icon-192.png">
 <link rel="manifest" href="manifest.json">
@@ -5321,6 +5321,27 @@ function updateFormView(){
    function pdfAsciiStr(s){
      return '('+String(s||'').replace(/\\/g,'\\\\').replace(/\(/g,'\\(').replace(/\)/g,'\\)').replace(/\r/g,'\\r').replace(/\n/g,'\\n')+')';
    }
+   function pdfFieldTextStr(s){
+     const str=String(s||'');
+     if(!str)return '()';
+     let asciiOnly=true;
+     for(let i=0;i<str.length;i++){if(str.charCodeAt(i)>126||str.charCodeAt(i)<32){asciiOnly=false;break}}
+     if(asciiOnly)return pdfAsciiStr(str);
+     let hex='FEFF';
+     for(let i=0;i<str.length;i++){hex+=str.charCodeAt(i).toString(16).padStart(4,'0').toUpperCase()}
+     return '<'+hex+'>';
+   }
+   function pureWinAnsiHex(str){
+     str=normalizeForWinAnsi(str);
+     let out='';
+     for(let i=0;i<str.length;i++){
+       const ch=str[i];
+       const cp=ch.codePointAt(0);
+       let n=(ch==='€')?0x80:(cp<=255?cp:63);
+       out+=n.toString(16).padStart(2,'0');
+     }
+     return out.toUpperCase();
+   }
 
    // A4 Portrait: 595.28 x 841.89 pt
    const pageW=595.28,pageH=841.89;
@@ -5511,7 +5532,7 @@ function updateFormView(){
    const objects=[];
    const widgetRefs=[];
    const calcRefsByOrder={1:[],2:[],3:[]};
-   let nextObjId=7;
+   let nextObjId=9;
 
    for(let fIdx=0;fIdx<acroFieldSpecs.length;fIdx++){
      const spec=acroFieldSpecs[fIdx];
@@ -5532,24 +5553,26 @@ function updateFormView(){
        if(spec.q===1)tx=Math.max(0.8,(rw-tw)/2);
        else if(spec.q===2)tx=Math.max(0.8,rw-tw-1.5);
        const ty=Math.max(1.0,(rh-spec.fontSize*0.72)/2);
-       const apStream='/Tx BMC q 0 0 '+rw.toFixed(2)+' '+rh.toFixed(2)+' re W n BT '+fontRes+' '+spec.fontSize.toFixed(2)+' Tf 0 g 1 0 0 1 '+tx.toFixed(2)+' '+ty.toFixed(2)+' Tm <'+winAnsiHex(spec.value)+'> Tj ET Q EMC';
-       objects[apId]='<< /Type /XObject /Subtype /Form /BBox [0 0 '+rw.toFixed(2)+' '+rh.toFixed(2)+'] /Resources << /Font << /Helv 4 0 R /HelvB 5 0 R >> >> /Length '+apStream.length+' >>\nstream\n'+apStream+'\nendstream';
+       const apStream='/Tx BMC q 0 0 '+rw.toFixed(2)+' '+rh.toFixed(2)+' re W n BT '+fontRes+' '+spec.fontSize.toFixed(2)+' Tf 0 g 1 0 0 1 '+tx.toFixed(2)+' '+ty.toFixed(2)+' Tm <'+pureWinAnsiHex(spec.value)+'> Tj ET Q EMC';
+       objects[apId]='<< /Type /XObject /Subtype /Form /BBox [0 0 '+rw.toFixed(2)+' '+rh.toFixed(2)+'] /Resources << /Font << /Helv 7 0 R /HelvB 8 0 R >> >> /Length '+apStream.length+' >>\nstream\n'+apStream+'\nendstream';
        apEntry=' /AP << /N '+apId+' 0 R >>';
      }
 
      const ffEntry=spec.readOnly?' /Ff 1':'';
      const aaEntry=spec.calcJs?(' /AA << /C << /S /JavaScript /JS '+pdfAsciiStr(spec.calcJs)+' >> >>'):'';
-     objects[objId]='<< /Type /Annot /Subtype /Widget /FT /Tx /T <'+winAnsiHex(spec.name)+'> /V <'+winAnsiHex(spec.value||'')+'> /Q '+(spec.q||0)+ffEntry+' /F 4 /P 3 0 R /Rect ['+rStr+'] /DA ('+fontRes+' '+spec.fontSize.toFixed(1)+' Tf 0 g) /BS << /W 0 /S /S >>'+apEntry+aaEntry+' >>';
+     objects[objId]='<< /Type /Annot /Subtype /Widget /FT /Tx /T '+pdfAsciiStr(spec.name)+' /V '+pdfFieldTextStr(spec.value||'')+' /Q '+(spec.q||0)+ffEntry+' /F 4 /P 3 0 R /Rect ['+rStr+'] /DA ('+fontRes+' '+spec.fontSize.toFixed(1)+' Tf 0 g) /BS << /W 0 /S /S >>'+apEntry+aaEntry+' >>';
    }
 
    const annotsStr=widgetRefs.join(' ');
    const coList=[...calcRefsByOrder[1],...calcRefsByOrder[2],...calcRefsByOrder[3]].join(' ');
-   objects[1]='<< /Type /Catalog /Pages 2 0 R /AcroForm << /Fields ['+annotsStr+'] /CO ['+coList+'] /NeedAppearances true /DR << /Font << /Helv 4 0 R /HelvB 5 0 R >> >> /DA (/Helv 8.0 Tf 0 g) >> >>';
+   objects[1]='<< /Type /Catalog /Pages 2 0 R /AcroForm << /Fields ['+annotsStr+'] /CO ['+coList+'] /NeedAppearances true /DR << /Font << /Helv 7 0 R /HelvB 8 0 R >> >> /DA (/Helv 8.0 Tf 0 g) >> >>';
    objects[2]='<< /Type /Pages /Kids [3 0 R] /Count 1 >>';
    objects[3]='<< /Type /Page /Parent 2 0 R /MediaBox [0 0 '+pageW+' '+pageH+'] /Annots ['+annotsStr+'] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>';
    objects[4]='<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding << /Type /Encoding /BaseEncoding /WinAnsiEncoding /Differences [ 130 /Aogonek /aogonek /Cacute /cacute /Eogonek /eogonek /Lslash /lslash /Nacute /nacute /Sacute /sacute /Zacute /zacute /Zdotaccent /zdotaccent ] >> >>';
    objects[5]='<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding << /Type /Encoding /BaseEncoding /WinAnsiEncoding /Differences [ 130 /Aogonek /aogonek /Cacute /cacute /Eogonek /eogonek /Lslash /lslash /Nacute /nacute /Sacute /sacute /Zacute /zacute /Zdotaccent /zdotaccent ] >> >>';
    objects[6]='<< /Length '+c.length+' >>\nstream\n'+c+'endstream';
+   objects[7]='<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>';
+   objects[8]='<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>';
 
    const totalObjs=nextObjId-1;
    let pdf='%PDF-1.4\n%\xE2\xE3\xCF\xD3\n',offsets=[0];
